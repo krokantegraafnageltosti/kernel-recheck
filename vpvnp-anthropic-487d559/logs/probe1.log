@@ -1,0 +1,22 @@
+uid=1000(node) gid=1000(node) groups=1000(node)
+16
+42949672960
+MemTotal:       65768844 kB
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  294G  84% /scratch
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  207G   12G  95% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  207G   12G  95% /checkq
+drwxrwxr-x 2 node node 4096 Dec  2 16:51 /scratch
+scratch-writable
+Cli
+LeanSearchClient
+Qq
+aesop
+batteries
+importGraph
+mathlib
+plausible
+proofwidgets
+leanprover/lean4:v4.33.1
+/usr/bin/zstd
+GNU bash, version 5.2.15(1)-release (x86_64-pc-linux-gnu)

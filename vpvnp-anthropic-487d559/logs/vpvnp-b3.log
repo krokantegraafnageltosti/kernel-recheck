@@ -1,0 +1,33 @@
+/checkq/files/vpvnp/vpvnp.sh: OK
+
+=== [2026-12-02T17:01:33Z] 0 omgeving (bridge )
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=7911178240 memory.current=7021338624 
+MemTotal:       65768844 kB
+MemAvailable:   54107300 kB
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  211G  8.1G  97% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  211G  8.1G  97% /checkq
+/usr/bin/zstd
+/usr/bin/python3
+processen:
+
+=== [2026-12-02T17:01:33Z] 1 hashes: toolchain, pakketten
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+pakket-hashes overgeslagen in modus bridge (snelle ronde); A1, A2 en C controleren ze wel
+ok: 332 bestanden onder /scratch/vpvnp-487d559/src kloppen met src.sha256
+ok: 5 bestanden onder /scratch/vpvnp-487d559/own kloppen met own.sha256
+modules gevonden: 327
+
+=== [2026-12-02T17:01:43Z] 2 brug
+LtsBridge: rc=0 na 5 s
+
+=== [2026-12-02T17:01:48Z] KLAAR (bridge)
+
+=== [2026-12-02T17:01:48Z] einde bridge (exit 0)
+memory.max=42949672960 memory.peak=7911178240 memory.current=7024918528 
+/dev/nvme1n1    1.8T  1.5T  294G  84% /scratch
+1.6M	/scratch/vpvnp-487d559/build

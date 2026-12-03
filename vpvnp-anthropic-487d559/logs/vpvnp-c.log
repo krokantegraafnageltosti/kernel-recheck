@@ -1,0 +1,2100 @@
+/checkq/files/vpvnp/vpvnp.sh: OK
+
+=== [2026-12-02T17:21:42Z] 0 omgeving (check )
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=5870022656 memory.current=315703296 
+MemTotal:       65768844 kB
+MemAvailable:   53945740 kB
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  211G  8.1G  97% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  211G  8.1G  97% /checkq
+/usr/bin/zstd
+/usr/bin/python3
+processen:
+
+=== [2026-12-02T17:21:42Z] 1 hashes: toolchain, pakketten
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten gecontroleerd in 18 s
+ok: 332 bestanden onder /scratch/vpvnp-487d559/src kloppen met src.sha256
+ok: 6 bestanden onder /scratch/vpvnp-487d559/own kloppen met own.sha256
+modules gevonden: 328
+
+=== [2026-12-02T17:22:10Z] 2 restprocessen
+
+=== [2026-12-02T17:22:10Z] 3 eigen modules opnieuw: LtsChallenge, PermChallenge, LtsBridge, LtsBridgeMain, AxiomsReport
+--- imports van de formuleringen (moeten alleen Mathlib zijn):
+Statement.lean: Mathlib 
+LtsChallenge.lean: Mathlib 
+PermChallenge.lean: Mathlib 
+LtsChallenge: rc=0 na 4 s
+PermChallenge: rc=0 na 3 s
+LtsBridge: rc=0 na 5 s
+LtsBridgeMain: rc=0 na 3 s
+AxiomsReport: rc=0 na 4 s
+--- #print axioms (uit de .olean-gegevens; ter vergelijking):
+'LtsBridge.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.mainTheoremApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.separationClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.permanent_over_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+afe8511394e60b5b2715f60b25b2bc03b2d43366c5db1bbd74337791b05a79f2  /scratch/vpvnp-487d559/build/lib/lean/Solution.olean
+75aeaa72a68f38899a90e5f917c9216eb616785a467ee739292f166837d86d6f  /scratch/vpvnp-487d559/build/lib/lean/LtsBridgeMain.olean
+
+=== [2026-12-02T17:22:29Z] 4 leanchecker --fresh LtsBridgeMain (Lean, heel Mathlib, Anthropic, brug)
+memory.max=42949672960 memory.peak=5870022656 memory.current=318353408 
+leanchecker: exit 0 na 23 min
+memory.max=42949672960 memory.peak=5870022656 memory.current=322228224 
+
+=== [2026-12-02T17:46:19Z] 5 KernelAudit
+31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /scratch/vpvnp-487d559/own/KernelAudit.lean
+--- KernelAudit OMA.S_wpc_vp_vs_vnp.Statement := LtsBridge.main
+modules geïmporteerd: 10822
+formulering OMA.S_wpc_vp_vs_vnp.Statement uit module LtsChallenge, universes []
+stelling LtsBridge.main uit module LtsBridgeMain, universes []
+KERNEL: LtsBridge.main heeft het type OMA.S_wpc_vp_vs_vnp.Statement (geaccepteerd)
+formulering gebruikt 6504 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 61034 constanten, waarvan 9754 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 61034 constanten naar module (eerste passende groep):
+  Paper: 1676 constanten uit 39 modules
+  Nc: 6742 constanten uit 233 modules
+  Ov: 233 constanten uit 11 modules
+  NS1: 1034 constanten uit 22 modules
+  Solution: 3 constanten uit 1 modules
+  Statement: 9 constanten uit 1 modules
+  Brug: 57 constanten uit 2 modules
+  LtsChallenge: 7 constanten uit 1 modules
+  PermChallenge: 0 constanten uit 0 modules
+  Mathlib: 43414 constanten uit 1571 modules
+  Batteries: 205 constanten uit 12 modules
+  Lean-kern: 7653 constanten uit 138 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 61034 (moet 61034 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  251	Nc.Uni.Alpha
+  228	Nc.Uni.Rules
+  225	Paper.Tree
+  197	NS1.Machine
+  160	Nc.Dl.Tab
+  159	Nc.Dl.SizeDeal
+  149	Paper.Pieces
+  145	Paper.Cuts
+  131	Paper.Groups
+  126	Nc.Hc.Grid
+  119	Nc.Tow.Net
+  114	Nc.G.Defs
+  109	NS1.Guess
+  101	NS1.Lists
+  95	Paper.Alternative
+  93	Paper.Fan
+  91	Nc.Tow.Flow
+  90	Paper.NoAcc
+  90	Nc.Hc.Segments
+  85	Paper.Next
+  84	NS1.DSteps
+  82	Nc.Tower.Inst
+  81	Nc.Uni.PM
+  77	Nc.Tower.Ring
+  76	NS1.Postpone
+  74	Nc.Dl.Num0
+  74	Nc.Tower.Words
+  70	Paper.Circuit
+  70	Paper.Heavy
+  70	Nc.Grp.GroupProg
+  69	Nc.Dl.Run
+  67	Nc.Grp.Trans
+  66	Nc.Uni.Prog
+  66	Nc.Uni.SpecU
+  65	Nc.Flag.Uni
+  64	Nc.Grp.Seg
+  63	NS1.Comp
+  62	Nc.Flag.Words
+  61	Nc.Dl.Scr
+  61	Nc.Tow.Slp0
+  56	LtsBridge
+  56	Nc.Tower.Grp
+  55	Nc.SlpCalc
+  54	Nc.Tow.Defs
+  53	Nc.Final.CClasses
+  53	Nc.Uni.Vals
+  52	Paper.Flat
+  52	Nc.Tow.Cst
+  50	NS1.Budget
+  50	Nc.G.PlayThm
+  50	Nc.Grp.GrpTime
+  50	Nc.Uni.Trace
+  49	Nc.Acc.Prog
+  49	Nc.Tow.Slp4
+  49	Nc.Uni.SpecU2
+  48	Nc.Uni.EvThm
+  47	Paper.Rate
+  46	Nc.Dl.SizeScript
+  43	Nc.Cat.Mean
+  43	Nc.Grp.Lang
+  41	Nc.G.Move
+  41	Nc.Grp.StepBase
+  40	Paper.CircuitPhi
+  40	Nc.Tow.Slp3
+  39	NS1.OneCut
+  39	Nc.Acc.Loop
+  38	Nc.RunGood
+  38	Nc.RunMn
+  38	Nc.RunSum
+  38	Nc.Acc.Trie
+  38	Nc.Dl.Bd3
+  38	Nc.Flag.Exchange
+  38	Nc.Grp.GrpSteps
+  38	Nc.Grp.Put
+  38	Nc.Sort.Runs
+  38	Nc.Tow.Slp1
+  38	Nc.Tow.Slp2
+  38	Ov.Core.Basic
+  37	Nc.Dl.Bd1
+  37	Nc.Grp.BaseProg
+  36	NS1.Accel
+  36	NS1.EvalThm
+  36	Paper.Means
+  36	Nc.Acc.CompK
+  36	Nc.Tape.Task
+  36	Nc.Tow.Relay
+  36	Nc.Tower.Tower
+  36	Nc.Uni.EvalU
+  35	Nc.CaseI.Multi
+  35	Nc.Dl.Run2
+  35	Nc.Flag.Walk
+  35	Nc.Tape.ProgRun
+  35	Nc.Tape.Rep
+  35	Nc.Tow.Ok
+  34	Nc.Cross.Meix
+  34	Nc.Tow.Cards
+  34	Nc.Uni.Det
+  33	Nc.PermValiant
+  33	Paper.Identity
+  33	Ov.Duality.Minimal
+  32	NS1.Eval
+  32	Nc.Cat.Window
+  32	Nc.Tape.Hat
+  32	Nc.Uni.Bin
+  31	NS1.Interp
+  31	NS1.Main
+  31	NS1.Step
+  31	Nc.Sort.Radix
+  31	Nc.Tower.Layer
+  31	Nc.Uni.CmpU
+  31	Ov.Core.Tensor
+  30	Paper.Gauges
+  30	Paper.Tensors
+  30	Nc.Cut.Rows
+  30	Nc.Flag.Window
+  30	Nc.Grp.Steps
+  30	Nc.Tower.UT
+  29	Nc.Cross.Count
+  28	Paper.Prices
+  28	Nc.Dl.Names
+  28	Nc.Hc.Vnp
+  28	Nc.Tow.FromPrice
+  28	Nc.Tow.Load2
+  28	Nc.Uni.EvThm3
+  27	Nc.Cross.Near
+  27	Nc.Grp.SumBase
+  27	Nc.Tow.Load0
+  27	Nc.Tow.Load4
+  27	Nc.Tower.Diam
+  26	Nc.RunWord
+  26	Nc.Acc.Main
+  26	Nc.Cut.Groups
+  26	Nc.Flag.Block
+  26	Nc.Flag.Len
+  26	Nc.Tow.Plan
+  26	Ov.Core.Unit
+  25	Paper.Laws
+  25	Paper.Lengths
+  25	Nc.Flag.Act
+  25	Nc.Flag.Blow
+  25	Nc.Grp.RoleProg
+  25	Nc.Grp.Script
+  25	Nc.Grp.StepRole
+  25	Nc.Tow.Ever3
+  25	Nc.Uni.SortU
+  24	NS1.Compose
+  24	Nc.Grp.Base
+  24	Nc.Tow.Ever4
+  24	Nc.Tow.Load
+  24	Nc.Uni.TopU
+  24	Ov.Core.Equi
+  24	Ov.Duality.Abstract
+  23	Nc.Dl.Total
+  23	Nc.Grp.Role
+  23	Nc.Grp.SumSim
+  23	Nc.Tow.Path
+  22	NS1.Deal
+  22	Paper.Fields
+  22	Nc.Dl.Inst
+  22	Nc.Grp.Facts
+  22	Nc.Grp.Pack
+  22	Nc.Tower.Coord
+  21	Nc.RunPerm
+  21	Nc.Flag.Para
+  21	Nc.Grp.SegSum
+  21	Nc.Tape.Refine
+  21	Nc.Tow.EndB
+  21	Ov.Core.Spec
+  20	NS1.Util
+  20	Paper.Toolkit
+  20	Nc.Cat.Core
+  19	Paper.Crossing
+  19	Nc.Cat.Length
+  19	Nc.Flag.Transversal
+  19	Nc.Grp.PutSum
+  19	Nc.Tow.Cap
+  19	Nc.Tow.Load3
+  19	Nc.Uni.EvThm2
+  19	Nc.Uni.LenU
+  19	Nc.Vp.Gen
+  18	Paper.HeavyProg
+  18	Nc.Cut.Blocks
+  18	Nc.Cut.StartA
+  18	Nc.Cut.Units
+  18	Nc.Dl.Cut
+  18	Nc.Price.Basic
+  18	Nc.Tow.Ever2
+  17	Nc.PermGrid
+  17	Paper.Scales
+  17	Nc.Dl.GrpCost
+  17	Nc.Grp.SumPut
+  17	Nc.Tape.Rat
+  16	Nc.PermCoeff
+  16	Nc.Acc.LowDeg
+  16	Nc.G.Start
+  16	Nc.Price.Cover
+  16	Nc.Tow.Ends
+  16	Nc.Tow.Ever1
+  15	NS1.Picks
+  15	NS1.Scale
+  15	Paper.Convex
+  15	Nc.Cat.Len
+  15	Nc.Cut.Play
+  15	Nc.Dl.Code
+  15	Nc.Grp.GrpVal
+  14	NS1.Parts
+  14	Nc.CaseI.Fkl
+  14	Nc.Cat.Space
+  14	Nc.Price.Law
+  14	Nc.Price.Norm
+  13	Nc.CaseI.Hub
+  13	Nc.Cross.Psi
+  13	Nc.Cut.Defs
+  13	Nc.Tow.Tree
+  13	Ov.Core.Network
+  12	Nc.FinDom
+  12	Paper.Curvature
+  12	Nc.Cross.Ident
+  12	Nc.Price.Hyper
+  12	Nc.Tape.Loop
+  12	Nc.Tower.Base
+  12	Nc.Uni.Bounds
+  11	Nc.Dl.Does
+  11	Nc.G.Contract
+  11	Nc.Price.Cross
+  11	Ov.Core.Wire
+  10	Paper.Universal
+  10	Nc.End.PermThm
+  10	Nc.Grp.Group
+  10	Nc.Grp.PutDef
+  10	Nc.Grp.SumSeg
+  10	Nc.Price.BorderFew
+  10	Nc.Sort.Words
+  10	Nc.Tow.EndC
+  9	Statement
+  9	Paper.Extension
+  9	Nc.Cross.Inv
+  9	Nc.Flag.Rank
+  9	Nc.G.Exact
+  9	Nc.Tow.EndA
+  9	Nc.Tow.Ever6
+  9	Nc.Tow.Rank
+  9	Nc.Tow.Slp5
+  8	Nc.RunOne
+  8	Paper.Grids
+  8	Nc.Cut.Codes
+  8	Nc.Dl.Phases
+  8	Nc.End.Thm
+  8	Nc.Price.BorderSum
+  8	Nc.Rate.Truncate
+  8	Nc.Sort.RunVal
+  8	Nc.Uni.Exist
+  8	Ov.Duality.PreSpec
+  7	Nc.Dl.Bd2
+  7	Nc.G.RouteFacts
+  7	Nc.Grp.SumRole
+  7	Nc.Tow.CapOk
+  6	Paper.States
+  6	Nc.CaseI.Lower
+  6	Nc.Dl.Facts
+  6	Nc.Flag.Main
+  6	Nc.Tower.Chain
+  5	NS1.Diag
+  5	Nc.PermSum
+  5	Nc.CaseI.Cube
+  5	Nc.Cross.Split
+  5	Nc.Dl.DealThm
+  5	Nc.Rate.Defs
+  5	Nc.Tape.Run
+  5	Nc.Tow.Ever7
+  5	Nc.Tow.FromPriceK
+  4	Nc.LowDegree
+  4	Paper.LowDeg
+  4	Paper.Postpone
+  4	Paper.UniversalSteps
+  4	Nc.Cross.Data
+  4	Nc.Tow.PlaceE
+  4	Nc.Vp.Main
+  4	Ov.Duality.Cert
+  3	Solution
+  3	NS1.Finite
+  3	Nc.PermPad
+  3	Paper.HcGrid
+  3	Nc.Acc.Line
+  3	Nc.Cut.Facts
+  3	Nc.Price.Network
+  2	Nc.WidePerm
+  2	Paper.LowDegChains
+  2	Paper.Tower
+  2	Nc.CaseI.Geo
+  2	Nc.Cut.StartB
+  2	Nc.Dl.Cost
+  2	Nc.Flag.Num
+  2	Nc.Grp.GroupThm
+  2	Nc.Plus.Interface
+  2	Nc.Plus.UnitBits
+  2	Nc.Price.LawF
+  2	Nc.Rate.Transfer
+  1	LtsBridgeMain
+  1	Paper.Runnet
+  1	Paper.Transfer
+  1	Nc.Cat.Prod
+  1	Nc.Cross.One
+  1	Nc.Cut.Exact
+  1	Nc.Cut.Slp
+  1	Nc.Dl.Last
+  1	Nc.End.Run
+  1	Nc.Flag.Avg
+  1	Nc.Flag.Cases
+IN AFSLUITING: Solution.separation (module Solution)
+IN AFSLUITING: Statement.Separation (module Statement)
+IN AFSLUITING: LtsBridge.bridge (module LtsBridge)
+KERNELAUDIT: OK
+exit 0 na 97 s
+--- KernelAudit Statement.Separation := Solution.separation
+modules geïmporteerd: 10819
+formulering Statement.Separation uit module Statement, universes [u]
+stelling Solution.separation uit module Solution, universes [u]
+KERNEL: Solution.separation heeft het type Statement.Separation (geaccepteerd)
+formulering gebruikt 6460 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 60965 constanten, waarvan 9688 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 60965 constanten naar module (eerste passende groep):
+  Paper: 1676 constanten uit 39 modules
+  Nc: 6742 constanten uit 233 modules
+  Ov: 233 constanten uit 11 modules
+  NS1: 1034 constanten uit 22 modules
+  Solution: 3 constanten uit 1 modules
+  Statement: 9 constanten uit 1 modules
+  Brug: 0 constanten uit 0 modules
+  LtsChallenge: 0 constanten uit 0 modules
+  PermChallenge: 0 constanten uit 0 modules
+  Mathlib: 43409 constanten uit 1571 modules
+  Batteries: 205 constanten uit 12 modules
+  Lean-kern: 7653 constanten uit 138 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 60965 (moet 60965 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  251	Nc.Uni.Alpha
+  228	Nc.Uni.Rules
+  225	Paper.Tree
+  197	NS1.Machine
+  160	Nc.Dl.Tab
+  159	Nc.Dl.SizeDeal
+  149	Paper.Pieces
+  145	Paper.Cuts
+  131	Paper.Groups
+  126	Nc.Hc.Grid
+  119	Nc.Tow.Net
+  114	Nc.G.Defs
+  109	NS1.Guess
+  101	NS1.Lists
+  95	Paper.Alternative
+  93	Paper.Fan
+  91	Nc.Tow.Flow
+  90	Paper.NoAcc
+  90	Nc.Hc.Segments
+  85	Paper.Next
+  84	NS1.DSteps
+  82	Nc.Tower.Inst
+  81	Nc.Uni.PM
+  77	Nc.Tower.Ring
+  76	NS1.Postpone
+  74	Nc.Dl.Num0
+  74	Nc.Tower.Words
+  70	Paper.Circuit
+  70	Paper.Heavy
+  70	Nc.Grp.GroupProg
+  69	Nc.Dl.Run
+  67	Nc.Grp.Trans
+  66	Nc.Uni.Prog
+  66	Nc.Uni.SpecU
+  65	Nc.Flag.Uni
+  64	Nc.Grp.Seg
+  63	NS1.Comp
+  62	Nc.Flag.Words
+  61	Nc.Dl.Scr
+  61	Nc.Tow.Slp0
+  56	Nc.Tower.Grp
+  55	Nc.SlpCalc
+  54	Nc.Tow.Defs
+  53	Nc.Final.CClasses
+  53	Nc.Uni.Vals
+  52	Paper.Flat
+  52	Nc.Tow.Cst
+  50	NS1.Budget
+  50	Nc.G.PlayThm
+  50	Nc.Grp.GrpTime
+  50	Nc.Uni.Trace
+  49	Nc.Acc.Prog
+  49	Nc.Tow.Slp4
+  49	Nc.Uni.SpecU2
+  48	Nc.Uni.EvThm
+  47	Paper.Rate
+  46	Nc.Dl.SizeScript
+  43	Nc.Cat.Mean
+  43	Nc.Grp.Lang
+  41	Nc.G.Move
+  41	Nc.Grp.StepBase
+  40	Paper.CircuitPhi
+  40	Nc.Tow.Slp3
+  39	NS1.OneCut
+  39	Nc.Acc.Loop
+  38	Nc.RunGood
+  38	Nc.RunMn
+  38	Nc.RunSum
+  38	Nc.Acc.Trie
+  38	Nc.Dl.Bd3
+  38	Nc.Flag.Exchange
+  38	Nc.Grp.GrpSteps
+  38	Nc.Grp.Put
+  38	Nc.Sort.Runs
+  38	Nc.Tow.Slp1
+  38	Nc.Tow.Slp2
+  38	Ov.Core.Basic
+  37	Nc.Dl.Bd1
+  37	Nc.Grp.BaseProg
+  36	NS1.Accel
+  36	NS1.EvalThm
+  36	Paper.Means
+  36	Nc.Acc.CompK
+  36	Nc.Tape.Task
+  36	Nc.Tow.Relay
+  36	Nc.Tower.Tower
+  36	Nc.Uni.EvalU
+  35	Nc.CaseI.Multi
+  35	Nc.Dl.Run2
+  35	Nc.Flag.Walk
+  35	Nc.Tape.ProgRun
+  35	Nc.Tape.Rep
+  35	Nc.Tow.Ok
+  34	Nc.Cross.Meix
+  34	Nc.Tow.Cards
+  34	Nc.Uni.Det
+  33	Nc.PermValiant
+  33	Paper.Identity
+  33	Ov.Duality.Minimal
+  32	NS1.Eval
+  32	Nc.Cat.Window
+  32	Nc.Tape.Hat
+  32	Nc.Uni.Bin
+  31	NS1.Interp
+  31	NS1.Main
+  31	NS1.Step
+  31	Nc.Sort.Radix
+  31	Nc.Tower.Layer
+  31	Nc.Uni.CmpU
+  31	Ov.Core.Tensor
+  30	Paper.Gauges
+  30	Paper.Tensors
+  30	Nc.Cut.Rows
+  30	Nc.Flag.Window
+  30	Nc.Grp.Steps
+  30	Nc.Tower.UT
+  29	Nc.Cross.Count
+  28	Paper.Prices
+  28	Nc.Dl.Names
+  28	Nc.Hc.Vnp
+  28	Nc.Tow.FromPrice
+  28	Nc.Tow.Load2
+  28	Nc.Uni.EvThm3
+  27	Nc.Cross.Near
+  27	Nc.Grp.SumBase
+  27	Nc.Tow.Load0
+  27	Nc.Tow.Load4
+  27	Nc.Tower.Diam
+  26	Nc.RunWord
+  26	Nc.Acc.Main
+  26	Nc.Cut.Groups
+  26	Nc.Flag.Block
+  26	Nc.Flag.Len
+  26	Nc.Tow.Plan
+  26	Ov.Core.Unit
+  25	Paper.Laws
+  25	Paper.Lengths
+  25	Nc.Flag.Act
+  25	Nc.Flag.Blow
+  25	Nc.Grp.RoleProg
+  25	Nc.Grp.Script
+  25	Nc.Grp.StepRole
+  25	Nc.Tow.Ever3
+  25	Nc.Uni.SortU
+  24	NS1.Compose
+  24	Nc.Grp.Base
+  24	Nc.Tow.Ever4
+  24	Nc.Tow.Load
+  24	Nc.Uni.TopU
+  24	Ov.Core.Equi
+  24	Ov.Duality.Abstract
+  23	Nc.Dl.Total
+  23	Nc.Grp.Role
+  23	Nc.Grp.SumSim
+  23	Nc.Tow.Path
+  22	NS1.Deal
+  22	Paper.Fields
+  22	Nc.Dl.Inst
+  22	Nc.Grp.Facts
+  22	Nc.Grp.Pack
+  22	Nc.Tower.Coord
+  21	Nc.RunPerm
+  21	Nc.Flag.Para
+  21	Nc.Grp.SegSum
+  21	Nc.Tape.Refine
+  21	Nc.Tow.EndB
+  21	Ov.Core.Spec
+  20	NS1.Util
+  20	Paper.Toolkit
+  20	Nc.Cat.Core
+  19	Paper.Crossing
+  19	Nc.Cat.Length
+  19	Nc.Flag.Transversal
+  19	Nc.Grp.PutSum
+  19	Nc.Tow.Cap
+  19	Nc.Tow.Load3
+  19	Nc.Uni.EvThm2
+  19	Nc.Uni.LenU
+  19	Nc.Vp.Gen
+  18	Paper.HeavyProg
+  18	Nc.Cut.Blocks
+  18	Nc.Cut.StartA
+  18	Nc.Cut.Units
+  18	Nc.Dl.Cut
+  18	Nc.Price.Basic
+  18	Nc.Tow.Ever2
+  17	Nc.PermGrid
+  17	Paper.Scales
+  17	Nc.Dl.GrpCost
+  17	Nc.Grp.SumPut
+  17	Nc.Tape.Rat
+  16	Nc.PermCoeff
+  16	Nc.Acc.LowDeg
+  16	Nc.G.Start
+  16	Nc.Price.Cover
+  16	Nc.Tow.Ends
+  16	Nc.Tow.Ever1
+  15	NS1.Picks
+  15	NS1.Scale
+  15	Paper.Convex
+  15	Nc.Cat.Len
+  15	Nc.Cut.Play
+  15	Nc.Dl.Code
+  15	Nc.Grp.GrpVal
+  14	NS1.Parts
+  14	Nc.CaseI.Fkl
+  14	Nc.Cat.Space
+  14	Nc.Price.Law
+  14	Nc.Price.Norm
+  13	Nc.CaseI.Hub
+  13	Nc.Cross.Psi
+  13	Nc.Cut.Defs
+  13	Nc.Tow.Tree
+  13	Ov.Core.Network
+  12	Nc.FinDom
+  12	Paper.Curvature
+  12	Nc.Cross.Ident
+  12	Nc.Price.Hyper
+  12	Nc.Tape.Loop
+  12	Nc.Tower.Base
+  12	Nc.Uni.Bounds
+  11	Nc.Dl.Does
+  11	Nc.G.Contract
+  11	Nc.Price.Cross
+  11	Ov.Core.Wire
+  10	Paper.Universal
+  10	Nc.End.PermThm
+  10	Nc.Grp.Group
+  10	Nc.Grp.PutDef
+  10	Nc.Grp.SumSeg
+  10	Nc.Price.BorderFew
+  10	Nc.Sort.Words
+  10	Nc.Tow.EndC
+  9	Paper.Extension
+  9	Nc.Cross.Inv
+  9	Nc.Flag.Rank
+  9	Nc.G.Exact
+  9	Nc.Tow.EndA
+  9	Nc.Tow.Ever6
+  9	Nc.Tow.Rank
+  9	Nc.Tow.Slp5
+  8	Nc.RunOne
+  8	Paper.Grids
+  8	Nc.Cut.Codes
+  8	Nc.Dl.Phases
+  8	Nc.End.Thm
+  8	Nc.Price.BorderSum
+  8	Nc.Rate.Truncate
+  8	Nc.Sort.RunVal
+  8	Nc.Uni.Exist
+  8	Ov.Duality.PreSpec
+  7	Nc.Dl.Bd2
+  7	Nc.G.RouteFacts
+  7	Nc.Grp.SumRole
+  7	Nc.Tow.CapOk
+  6	Paper.States
+  6	Nc.CaseI.Lower
+  6	Nc.Dl.Facts
+  6	Nc.Flag.Main
+  6	Nc.Tower.Chain
+  5	NS1.Diag
+  5	Nc.PermSum
+  5	Nc.CaseI.Cube
+  5	Nc.Cross.Split
+  5	Nc.Dl.DealThm
+  5	Nc.Rate.Defs
+  5	Nc.Tape.Run
+  5	Nc.Tow.Ever7
+  5	Nc.Tow.FromPriceK
+  4	Nc.LowDegree
+  4	Paper.LowDeg
+  4	Paper.Postpone
+  4	Paper.UniversalSteps
+  4	Nc.Cross.Data
+  4	Nc.Tow.PlaceE
+  4	Nc.Vp.Main
+  4	Ov.Duality.Cert
+  3	Solution
+  3	NS1.Finite
+  3	Nc.PermPad
+  3	Paper.HcGrid
+  3	Nc.Acc.Line
+  3	Nc.Cut.Facts
+  3	Nc.Price.Network
+  2	Nc.WidePerm
+  2	Paper.LowDegChains
+  2	Paper.Tower
+  2	Nc.CaseI.Geo
+  2	Nc.Cut.StartB
+  2	Nc.Dl.Cost
+  2	Nc.Flag.Num
+  2	Nc.Grp.GroupThm
+  2	Nc.Plus.Interface
+  2	Nc.Plus.UnitBits
+  2	Nc.Price.LawF
+  2	Nc.Rate.Transfer
+  1	Paper.Runnet
+  1	Paper.Transfer
+  1	Nc.Cat.Prod
+  1	Nc.Cross.One
+  1	Nc.Cut.Exact
+  1	Nc.Cut.Slp
+  1	Nc.Dl.Last
+  1	Nc.End.Run
+  1	Nc.Flag.Avg
+  1	Nc.Flag.Cases
+KERNELAUDIT: OK
+exit 0 na 63 s
+--- KernelAudit Statement.SeparationClosure := Solution.separationClosure
+modules geïmporteerd: 10819
+formulering Statement.SeparationClosure uit module Statement, universes [u]
+stelling Solution.separationClosure uit module Solution, universes [u]
+KERNEL: Solution.separationClosure heeft het type Statement.SeparationClosure (geaccepteerd)
+formulering gebruikt 8060 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 62426 constanten, waarvan 10224 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 62426 constanten naar module (eerste passende groep):
+  Paper: 1927 constanten uit 42 modules
+  Nc: 6802 constanten uit 236 modules
+  Ov: 233 constanten uit 11 modules
+  NS1: 1260 constanten uit 29 modules
+  Solution: 2 constanten uit 1 modules
+  Statement: 12 constanten uit 1 modules
+  Brug: 0 constanten uit 0 modules
+  LtsChallenge: 0 constanten uit 0 modules
+  PermChallenge: 0 constanten uit 0 modules
+  Mathlib: 44292 constanten uit 1586 modules
+  Batteries: 205 constanten uit 12 modules
+  Lean-kern: 7692 constanten uit 138 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 62426 (moet 62426 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  251	Nc.Uni.Alpha
+  228	Nc.Uni.Rules
+  225	Paper.Tree
+  197	NS1.Machine
+  160	Nc.Dl.Tab
+  159	Nc.Dl.SizeDeal
+  150	Paper.ApproxScales
+  149	Paper.Pieces
+  145	Paper.Cuts
+  131	Paper.Groups
+  126	Nc.Hc.Grid
+  119	Nc.Tow.Net
+  114	Nc.G.Defs
+  112	NS1.Guess
+  101	NS1.Lists
+  101	Paper.ApproxRound
+  95	Paper.Alternative
+  93	Paper.Fan
+  91	Nc.Tow.Flow
+  90	Paper.NoAcc
+  90	Nc.Hc.Segments
+  85	Paper.Next
+  84	NS1.DSteps
+  82	Nc.Tower.Inst
+  81	Nc.Uni.PM
+  77	NS1.Postpone
+  77	Nc.Tower.Ring
+  74	Nc.Dl.Num0
+  74	Nc.Tower.Words
+  70	Paper.Heavy
+  70	Nc.Grp.GroupProg
+  69	Nc.Dl.Run
+  67	Nc.Grp.Trans
+  66	Nc.Uni.Prog
+  66	Nc.Uni.SpecU
+  65	Nc.Flag.Uni
+  64	Nc.Grp.Seg
+  63	NS1.Comp
+  62	Nc.Flag.Words
+  61	Paper.Circuit
+  61	Nc.Dl.Scr
+  61	Nc.Tow.Slp0
+  60	NS1.ApproxExtract
+  57	NS1.ApproxOrd
+  56	Nc.Tower.Grp
+  55	Nc.SlpCalc
+  54	Nc.Tow.Defs
+  53	Nc.Uni.Vals
+  52	Nc.Tow.Cst
+  51	Paper.Flat
+  51	Nc.Final.CClasses
+  50	NS1.Budget
+  50	Nc.G.PlayThm
+  50	Nc.Grp.GrpTime
+  50	Nc.Uni.Trace
+  49	Nc.Acc.Prog
+  49	Nc.Tow.Slp4
+  49	Nc.Uni.SpecU2
+  48	Nc.Uni.EvThm
+  46	Nc.Dl.SizeScript
+  46	Nc.Rate.Truncate
+  43	Nc.Cat.Mean
+  43	Nc.Grp.Lang
+  42	Paper.Rate
+  41	Nc.Acc.Trie
+  41	Nc.G.Move
+  41	Nc.Grp.StepBase
+  40	Paper.CircuitPhi
+  40	Nc.Tow.Slp3
+  39	NS1.OneCut
+  39	Nc.Acc.Loop
+  38	Nc.RunGood
+  38	Nc.RunMn
+  38	Nc.RunSum
+  38	Nc.Dl.Bd3
+  38	Nc.Flag.Exchange
+  38	Nc.Grp.GrpSteps
+  38	Nc.Grp.Put
+  38	Nc.Sort.Runs
+  38	Nc.Tow.Slp1
+  38	Nc.Tow.Slp2
+  38	Ov.Core.Basic
+  37	Nc.Dl.Bd1
+  37	Nc.Grp.BaseProg
+  36	NS1.Accel
+  36	NS1.EvalThm
+  36	Paper.Means
+  36	Nc.Acc.CompK
+  36	Nc.Tape.Task
+  36	Nc.Tow.Relay
+  36	Nc.Tower.Tower
+  36	Nc.Uni.EvalU
+  35	NS1.ApproxBack
+  35	Nc.CaseI.Multi
+  35	Nc.Dl.Run2
+  35	Nc.Flag.Walk
+  35	Nc.Tape.ProgRun
+  35	Nc.Tape.Rep
+  35	Nc.Tow.Ok
+  34	Nc.Cross.Meix
+  34	Nc.Tow.Cards
+  34	Nc.Uni.Det
+  33	Nc.PermValiant
+  33	Paper.Identity
+  33	Ov.Duality.Minimal
+  32	NS1.Eval
+  32	Nc.Cat.Window
+  32	Nc.Tape.Hat
+  32	Nc.Uni.Bin
+  31	NS1.Interp
+  31	NS1.Main
+  31	NS1.Step
+  31	Nc.Sort.Radix
+  31	Nc.Tower.Layer
+  31	Nc.Uni.CmpU
+  31	Ov.Core.Tensor
+  30	Paper.Approximate
+  30	Paper.Gauges
+  30	Paper.Tensors
+  30	Nc.Cut.Rows
+  30	Nc.Flag.Window
+  30	Nc.Grp.Steps
+  30	Nc.Tower.UT
+  29	Nc.Cross.Count
+  28	Paper.Prices
+  28	Nc.Dl.Names
+  28	Nc.Hc.Vnp
+  28	Nc.Tow.FromPrice
+  28	Nc.Tow.Load2
+  28	Nc.Uni.EvThm3
+  27	Nc.Cross.Near
+  27	Nc.Grp.SumBase
+  27	Nc.Tow.Load0
+  27	Nc.Tow.Load4
+  27	Nc.Tower.Diam
+  26	NS1.ApproxRound
+  26	Nc.RunWord
+  26	Nc.Acc.Main
+  26	Nc.Cut.Groups
+  26	Nc.Flag.Block
+  26	Nc.Flag.Len
+  26	Nc.Tow.Plan
+  26	Ov.Core.Unit
+  25	NS1.ApproxAdd
+  25	Paper.Laws
+  25	Paper.Lengths
+  25	Nc.Flag.Act
+  25	Nc.Flag.Blow
+  25	Nc.Grp.RoleProg
+  25	Nc.Grp.Script
+  25	Nc.Grp.StepRole
+  25	Nc.Tow.Ever3
+  25	Nc.Uni.SortU
+  24	NS1.Compose
+  24	Nc.Grp.Base
+  24	Nc.Tow.Ever4
+  24	Nc.Tow.Load
+  24	Nc.Uni.TopU
+  24	Ov.Core.Equi
+  24	Ov.Duality.Abstract
+  23	Nc.Dl.Total
+  23	Nc.Grp.Role
+  23	Nc.Grp.SumSim
+  23	Nc.Tow.Path
+  22	NS1.Deal
+  22	Nc.Dl.Inst
+  22	Nc.Grp.Facts
+  22	Nc.Grp.Pack
+  22	Nc.Tower.Coord
+  21	Nc.RunPerm
+  21	Nc.Flag.Para
+  21	Nc.Grp.SegSum
+  21	Nc.Tape.Refine
+  21	Nc.Tow.EndB
+  21	Ov.Core.Spec
+  20	NS1.Util
+  20	Paper.Toolkit
+  20	Nc.Cat.Core
+  19	Paper.Crossing
+  19	Nc.Cat.Length
+  19	Nc.Flag.Transversal
+  19	Nc.Grp.PutSum
+  19	Nc.Tow.Cap
+  19	Nc.Tow.Load3
+  19	Nc.Uni.EvThm2
+  19	Nc.Uni.LenU
+  19	Nc.Vp.Gen
+  18	Paper.HeavyProg
+  18	Nc.Cut.Blocks
+  18	Nc.Cut.StartA
+  18	Nc.Cut.Units
+  18	Nc.Dl.Cut
+  18	Nc.Price.Basic
+  18	Nc.Tow.Ever2
+  17	Nc.PermGrid
+  17	Nc.Acc.LowDeg
+  17	Nc.Dl.GrpCost
+  17	Nc.Grp.SumPut
+  17	Nc.Tape.Rat
+  16	NS1.ApproxMain
+  16	Nc.PermCoeff
+  16	Nc.G.Start
+  16	Nc.Price.Cover
+  16	Nc.Tow.Ends
+  16	Nc.Tow.Ever1
+  15	NS1.Picks
+  15	NS1.Scale
+  15	Paper.Fields
+  15	Nc.Cat.Len
+  15	Nc.Cut.Play
+  15	Nc.Dl.Code
+  15	Nc.Grp.GrpVal
+  14	NS1.Parts
+  14	Paper.Convex
+  14	Nc.CaseI.Fkl
+  14	Nc.Cat.Space
+  14	Nc.Price.Law
+  14	Nc.Price.Norm
+  13	Nc.CaseI.Hub
+  13	Nc.Cross.Psi
+  13	Nc.Cut.Defs
+  13	Nc.Tow.Tree
+  13	Ov.Core.Network
+  12	Nc.FinDom
+  12	Paper.Curvature
+  12	Nc.Cross.Ident
+  12	Nc.Price.Hyper
+  12	Nc.Tape.Loop
+  12	Nc.Tower.Base
+  12	Nc.Uni.Bounds
+  11	Paper.Scales
+  11	Nc.Dl.Does
+  11	Nc.G.Contract
+  11	Nc.Price.Cross
+  11	Ov.Core.Wire
+  10	Paper.Universal
+  10	Nc.End.PermThm
+  10	Nc.Grp.Group
+  10	Nc.Grp.PutDef
+  10	Nc.Grp.SumSeg
+  10	Nc.Sort.Words
+  10	Nc.Tow.EndC
+  9	Paper.Extension
+  9	Nc.Cross.Inv
+  9	Nc.Flag.Rank
+  9	Nc.G.Exact
+  9	Nc.Price.BorderFew
+  9	Nc.Tow.EndA
+  9	Nc.Tow.Ever6
+  9	Nc.Tow.Rank
+  9	Nc.Tow.Slp5
+  8	Nc.RunOne
+  8	Nc.Acc.ApproxMain
+  8	Nc.Cut.Codes
+  8	Nc.Dl.Phases
+  8	Nc.End.Thm
+  8	Nc.Price.BorderSum
+  8	Nc.Sort.RunVal
+  8	Nc.Uni.Exist
+  8	Ov.Duality.PreSpec
+  7	Paper.Grids
+  7	Nc.Dl.Bd2
+  7	Nc.End.ApproxThm
+  7	Nc.G.RouteFacts
+  7	Nc.Grp.SumRole
+  7	Nc.Rate.Defs
+  7	Nc.Tow.CapOk
+  6	Paper.States
+  6	Nc.CaseI.Lower
+  6	Nc.Dl.Facts
+  6	Nc.Flag.Main
+  6	Nc.Tower.Chain
+  5	NS1.Diag
+  5	Nc.PermSum
+  5	Nc.Acc.Line
+  5	Nc.CaseI.Cube
+  5	Nc.Cross.Split
+  5	Nc.Dl.DealThm
+  5	Nc.Tape.Run
+  5	Nc.Tow.Ever7
+  5	Nc.Tow.FromPriceK
+  4	Nc.LowDegree
+  4	Paper.LowDeg
+  4	Paper.Postpone
+  4	Paper.UniversalSteps
+  4	Nc.Cross.Data
+  4	Nc.Tow.PlaceE
+  4	Nc.Vp.Main
+  4	Ov.Duality.Cert
+  3	NS1.ApproxScale
+  3	NS1.Finite
+  3	Nc.PermPad
+  3	Paper.HcGrid
+  3	Nc.Cut.Facts
+  3	Nc.Price.Network
+  3	Nc.Rate.Transfer
+  2	Solution
+  2	Nc.WidePerm
+  2	Paper.LowDegChains
+  2	Paper.Tower
+  2	Nc.CaseI.Geo
+  2	Nc.Cut.StartB
+  2	Nc.Dl.Cost
+  2	Nc.Flag.Num
+  2	Nc.Grp.GroupThm
+  2	Nc.Plus.Interface
+  2	Nc.Plus.UnitBits
+  2	Nc.Price.LawF
+  1	Paper.Runnet
+  1	Paper.Transfer
+  1	Nc.Cat.Prod
+  1	Nc.Cross.One
+  1	Nc.Cut.Exact
+  1	Nc.Cut.Slp
+  1	Nc.Dl.Last
+  1	Nc.End.Run
+  1	Nc.Flag.Avg
+  1	Nc.Flag.Cases
+  1	Nc.Rate.Circuit
+KERNELAUDIT: OK
+exit 0 na 66 s
+--- KernelAudit Statement.MainTheorem := Solution.mainTheorem
+modules geïmporteerd: 10819
+formulering Statement.MainTheorem uit module Statement, universes [u]
+stelling Solution.mainTheorem uit module Solution, universes [u]
+KERNEL: Solution.mainTheorem heeft het type Statement.MainTheorem (geaccepteerd)
+formulering gebruikt 16901 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 60868 constanten, waarvan 9606 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 60868 constanten naar module (eerste passende groep):
+  Paper: 1668 constanten uit 39 modules
+  Nc: 6670 constanten uit 232 modules
+  Ov: 233 constanten uit 11 modules
+  NS1: 1034 constanten uit 22 modules
+  Solution: 1 constanten uit 1 modules
+  Statement: 7 constanten uit 1 modules
+  Brug: 0 constanten uit 0 modules
+  LtsChallenge: 0 constanten uit 0 modules
+  PermChallenge: 0 constanten uit 0 modules
+  Mathlib: 43397 constanten uit 1571 modules
+  Batteries: 204 constanten uit 12 modules
+  Lean-kern: 7653 constanten uit 138 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 60868 (moet 60868 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  251	Nc.Uni.Alpha
+  228	Nc.Uni.Rules
+  225	Paper.Tree
+  197	NS1.Machine
+  160	Nc.Dl.Tab
+  159	Nc.Dl.SizeDeal
+  149	Paper.Pieces
+  145	Paper.Cuts
+  131	Paper.Groups
+  126	Nc.Hc.Grid
+  119	Nc.Tow.Net
+  114	Nc.G.Defs
+  109	NS1.Guess
+  101	NS1.Lists
+  95	Paper.Alternative
+  93	Paper.Fan
+  91	Nc.Tow.Flow
+  90	Paper.NoAcc
+  90	Nc.Hc.Segments
+  85	Paper.Next
+  84	NS1.DSteps
+  82	Nc.Tower.Inst
+  81	Nc.Uni.PM
+  77	Nc.Tower.Ring
+  76	NS1.Postpone
+  74	Nc.Dl.Num0
+  74	Nc.Tower.Words
+  70	Paper.Circuit
+  70	Paper.Heavy
+  70	Nc.Grp.GroupProg
+  69	Nc.Dl.Run
+  67	Nc.Grp.Trans
+  66	Nc.Uni.Prog
+  66	Nc.Uni.SpecU
+  65	Nc.Flag.Uni
+  64	Nc.Grp.Seg
+  63	NS1.Comp
+  62	Nc.Flag.Words
+  61	Nc.Dl.Scr
+  61	Nc.Tow.Slp0
+  56	Nc.Tower.Grp
+  55	Nc.SlpCalc
+  54	Nc.Tow.Defs
+  53	Nc.Uni.Vals
+  52	Paper.Flat
+  52	Nc.Tow.Cst
+  50	NS1.Budget
+  50	Nc.G.PlayThm
+  50	Nc.Grp.GrpTime
+  50	Nc.Uni.Trace
+  49	Nc.Acc.Prog
+  49	Nc.Tow.Slp4
+  49	Nc.Uni.SpecU2
+  48	Nc.Uni.EvThm
+  46	Paper.Rate
+  46	Nc.Dl.SizeScript
+  43	Nc.Cat.Mean
+  43	Nc.Grp.Lang
+  41	Nc.G.Move
+  41	Nc.Grp.StepBase
+  40	Paper.CircuitPhi
+  40	Nc.Tow.Slp3
+  39	NS1.OneCut
+  39	Nc.Acc.Loop
+  38	Nc.RunGood
+  38	Nc.RunMn
+  38	Nc.RunSum
+  38	Nc.Acc.Trie
+  38	Nc.Dl.Bd3
+  38	Nc.Flag.Exchange
+  38	Nc.Grp.GrpSteps
+  38	Nc.Grp.Put
+  38	Nc.Sort.Runs
+  38	Nc.Tow.Slp1
+  38	Nc.Tow.Slp2
+  38	Ov.Core.Basic
+  37	Nc.Dl.Bd1
+  37	Nc.Grp.BaseProg
+  36	NS1.Accel
+  36	NS1.EvalThm
+  36	Paper.Means
+  36	Nc.Acc.CompK
+  36	Nc.Tape.Task
+  36	Nc.Tow.Relay
+  36	Nc.Tower.Tower
+  36	Nc.Uni.EvalU
+  35	Nc.CaseI.Multi
+  35	Nc.Dl.Run2
+  35	Nc.Flag.Walk
+  35	Nc.Tape.ProgRun
+  35	Nc.Tape.Rep
+  35	Nc.Tow.Ok
+  34	Nc.Cross.Meix
+  34	Nc.Tow.Cards
+  34	Nc.Uni.Det
+  33	Nc.PermValiant
+  33	Paper.Identity
+  33	Ov.Duality.Minimal
+  32	NS1.Eval
+  32	Nc.Cat.Window
+  32	Nc.Tape.Hat
+  32	Nc.Uni.Bin
+  31	NS1.Interp
+  31	NS1.Main
+  31	NS1.Step
+  31	Nc.Sort.Radix
+  31	Nc.Tower.Layer
+  31	Nc.Uni.CmpU
+  31	Ov.Core.Tensor
+  30	Paper.Gauges
+  30	Paper.Tensors
+  30	Nc.Cut.Rows
+  30	Nc.Flag.Window
+  30	Nc.Grp.Steps
+  30	Nc.Tower.UT
+  29	Nc.Cross.Count
+  28	Paper.Prices
+  28	Nc.Dl.Names
+  28	Nc.Tow.FromPrice
+  28	Nc.Tow.Load2
+  28	Nc.Uni.EvThm3
+  27	Nc.Cross.Near
+  27	Nc.Grp.SumBase
+  27	Nc.Tow.Load0
+  27	Nc.Tow.Load4
+  27	Nc.Tower.Diam
+  26	Nc.RunWord
+  26	Nc.Acc.Main
+  26	Nc.Cut.Groups
+  26	Nc.Flag.Block
+  26	Nc.Flag.Len
+  26	Nc.Tow.Plan
+  26	Ov.Core.Unit
+  25	Paper.Laws
+  25	Paper.Lengths
+  25	Nc.Flag.Act
+  25	Nc.Flag.Blow
+  25	Nc.Grp.RoleProg
+  25	Nc.Grp.Script
+  25	Nc.Grp.StepRole
+  25	Nc.Tow.Ever3
+  25	Nc.Uni.SortU
+  24	NS1.Compose
+  24	Nc.Grp.Base
+  24	Nc.Tow.Ever4
+  24	Nc.Tow.Load
+  24	Nc.Uni.TopU
+  24	Ov.Core.Equi
+  24	Ov.Duality.Abstract
+  23	Nc.Dl.Total
+  23	Nc.Grp.Role
+  23	Nc.Grp.SumSim
+  23	Nc.Tow.Path
+  22	NS1.Deal
+  22	Nc.Dl.Inst
+  22	Nc.Grp.Facts
+  22	Nc.Grp.Pack
+  22	Nc.Tower.Coord
+  21	Nc.RunPerm
+  21	Nc.Flag.Para
+  21	Nc.Grp.SegSum
+  21	Nc.Tape.Refine
+  21	Nc.Tow.EndB
+  21	Ov.Core.Spec
+  20	NS1.Util
+  20	Paper.Toolkit
+  20	Nc.Cat.Core
+  19	Paper.Crossing
+  19	Nc.Cat.Length
+  19	Nc.Flag.Transversal
+  19	Nc.Grp.PutSum
+  19	Nc.Tow.Cap
+  19	Nc.Tow.Load3
+  19	Nc.Uni.EvThm2
+  19	Nc.Uni.LenU
+  19	Nc.Vp.Gen
+  18	Paper.HeavyProg
+  18	Nc.Cut.Blocks
+  18	Nc.Cut.StartA
+  18	Nc.Cut.Units
+  18	Nc.Dl.Cut
+  18	Nc.Price.Basic
+  18	Nc.Tow.Ever2
+  17	Nc.PermGrid
+  17	Paper.Scales
+  17	Nc.Dl.GrpCost
+  17	Nc.Grp.SumPut
+  17	Nc.Tape.Rat
+  16	Nc.PermCoeff
+  16	Nc.Acc.LowDeg
+  16	Nc.G.Start
+  16	Nc.Price.Cover
+  16	Nc.Tow.Ends
+  16	Nc.Tow.Ever1
+  15	NS1.Picks
+  15	NS1.Scale
+  15	Paper.Convex
+  15	Paper.Fields
+  15	Nc.Cat.Len
+  15	Nc.Cut.Play
+  15	Nc.Dl.Code
+  15	Nc.Grp.GrpVal
+  14	NS1.Parts
+  14	Nc.CaseI.Fkl
+  14	Nc.Cat.Space
+  14	Nc.Price.Law
+  14	Nc.Price.Norm
+  13	Nc.CaseI.Hub
+  13	Nc.Cross.Psi
+  13	Nc.Cut.Defs
+  13	Nc.Tow.Tree
+  13	Ov.Core.Network
+  12	Nc.FinDom
+  12	Paper.Curvature
+  12	Nc.Cross.Ident
+  12	Nc.Price.Hyper
+  12	Nc.Tape.Loop
+  12	Nc.Tower.Base
+  12	Nc.Uni.Bounds
+  11	Nc.Dl.Does
+  11	Nc.G.Contract
+  11	Nc.Price.Cross
+  11	Ov.Core.Wire
+  10	Paper.Universal
+  10	Nc.End.PermThm
+  10	Nc.Grp.Group
+  10	Nc.Grp.PutDef
+  10	Nc.Grp.SumSeg
+  10	Nc.Price.BorderFew
+  10	Nc.Sort.Words
+  10	Nc.Tow.EndC
+  9	Paper.Extension
+  9	Nc.Cross.Inv
+  9	Nc.Final.CClasses
+  9	Nc.Flag.Rank
+  9	Nc.G.Exact
+  9	Nc.Tow.EndA
+  9	Nc.Tow.Ever6
+  9	Nc.Tow.Rank
+  9	Nc.Tow.Slp5
+  8	Nc.RunOne
+  8	Paper.Grids
+  8	Nc.Cut.Codes
+  8	Nc.Dl.Phases
+  8	Nc.End.Thm
+  8	Nc.Price.BorderSum
+  8	Nc.Rate.Truncate
+  8	Nc.Sort.RunVal
+  8	Nc.Uni.Exist
+  8	Ov.Duality.PreSpec
+  7	Nc.Dl.Bd2
+  7	Nc.G.RouteFacts
+  7	Nc.Grp.SumRole
+  7	Nc.Tow.CapOk
+  6	Paper.States
+  6	Nc.CaseI.Lower
+  6	Nc.Dl.Facts
+  6	Nc.Flag.Main
+  6	Nc.Tower.Chain
+  5	NS1.Diag
+  5	Nc.PermSum
+  5	Nc.CaseI.Cube
+  5	Nc.Cross.Split
+  5	Nc.Dl.DealThm
+  5	Nc.Rate.Defs
+  5	Nc.Tape.Run
+  5	Nc.Tow.Ever7
+  5	Nc.Tow.FromPriceK
+  4	Nc.LowDegree
+  4	Paper.LowDeg
+  4	Paper.Postpone
+  4	Paper.UniversalSteps
+  4	Nc.Cross.Data
+  4	Nc.Tow.PlaceE
+  4	Nc.Vp.Main
+  4	Ov.Duality.Cert
+  3	NS1.Finite
+  3	Nc.PermPad
+  3	Paper.HcGrid
+  3	Nc.Acc.Line
+  3	Nc.Cut.Facts
+  3	Nc.Price.Network
+  2	Nc.WidePerm
+  2	Paper.LowDegChains
+  2	Paper.Tower
+  2	Nc.CaseI.Geo
+  2	Nc.Cut.StartB
+  2	Nc.Dl.Cost
+  2	Nc.Flag.Num
+  2	Nc.Grp.GroupThm
+  2	Nc.Plus.Interface
+  2	Nc.Plus.UnitBits
+  2	Nc.Price.LawF
+  2	Nc.Rate.Transfer
+  1	Solution
+  1	Paper.Runnet
+  1	Paper.Transfer
+  1	Nc.Cat.Prod
+  1	Nc.Cross.One
+  1	Nc.Cut.Exact
+  1	Nc.Cut.Slp
+  1	Nc.Dl.Last
+  1	Nc.End.Run
+  1	Nc.Flag.Avg
+  1	Nc.Flag.Cases
+KERNELAUDIT: OK
+exit 0 na 66 s
+--- KernelAudit Statement.MainTheoremApprox := Solution.mainTheoremApprox
+modules geïmporteerd: 10819
+formulering Statement.MainTheoremApprox uit module Statement, universes [u]
+stelling Solution.mainTheoremApprox uit module Solution, universes [u]
+KERNEL: Solution.mainTheoremApprox heeft het type Statement.MainTheoremApprox (geaccepteerd)
+formulering gebruikt 17537 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 62422 constanten, waarvan 10223 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 62422 constanten naar module (eerste passende groep):
+  Paper: 1927 constanten uit 42 modules
+  Nc: 6802 constanten uit 236 modules
+  Ov: 233 constanten uit 11 modules
+  NS1: 1260 constanten uit 29 modules
+  Solution: 1 constanten uit 1 modules
+  Statement: 9 constanten uit 1 modules
+  Brug: 0 constanten uit 0 modules
+  LtsChallenge: 0 constanten uit 0 modules
+  PermChallenge: 0 constanten uit 0 modules
+  Mathlib: 44292 constanten uit 1586 modules
+  Batteries: 205 constanten uit 12 modules
+  Lean-kern: 7692 constanten uit 138 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 62422 (moet 62422 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  251	Nc.Uni.Alpha
+  228	Nc.Uni.Rules
+  225	Paper.Tree
+  197	NS1.Machine
+  160	Nc.Dl.Tab
+  159	Nc.Dl.SizeDeal
+  150	Paper.ApproxScales
+  149	Paper.Pieces
+  145	Paper.Cuts
+  131	Paper.Groups
+  126	Nc.Hc.Grid
+  119	Nc.Tow.Net
+  114	Nc.G.Defs
+  112	NS1.Guess
+  101	NS1.Lists
+  101	Paper.ApproxRound
+  95	Paper.Alternative
+  93	Paper.Fan
+  91	Nc.Tow.Flow
+  90	Paper.NoAcc
+  90	Nc.Hc.Segments
+  85	Paper.Next
+  84	NS1.DSteps
+  82	Nc.Tower.Inst
+  81	Nc.Uni.PM
+  77	NS1.Postpone
+  77	Nc.Tower.Ring
+  74	Nc.Dl.Num0
+  74	Nc.Tower.Words
+  70	Paper.Heavy
+  70	Nc.Grp.GroupProg
+  69	Nc.Dl.Run
+  67	Nc.Grp.Trans
+  66	Nc.Uni.Prog
+  66	Nc.Uni.SpecU
+  65	Nc.Flag.Uni
+  64	Nc.Grp.Seg
+  63	NS1.Comp
+  62	Nc.Flag.Words
+  61	Paper.Circuit
+  61	Nc.Dl.Scr
+  61	Nc.Tow.Slp0
+  60	NS1.ApproxExtract
+  57	NS1.ApproxOrd
+  56	Nc.Tower.Grp
+  55	Nc.SlpCalc
+  54	Nc.Tow.Defs
+  53	Nc.Uni.Vals
+  52	Nc.Tow.Cst
+  51	Paper.Flat
+  51	Nc.Final.CClasses
+  50	NS1.Budget
+  50	Nc.G.PlayThm
+  50	Nc.Grp.GrpTime
+  50	Nc.Uni.Trace
+  49	Nc.Acc.Prog
+  49	Nc.Tow.Slp4
+  49	Nc.Uni.SpecU2
+  48	Nc.Uni.EvThm
+  46	Nc.Dl.SizeScript
+  46	Nc.Rate.Truncate
+  43	Nc.Cat.Mean
+  43	Nc.Grp.Lang
+  42	Paper.Rate
+  41	Nc.Acc.Trie
+  41	Nc.G.Move
+  41	Nc.Grp.StepBase
+  40	Paper.CircuitPhi
+  40	Nc.Tow.Slp3
+  39	NS1.OneCut
+  39	Nc.Acc.Loop
+  38	Nc.RunGood
+  38	Nc.RunMn
+  38	Nc.RunSum
+  38	Nc.Dl.Bd3
+  38	Nc.Flag.Exchange
+  38	Nc.Grp.GrpSteps
+  38	Nc.Grp.Put
+  38	Nc.Sort.Runs
+  38	Nc.Tow.Slp1
+  38	Nc.Tow.Slp2
+  38	Ov.Core.Basic
+  37	Nc.Dl.Bd1
+  37	Nc.Grp.BaseProg
+  36	NS1.Accel
+  36	NS1.EvalThm
+  36	Paper.Means
+  36	Nc.Acc.CompK
+  36	Nc.Tape.Task
+  36	Nc.Tow.Relay
+  36	Nc.Tower.Tower
+  36	Nc.Uni.EvalU
+  35	NS1.ApproxBack
+  35	Nc.CaseI.Multi
+  35	Nc.Dl.Run2
+  35	Nc.Flag.Walk
+  35	Nc.Tape.ProgRun
+  35	Nc.Tape.Rep
+  35	Nc.Tow.Ok
+  34	Nc.Cross.Meix
+  34	Nc.Tow.Cards
+  34	Nc.Uni.Det
+  33	Nc.PermValiant
+  33	Paper.Identity
+  33	Ov.Duality.Minimal
+  32	NS1.Eval
+  32	Nc.Cat.Window
+  32	Nc.Tape.Hat
+  32	Nc.Uni.Bin
+  31	NS1.Interp
+  31	NS1.Main
+  31	NS1.Step
+  31	Nc.Sort.Radix
+  31	Nc.Tower.Layer
+  31	Nc.Uni.CmpU
+  31	Ov.Core.Tensor
+  30	Paper.Approximate
+  30	Paper.Gauges
+  30	Paper.Tensors
+  30	Nc.Cut.Rows
+  30	Nc.Flag.Window
+  30	Nc.Grp.Steps
+  30	Nc.Tower.UT
+  29	Nc.Cross.Count
+  28	Paper.Prices
+  28	Nc.Dl.Names
+  28	Nc.Hc.Vnp
+  28	Nc.Tow.FromPrice
+  28	Nc.Tow.Load2
+  28	Nc.Uni.EvThm3
+  27	Nc.Cross.Near
+  27	Nc.Grp.SumBase
+  27	Nc.Tow.Load0
+  27	Nc.Tow.Load4
+  27	Nc.Tower.Diam
+  26	NS1.ApproxRound
+  26	Nc.RunWord
+  26	Nc.Acc.Main
+  26	Nc.Cut.Groups
+  26	Nc.Flag.Block
+  26	Nc.Flag.Len
+  26	Nc.Tow.Plan
+  26	Ov.Core.Unit
+  25	NS1.ApproxAdd
+  25	Paper.Laws
+  25	Paper.Lengths
+  25	Nc.Flag.Act
+  25	Nc.Flag.Blow
+  25	Nc.Grp.RoleProg
+  25	Nc.Grp.Script
+  25	Nc.Grp.StepRole
+  25	Nc.Tow.Ever3
+  25	Nc.Uni.SortU
+  24	NS1.Compose
+  24	Nc.Grp.Base
+  24	Nc.Tow.Ever4
+  24	Nc.Tow.Load
+  24	Nc.Uni.TopU
+  24	Ov.Core.Equi
+  24	Ov.Duality.Abstract
+  23	Nc.Dl.Total
+  23	Nc.Grp.Role
+  23	Nc.Grp.SumSim
+  23	Nc.Tow.Path
+  22	NS1.Deal
+  22	Nc.Dl.Inst
+  22	Nc.Grp.Facts
+  22	Nc.Grp.Pack
+  22	Nc.Tower.Coord
+  21	Nc.RunPerm
+  21	Nc.Flag.Para
+  21	Nc.Grp.SegSum
+  21	Nc.Tape.Refine
+  21	Nc.Tow.EndB
+  21	Ov.Core.Spec
+  20	NS1.Util
+  20	Paper.Toolkit
+  20	Nc.Cat.Core
+  19	Paper.Crossing
+  19	Nc.Cat.Length
+  19	Nc.Flag.Transversal
+  19	Nc.Grp.PutSum
+  19	Nc.Tow.Cap
+  19	Nc.Tow.Load3
+  19	Nc.Uni.EvThm2
+  19	Nc.Uni.LenU
+  19	Nc.Vp.Gen
+  18	Paper.HeavyProg
+  18	Nc.Cut.Blocks
+  18	Nc.Cut.StartA
+  18	Nc.Cut.Units
+  18	Nc.Dl.Cut
+  18	Nc.Price.Basic
+  18	Nc.Tow.Ever2
+  17	Nc.PermGrid
+  17	Nc.Acc.LowDeg
+  17	Nc.Dl.GrpCost
+  17	Nc.Grp.SumPut
+  17	Nc.Tape.Rat
+  16	NS1.ApproxMain
+  16	Nc.PermCoeff
+  16	Nc.G.Start
+  16	Nc.Price.Cover
+  16	Nc.Tow.Ends
+  16	Nc.Tow.Ever1
+  15	NS1.Picks
+  15	NS1.Scale
+  15	Paper.Fields
+  15	Nc.Cat.Len
+  15	Nc.Cut.Play
+  15	Nc.Dl.Code
+  15	Nc.Grp.GrpVal
+  14	NS1.Parts
+  14	Paper.Convex
+  14	Nc.CaseI.Fkl
+  14	Nc.Cat.Space
+  14	Nc.Price.Law
+  14	Nc.Price.Norm
+  13	Nc.CaseI.Hub
+  13	Nc.Cross.Psi
+  13	Nc.Cut.Defs
+  13	Nc.Tow.Tree
+  13	Ov.Core.Network
+  12	Nc.FinDom
+  12	Paper.Curvature
+  12	Nc.Cross.Ident
+  12	Nc.Price.Hyper
+  12	Nc.Tape.Loop
+  12	Nc.Tower.Base
+  12	Nc.Uni.Bounds
+  11	Paper.Scales
+  11	Nc.Dl.Does
+  11	Nc.G.Contract
+  11	Nc.Price.Cross
+  11	Ov.Core.Wire
+  10	Paper.Universal
+  10	Nc.End.PermThm
+  10	Nc.Grp.Group
+  10	Nc.Grp.PutDef
+  10	Nc.Grp.SumSeg
+  10	Nc.Sort.Words
+  10	Nc.Tow.EndC
+  9	Paper.Extension
+  9	Nc.Cross.Inv
+  9	Nc.Flag.Rank
+  9	Nc.G.Exact
+  9	Nc.Price.BorderFew
+  9	Nc.Tow.EndA
+  9	Nc.Tow.Ever6
+  9	Nc.Tow.Rank
+  9	Nc.Tow.Slp5
+  8	Nc.RunOne
+  8	Nc.Acc.ApproxMain
+  8	Nc.Cut.Codes
+  8	Nc.Dl.Phases
+  8	Nc.End.Thm
+  8	Nc.Price.BorderSum
+  8	Nc.Sort.RunVal
+  8	Nc.Uni.Exist
+  8	Ov.Duality.PreSpec
+  7	Paper.Grids
+  7	Nc.Dl.Bd2
+  7	Nc.End.ApproxThm
+  7	Nc.G.RouteFacts
+  7	Nc.Grp.SumRole
+  7	Nc.Rate.Defs
+  7	Nc.Tow.CapOk
+  6	Paper.States
+  6	Nc.CaseI.Lower
+  6	Nc.Dl.Facts
+  6	Nc.Flag.Main
+  6	Nc.Tower.Chain
+  5	NS1.Diag
+  5	Nc.PermSum
+  5	Nc.Acc.Line
+  5	Nc.CaseI.Cube
+  5	Nc.Cross.Split
+  5	Nc.Dl.DealThm
+  5	Nc.Tape.Run
+  5	Nc.Tow.Ever7
+  5	Nc.Tow.FromPriceK
+  4	Nc.LowDegree
+  4	Paper.LowDeg
+  4	Paper.Postpone
+  4	Paper.UniversalSteps
+  4	Nc.Cross.Data
+  4	Nc.Tow.PlaceE
+  4	Nc.Vp.Main
+  4	Ov.Duality.Cert
+  3	NS1.ApproxScale
+  3	NS1.Finite
+  3	Nc.PermPad
+  3	Paper.HcGrid
+  3	Nc.Cut.Facts
+  3	Nc.Price.Network
+  3	Nc.Rate.Transfer
+  2	Nc.WidePerm
+  2	Paper.LowDegChains
+  2	Paper.Tower
+  2	Nc.CaseI.Geo
+  2	Nc.Cut.StartB
+  2	Nc.Dl.Cost
+  2	Nc.Flag.Num
+  2	Nc.Grp.GroupThm
+  2	Nc.Plus.Interface
+  2	Nc.Plus.UnitBits
+  2	Nc.Price.LawF
+  1	Solution
+  1	Paper.Runnet
+  1	Paper.Transfer
+  1	Nc.Cat.Prod
+  1	Nc.Cross.One
+  1	Nc.Cut.Exact
+  1	Nc.Cut.Slp
+  1	Nc.Dl.Last
+  1	Nc.End.Run
+  1	Nc.Flag.Avg
+  1	Nc.Flag.Cases
+  1	Nc.Rate.Circuit
+KERNELAUDIT: OK
+exit 0 na 67 s
+--- KernelAudit PermChallenge.PermanentOverReal := Solution.permanent_over_real
+modules geïmporteerd: 10820
+formulering PermChallenge.PermanentOverReal uit module PermChallenge, universes []
+stelling Solution.permanent_over_real uit module Solution, universes []
+KERNEL: Solution.permanent_over_real heeft het type PermChallenge.PermanentOverReal (geaccepteerd)
+formulering gebruikt 16896 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 58121 constanten, waarvan 9363 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 58121 constanten naar module (eerste passende groep):
+  Paper: 1653 constanten uit 36 modules
+  Nc: 6442 constanten uit 228 modules
+  Ov: 233 constanten uit 11 modules
+  NS1: 1034 constanten uit 22 modules
+  Solution: 1 constanten uit 1 modules
+  Statement: 5 constanten uit 1 modules
+  Brug: 0 constanten uit 0 modules
+  LtsChallenge: 0 constanten uit 0 modules
+  PermChallenge: 0 constanten uit 0 modules
+  Mathlib: 40912 constanten uit 1516 modules
+  Batteries: 200 constanten uit 12 modules
+  Lean-kern: 7640 constanten uit 138 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 58121 (moet 58121 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  251	Nc.Uni.Alpha
+  228	Nc.Uni.Rules
+  225	Paper.Tree
+  197	NS1.Machine
+  160	Nc.Dl.Tab
+  159	Nc.Dl.SizeDeal
+  149	Paper.Pieces
+  145	Paper.Cuts
+  131	Paper.Groups
+  119	Nc.Tow.Net
+  114	Nc.G.Defs
+  109	NS1.Guess
+  101	NS1.Lists
+  95	Paper.Alternative
+  93	Paper.Fan
+  91	Nc.Tow.Flow
+  90	Paper.NoAcc
+  85	Paper.Next
+  84	NS1.DSteps
+  82	Nc.Tower.Inst
+  81	Nc.Uni.PM
+  77	Nc.Tower.Ring
+  76	NS1.Postpone
+  74	Nc.Dl.Num0
+  74	Nc.Tower.Words
+  70	Paper.Circuit
+  70	Paper.Heavy
+  70	Nc.Grp.GroupProg
+  69	Nc.Dl.Run
+  67	Nc.Grp.Trans
+  66	Nc.Uni.Prog
+  66	Nc.Uni.SpecU
+  65	Nc.Flag.Uni
+  64	Nc.Grp.Seg
+  63	NS1.Comp
+  62	Nc.Flag.Words
+  61	Nc.Dl.Scr
+  61	Nc.Tow.Slp0
+  56	Nc.Tower.Grp
+  55	Nc.SlpCalc
+  54	Nc.Tow.Defs
+  53	Nc.Uni.Vals
+  52	Nc.Tow.Cst
+  51	Paper.Flat
+  51	Paper.Rate
+  50	NS1.Budget
+  50	Nc.G.PlayThm
+  50	Nc.Grp.GrpTime
+  50	Nc.Uni.Trace
+  49	Nc.Acc.Prog
+  49	Nc.Tow.Slp4
+  49	Nc.Uni.SpecU2
+  48	Nc.Uni.EvThm
+  46	Nc.Dl.SizeScript
+  43	Nc.Cat.Mean
+  43	Nc.Grp.Lang
+  41	Nc.G.Move
+  41	Nc.Grp.StepBase
+  40	Paper.CircuitPhi
+  40	Nc.Tow.Slp3
+  39	NS1.OneCut
+  39	Nc.Acc.Loop
+  38	Nc.RunGood
+  38	Nc.RunMn
+  38	Nc.RunSum
+  38	Nc.Acc.Trie
+  38	Nc.Dl.Bd3
+  38	Nc.Flag.Exchange
+  38	Nc.Grp.GrpSteps
+  38	Nc.Grp.Put
+  38	Nc.Sort.Runs
+  38	Nc.Tow.Slp1
+  38	Nc.Tow.Slp2
+  38	Ov.Core.Basic
+  37	Nc.Dl.Bd1
+  37	Nc.Grp.BaseProg
+  36	NS1.Accel
+  36	NS1.EvalThm
+  36	Paper.Means
+  36	Nc.Acc.CompK
+  36	Nc.Tape.Task
+  36	Nc.Tow.Relay
+  36	Nc.Tower.Tower
+  36	Nc.Uni.EvalU
+  35	Nc.CaseI.Multi
+  35	Nc.Dl.Run2
+  35	Nc.Flag.Walk
+  35	Nc.Tape.ProgRun
+  35	Nc.Tape.Rep
+  35	Nc.Tow.Ok
+  34	Nc.Cross.Meix
+  34	Nc.Tow.Cards
+  34	Nc.Uni.Det
+  33	Nc.PermValiant
+  33	Paper.Identity
+  33	Ov.Duality.Minimal
+  32	NS1.Eval
+  32	Nc.Cat.Window
+  32	Nc.Tape.Hat
+  32	Nc.Uni.Bin
+  31	NS1.Interp
+  31	NS1.Main
+  31	NS1.Step
+  31	Nc.Sort.Radix
+  31	Nc.Tower.Layer
+  31	Nc.Uni.CmpU
+  31	Ov.Core.Tensor
+  30	Paper.Gauges
+  30	Paper.Tensors
+  30	Nc.Cut.Rows
+  30	Nc.Flag.Window
+  30	Nc.Grp.Steps
+  30	Nc.Tower.UT
+  29	Nc.Cross.Count
+  28	Paper.Prices
+  28	Nc.Dl.Names
+  28	Nc.Tow.FromPrice
+  28	Nc.Tow.Load2
+  28	Nc.Uni.EvThm3
+  27	Nc.Cross.Near
+  27	Nc.Grp.SumBase
+  27	Nc.Tow.Load0
+  27	Nc.Tow.Load4
+  27	Nc.Tower.Diam
+  26	Nc.RunWord
+  26	Nc.Acc.Main
+  26	Nc.Cut.Groups
+  26	Nc.Flag.Block
+  26	Nc.Flag.Len
+  26	Nc.Tow.Plan
+  26	Ov.Core.Unit
+  25	Paper.Laws
+  25	Paper.Lengths
+  25	Nc.Flag.Act
+  25	Nc.Flag.Blow
+  25	Nc.Grp.RoleProg
+  25	Nc.Grp.Script
+  25	Nc.Grp.StepRole
+  25	Nc.Tow.Ever3
+  25	Nc.Uni.SortU
+  24	NS1.Compose
+  24	Nc.Grp.Base
+  24	Nc.Tow.Ever4
+  24	Nc.Tow.Load
+  24	Nc.Uni.TopU
+  24	Ov.Core.Equi
+  24	Ov.Duality.Abstract
+  23	Nc.Dl.Total
+  23	Nc.Grp.Role
+  23	Nc.Grp.SumSim
+  23	Nc.Tow.Path
+  22	NS1.Deal
+  22	Nc.Dl.Inst
+  22	Nc.Grp.Facts
+  22	Nc.Grp.Pack
+  22	Nc.Tower.Coord
+  21	Nc.RunPerm
+  21	Nc.Flag.Para
+  21	Nc.Grp.SegSum
+  21	Nc.Tape.Refine
+  21	Nc.Tow.EndB
+  21	Ov.Core.Spec
+  20	NS1.Util
+  20	Paper.Toolkit
+  20	Nc.Cat.Core
+  19	Paper.Crossing
+  19	Nc.Cat.Length
+  19	Nc.Flag.Transversal
+  19	Nc.Grp.PutSum
+  19	Nc.Tow.Cap
+  19	Nc.Tow.Load3
+  19	Nc.Uni.EvThm2
+  19	Nc.Uni.LenU
+  19	Nc.Vp.Gen
+  18	Paper.HeavyProg
+  18	Nc.Cut.Blocks
+  18	Nc.Cut.StartA
+  18	Nc.Cut.Units
+  18	Nc.Dl.Cut
+  18	Nc.Price.Basic
+  18	Nc.Tow.Ever2
+  17	Nc.PermGrid
+  17	Paper.Scales
+  17	Nc.Dl.GrpCost
+  17	Nc.Grp.SumPut
+  17	Nc.Tape.Rat
+  16	Nc.PermCoeff
+  16	Nc.Acc.LowDeg
+  16	Nc.G.Start
+  16	Nc.Price.Cover
+  16	Nc.Tow.Ends
+  16	Nc.Tow.Ever1
+  15	NS1.Picks
+  15	NS1.Scale
+  15	Paper.Convex
+  15	Nc.Cat.Len
+  15	Nc.Cut.Play
+  15	Nc.Dl.Code
+  15	Nc.Grp.GrpVal
+  14	NS1.Parts
+  14	Nc.CaseI.Fkl
+  14	Nc.Cat.Space
+  14	Nc.Price.Law
+  14	Nc.Price.Norm
+  13	Nc.CaseI.Hub
+  13	Nc.Cross.Psi
+  13	Nc.Cut.Defs
+  13	Nc.Tow.Tree
+  13	Ov.Core.Network
+  12	Nc.FinDom
+  12	Paper.Curvature
+  12	Nc.Cross.Ident
+  12	Nc.Price.Hyper
+  12	Nc.Tape.Loop
+  12	Nc.Tower.Base
+  12	Nc.Uni.Bounds
+  11	Nc.Dl.Does
+  11	Nc.G.Contract
+  11	Nc.Price.Cross
+  11	Ov.Core.Wire
+  10	Paper.Universal
+  10	Nc.End.PermThm
+  10	Nc.Grp.Group
+  10	Nc.Grp.PutDef
+  10	Nc.Grp.SumSeg
+  10	Nc.Price.BorderFew
+  10	Nc.Sort.Words
+  10	Nc.Tow.EndC
+  9	Paper.Extension
+  9	Nc.Cross.Inv
+  9	Nc.Flag.Rank
+  9	Nc.G.Exact
+  9	Nc.Tow.EndA
+  9	Nc.Tow.Ever6
+  9	Nc.Tow.Rank
+  9	Nc.Tow.Slp5
+  8	Nc.RunOne
+  8	Paper.Grids
+  8	Nc.Cut.Codes
+  8	Nc.Dl.Phases
+  8	Nc.End.Thm
+  8	Nc.Final.CClasses
+  8	Nc.Price.BorderSum
+  8	Nc.Sort.RunVal
+  8	Nc.Uni.Exist
+  8	Ov.Duality.PreSpec
+  7	Nc.Dl.Bd2
+  7	Nc.G.RouteFacts
+  7	Nc.Grp.SumRole
+  7	Nc.Tow.CapOk
+  6	Paper.States
+  6	Nc.CaseI.Lower
+  6	Nc.Dl.Facts
+  6	Nc.Flag.Main
+  6	Nc.Tower.Chain
+  5	NS1.Diag
+  5	Nc.PermSum
+  5	Nc.CaseI.Cube
+  5	Nc.Cross.Split
+  5	Nc.Dl.DealThm
+  5	Nc.Tape.Run
+  5	Nc.Tow.Ever7
+  5	Nc.Tow.FromPriceK
+  4	Nc.LowDegree
+  4	Paper.LowDeg
+  4	Paper.Postpone
+  4	Paper.UniversalSteps
+  4	Nc.Cross.Data
+  4	Nc.Rate.Defs
+  4	Nc.Tow.PlaceE
+  4	Nc.Vp.Main
+  4	Ov.Duality.Cert
+  3	NS1.Finite
+  3	Nc.PermPad
+  3	Nc.Acc.Line
+  3	Nc.Cut.Facts
+  3	Nc.Price.Network
+  2	Nc.WidePerm
+  2	Paper.LowDegChains
+  2	Paper.Tower
+  2	Nc.CaseI.Geo
+  2	Nc.Cut.StartB
+  2	Nc.Dl.Cost
+  2	Nc.Flag.Num
+  2	Nc.Grp.GroupThm
+  2	Nc.Plus.Interface
+  2	Nc.Plus.UnitBits
+  2	Nc.Price.LawF
+  1	Solution
+  1	Paper.Runnet
+  1	Nc.Cat.Prod
+  1	Nc.Cross.One
+  1	Nc.Cut.Exact
+  1	Nc.Cut.Slp
+  1	Nc.Dl.Last
+  1	Nc.End.Run
+  1	Nc.Flag.Avg
+  1	Nc.Flag.Cases
+KERNELAUDIT: OK
+exit 0 na 63 s
+
+=== [2026-12-02T17:53:21Z] KLAAR (check)
+
+=== [2026-12-02T17:53:21Z] einde check (exit 0)
+memory.max=42949672960 memory.peak=5870022656 memory.current=318291968 
+/dev/nvme1n1    1.8T  1.5T  293G  84% /scratch
+282M	/scratch/vpvnp-487d559/build

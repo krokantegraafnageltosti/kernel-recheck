@@ -1,0 +1,123 @@
+
+=== [2026-12-02T06:38:44Z] 0 omgeving
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+MemTotal:       65768844 kB
+MemAvailable:   51728232 kB
+SwapTotal:       8388604 kB
+vm.max_map_count: 1048576
+/dev/nvme1n1    1.8T  1.4T  314G  82% /work
+elan 4.5.0 (36ddaff58 2026-11-30)
+git version 2.39.5
+curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22 zlib/1.2.13 brotli/1.0.9 zstd/1.5.4 libidn2/2.3.3 libpsl/0.21.2 (+libidn2/2.3.3) libssh2/1.10.0 nghttp2/1.52.0 librtmp/2.3 OpenLDAP/2.5.13
+LEAN_NUM_THREADS=15 (geheugen 62 GB / 4 GB per job, max nproc)
+
+=== [2026-12-02T06:38:44Z] 1 domeinen
+https://github.com -> 200
+https://release-assets.githubusercontent.com -> 404
+https://cache.mathlib.org -> 404
+https://lakecache.blob.core.windows.net -> 400
+
+=== [2026-12-02T06:38:45Z] 2 toolchain leanprover/lean4:v4.34.1
+info: toolchain 'leanprover/lean4:v4.34.1' is already installed
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+
+=== [2026-12-02T06:38:45Z] 3 openai/math @ 3344da59991ed94f9ba711217b29c1d760badfa6
+boom lean/OAI: c2c16f9a3af8a6c31533b7fdf50be11c85e64bdb
+
+=== [2026-12-02T06:38:45Z] 4 lemmata en fixed-point-theorems
+lemmata: patch was al toegepast
+03c3d26c90116e66b41d7ba0141b7792c80ae24eb23109adbcde80a42263c051  /work/sunflower-3344da5/src/math/lean/patches/lemmata-lean4341.patch
+fixed-point-theorems: patch was al toegepast
+d70872e41e80b25191538d1659c4aa3a001349b5bd16f806c9e3833a502516e5  /work/sunflower-3344da5/src/math/lean/patches/fixed-point-theorems-lean4341.patch
+
+=== [2026-12-02T06:38:45Z] 5 werkmap /work/sunflower-3344da5/proj
+a890e6b4c6a3f0a2659940ab1c3f8b1fce7e07de5fefdb6537b393e6cf715f50  /work/sunflower-3344da5/proj/lakefile.toml
+4019feafcb62734a7b02dc72c079bb7d75742fec17a11c97501358e78b33cd35  /work/sunflower-3344da5/proj/lake-manifest.json
+
+=== [2026-12-02T06:38:45Z] 6 Mathlib-cache
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 8908 file(s)
+All targets up-to-date (8923 jobs).
+7.7G	.lake/packages
+449M	/work/sunflower-3344da5/mathlib-cache
+/dev/nvme1n1    1.8T  1.4T  315G  82% /work
+
+=== [2026-12-02T06:38:56Z] 7 lake build OAI.Combinatorics.Sunflower.FixedBase (timeout 20h)
+⚠ [14902/14948] Replayed OAI.LinearAlgebra.MatrixMultiplication.Model
+warning: ../src/math/lean/OAI/LinearAlgebra/MatrixMultiplication/Model.lean:37:7: `eval.match_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+✔ [16207/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarLookupSiteMarkers (332s)
+✔ [16208/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarLookupFragmentRoom (334s)
+✔ [16209/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarLookupBundleDelivery (420s)
+✔ [16210/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarSuppliedHostSource (840s)
+✔ [16211/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarOriginalReportHostHistory (164s)
+✔ [16212/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarHostWordsOnOriginalReports (125s)
+✔ [16213/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarMixedOnOriginalReports (54s)
+✔ [16214/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarLookupBeforeEmission (863s)
+✔ [16215/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarBareOwnedHostWords (428s)
+✔ [16216/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarEmissionRowsOnOriginalReports (97s)
+✔ [16217/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarOriginalSourceCompletion (1596s)
+✔ [16218/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarIssuedRowEmission (1263s)
+✔ [16219/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarEarnedOriginalReportPoints (569s)
+✔ [16220/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarSubstantiatedSources (343s)
+✔ [16221/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarSubstantiatedRegistrations (103s)
+✔ [16222/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarLookupArgumentEmission (702s)
+✔ [16223/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarLookupReportArguments (150s)
+✔ [16224/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarLookupReports (223s)
+✔ [16225/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarGuardedRegisteredPacket (880s)
+✔ [16226/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarFundedRegisteredExecution (518s)
+✔ [16227/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarAdmittedRegisteredExecution (94s)
+✔ [16228/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarReportProgramTerm (4.6s)
+✔ [16229/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarExecutionOnStoredOriginalReports (153s)
+✔ [16230/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarFrozenRun (94s)
+✔ [16231/16237] Built OAI.Computability.BorderVNP.DiagonalCalendarNativeReaderExists (125s)
+✔ [16232/16237] Built OAI.Computability.BorderVNP.DiagonalPaidColumns (5.5s)
+✔ [16233/16237] Built OAI.LinearAlgebra.SpectralBooks.EveryField (5.3s)
+✔ [16234/16237] Built OAI.Combinatorics.Sunflower.PlanarInput (5.3s)
+✔ [16235/16237] Built OAI.Combinatorics.Sunflower.Placement.Rules (5.7s)
+✔ [16236/16237] Built OAI.Combinatorics.Sunflower.RuleDevices (5.7s)
+✔ [16237/16237] Built OAI.Combinatorics.Sunflower.FixedBase (5.3s)
+Build completed successfully (16237 jobs).
+lake build: exit 0 na 65 minuten
+45G	.lake/build
+
+=== [2026-12-02T07:44:48Z] 8 axiomarapport
+d249eee1255e2d1ce600a25bde4e3104c75c690e505ffab263efd9da1e63882e  Audit.lean
+OAI.Combinatorics.Sunflower.erdosRadoSunflower : ∀ (r : ℕ),
+  3 ≤ r →
+    ∃ C,
+      1 ≤ C ∧
+        ∀ (k : ℕ) (α : Type u_1) (F : Finset (Finset α)),
+          (∀ A ∈ F, A.card = k) → C ^ k < F.card → ∃ G ⊆ F, G.card = r ∧ ∃ K, ∀ A ∈ G, ∀ B ∈ G, A ≠ B → A ∩ B = K
+'OAI.Combinatorics.Sunflower.erdosRadoSunflower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sunflowerStatementCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== [2026-12-02T07:44:55Z] 9 brug naar wp-sunflower-conjecture (niet getest, mag mislukken)
+ba47571696902bc2dc70bc3b2565343feb0f01d44bd4b37cf789bbe03f006d17  Bridge.lean
+'SunflowerBridge.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== [2026-12-02T07:45:01Z] 10 vastlegging
+openai/math: 3344da59991ed94f9ba711217b29c1d760badfa6  boom lean/OAI: c2c16f9a3af8a6c31533b7fdf50be11c85e64bdb
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+Cli: e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+LeanSearchClient: ddf04cf3949fa556442341e87d47f9f6e6074707
+Qq: 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+aesop: 355695d523e41d0554926416cba2a2b3544fbbc9
+batteries: f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+importGraph: e928b72544873815af278d38681b31c0293588e3
+mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612
+plausible: 118aa17ee84656b8bd727fef7c458ee8c833385c
+proofwidgets: 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+lemmata: a2dd430f283febd755a6ee6932d0b0fdabfb330c (+ patch)
+fixed-point-theorems: 770940ddf9878cf61952ed53d910b92bca841838 (+ patch)
+KLAAR
+
+=== [2026-12-02T07:45:02Z] einde (exit 0)
+/dev/nvme1n1    1.8T  1.4T  313G  83% /work
+55G	/work/sunflower-3344da5

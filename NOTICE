@@ -1,0 +1,23 @@
+Independent kernel re-check of two claimed Lean proofs
+
+This repository contains no source code, patches, documents or compiled files of
+the projects it checks. Some of its Lean files and scripts reproduce short formal
+statements from the following works, each licensed under the Apache License,
+Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0). The changes made are
+listed in README.md, section "Third-party material".
+
+- openai/math, commit 3344da59991ed94f9ba711217b29c1d760badfa6
+  (lean/ComparatorChallenges/Sunflower.lean; lean/ComparatorChallenges/VPVNP.lean
+  through the Left to Solve statement below). Copyright OpenAI.
+
+- anthropics/formal-math, commit 487d55985d80f85f6b749248c513ec43eae38336
+  (vp-vnp/Statement.lean, vp-vnp/Solution.lean).
+  From its NOTICE: "vp-vnp: a Lean 4 formalization of "VP != VNP over every
+  field" / Copyright 2026 Anthropic, PBC / This product is licensed under the
+  Apache License, Version 2.0 (see LICENSE)."
+
+- lefttosolve2/open-math-agents (Left to Solve, https://lefttosolve.com)
+  (statements/wp-sunflower-conjecture.lean @ 0733c3527f3d65c19269f443a0987b6972482c3b;
+  statements/wpc-vp-vs-vnp.lean @ a01e4efcd9e1523d2df6b109047299ce3f312321).
+  From its NOTICE: "Copyright 2026 Guillaume Baud and the Left to Solve
+  contributors." Lean files in statements/ are licensed under the Apache License 2.0.

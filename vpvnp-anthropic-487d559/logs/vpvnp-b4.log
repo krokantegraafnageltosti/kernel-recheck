@@ -1,0 +1,6 @@
+8de77c24e658bfc097912f93f046bdd8053832ebc9f08e955ec1d220a5aba3a6  /scratch/vpvnp-487d559/own/LtsBridge.lean
+8de77c24e658bfc097912f93f046bdd8053832ebc9f08e955ec1d220a5aba3a6  /scratch/vpvnp-487d559/src/LtsBridge.lean
+5e188bb6c03073eb9fc8c4279b8c930831a577aa193319dc37441a41b280150a  /scratch/vpvnp-487d559/build/lib/lean/LtsBridge.olean
+'LtsBridge.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+LtsBridge.bridge : Statement.Separation → OMA.S_wpc_vp_vs_vnp.Statement
+exit 0

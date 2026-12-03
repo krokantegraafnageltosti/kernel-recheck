@@ -1,0 +1,30 @@
+Script sha256: 16c03cc2ed2eafe55157e660cef033ef894e29b14dc8f3d602ce09480a7e6538  /buildq/files/kernelcheck-sunflower-3344da5-run4.sh
+/buildq/files/kernelcheck-sunflower-3344da5-run4.sh: OK
+
+=== [2026-12-02T14:24:07Z] 0 controle hergebruikte werkmap /work/kc-sunflower-3344da5
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+gekopieerde .olean's: ongewijzigd sinds run 2 (7388 bestanden)
+ae334d5c79184726483aea8433a01fe9d30c690e226475d8742b2543268cbd83  /work/kc-sunflower-3344da5/run3/bridge-out/SunflowerBridge.lean
+e8bc7f800e39235921dca7652243172e55b20e4522e09965ddff5540cc30903d  /work/kc-sunflower-3344da5/run3/bridge-out/SunflowerBridge.olean
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+
+=== [2026-12-02T14:25:04Z] 1 leanchecker --help (ter documentatie)
+
+=== [2026-12-02T14:27:28Z] 2 leanchecker SunflowerBridge (zonder --fresh: alleen deze module)
+
+real	0m9.586s
+user	0m3.304s
+sys	0m6.263s
+leanchecker SunflowerBridge: exit 0
+
+=== [2026-12-02T14:27:38Z] 3 controle: hashes na leanchecker
+e8bc7f800e39235921dca7652243172e55b20e4522e09965ddff5540cc30903d  /work/kc-sunflower-3344da5/run3/bridge-out/SunflowerBridge.olean
+vertrouwde bestanden: ongewijzigd
+gekopieerde .olean's: ongewijzigd
+
+=== [2026-12-02T14:28:33Z] samenvatting: leanchecker=0
+
+=== [2026-12-02T14:28:33Z] einde (exit 0)

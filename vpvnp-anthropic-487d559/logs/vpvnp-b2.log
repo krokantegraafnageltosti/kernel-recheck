@@ -1,0 +1,77 @@
+/checkq/files/vpvnp/vpvnp.sh: OK
+
+=== [2026-12-02T17:01:11Z] 0 omgeving (bridge )
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=7911178240 memory.current=7021342720 
+MemTotal:       65768844 kB
+MemAvailable:   54091164 kB
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  211G  8.1G  97% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  211G  8.1G  97% /checkq
+/usr/bin/zstd
+/usr/bin/python3
+processen:
+
+=== [2026-12-02T17:01:11Z] 1 hashes: toolchain, pakketten
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+pakket-hashes overgeslagen in modus bridge (snelle ronde); A1, A2 en C controleren ze wel
+ok: 332 bestanden onder /scratch/vpvnp-487d559/src kloppen met src.sha256
+ok: 5 bestanden onder /scratch/vpvnp-487d559/own kloppen met own.sha256
+modules gevonden: 327
+
+=== [2026-12-02T17:01:21Z] 2 brug
+LtsBridge: rc=1 na 4 s
+LtsBridge.lean:290:46: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  h ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - h - i ≥ 1
+  c ≥ 0
+  b ≥ 0
+  b + c - d - e ≥ 0
+where
+ b := ↑(n ^ a)
+ c := ↑a
+ d := ↑(Fintype.card (f.vars n))
+ e := ↑(r n)
+ h := ↑(n ^ ?m.140)
+ i := ↑?m.140
+LtsBridge.lean:280:58: error: unsolved goals
+F : Type
+inst✝ : Field F
+f : Statement.Family F
+r : ℕ → ℕ
+g : (n : ℕ) → MvPolynomial (f.vars n ⊕ Fin (r n)) F
+hsum : ∀ (n : ℕ), f.poly n = ∑ e, (aeval (Sum.elim X fun i => if e i = true then 1 else 0)) (g n)
+hvp :
+  OMA.S_wpc_vp_vs_vnp.IsVP
+    { vars := fun n => f.vars n ⊕ Fin (r n), fin := fun n => instFintypeSum (f.vars n) (Fin (r n)), poly := g }.poly
+a : ℕ
+ha :
+  ∀ (n : ℕ),
+    Fintype.card
+          ({ vars := fun n => f.vars n ⊕ Fin (r n), fin := fun n => instFintypeSum (f.vars n) (Fin (r n)),
+                poly := g }.vars
+            n) ≤
+        n ^ a + a ∧
+      ({ vars := fun n => f.vars n ⊕ Fin (r n), fin := fun n => instFintypeSum (f.vars n) (Fin (r n)), poly := g }.poly
+              n).totalDegree ≤
+          n ^ a + a ∧
+        Statement.Computes
+          ({ vars := fun n => f.vars n ⊕ Fin (r n), fin := fun n => instFintypeSum (f.vars n) (Fin (r n)),
+                poly := g }.poly
+            n)
+          (n ^ a + a)
+hc : ∀ (n : ℕ), Fintype.card (f.vars n) + r n ≤ n ^ a + a
+hdeg : ∀ (n : ℕ), (f.poly n).totalDegree ≤ n ^ a + a
+⊢ OMA.S_wpc_vp_vs_vnp.IsVNP f.poly
+
+=== [2026-12-02T17:01:25Z] einde bridge (exit 33)
+memory.max=42949672960 memory.peak=7911178240 memory.current=7023345664 
+/dev/nvme1n1    1.8T  1.5T  294G  84% /scratch
+204K	/scratch/vpvnp-487d559/build

@@ -1,0 +1,40 @@
+script sha256: 8695946a378bb9256857f74c4b731832e88b24be39e5d5b22a0bd5bf3934fc56  /buildq/files/kernelcheck-sunflower-3344da5.sh
+
+=== [2026-12-02T08:36:14Z] 0 omgeving
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=51539607552 memory.peak=5263360 memory.current=5312512 
+MemTotal:       65768844 kB
+MemAvailable:   53691368 kB
+/dev/nvme1n1    1.8T  1.4T  313G  83% /work
+git version 2.39.5
+curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22 zlib/1.2.13 brotli/1.0.9 zstd/1.5.4 libidn2/2.3.3 libpsl/0.21.2 (+libidn2/2.3.3) libssh2/1.10.0 nghttp2/1.52.0 librtmp/2.3 OpenLDAP/2.5.13
+/usr/bin/zstd
+/usr/bin/unzip
+oude build-uitvoer (.lake/build/lib/lean): 8 GB
+
+=== [2026-12-02T08:36:14Z] 1 toolchain Lean 4.34.1 (zonder elan)
+/work/kc-sunflower-3344da5/dl/lean.tar.zst: OK
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+-rwxr-xr-x 1 node node 51080 Sep 24 17:51 /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+
+=== [2026-12-02T08:36:34Z] 2 vertrouwde werkmap /work/kc-sunflower-3344da5/trusted
+c41d8543d6dda41fc82ae703886b963b2e895f7e5ef12aaefb4d9609c7689c50  lakefile.toml
+6550f5db655fa13e62cc68031111829f053b5b4b34c789015c08075935451428  lake-manifest.json
+a7767f1e102aa9e79c7b22e057516388a8c4f679e87968211956d0b4a2f3e6cd  KernelAuditChallenge.lean
+a41bcacc66b5fa9d96169f409006e1b368962e357f05fa847be7468e98eac61b  KernelAudit.lean
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git
+info: stderr:
+Cloning into '/work/kc-sunflower-3344da5/trusted/.lake/packages/mathlib'...
+fatal: unable to access 'https://github.com/leanprover-community/mathlib4.git/': Could not resolve host: github.com
+error: external command 'git' exited with code 128
+STOP: cache get mislukt 22
+
+=== [2026-12-02T08:36:34Z] einde (exit 22)
+memory.max=51539607552 memory.peak=3862806528 memory.current=3846008832 
+/dev/nvme1n1    1.8T  1.4T  310G  83% /work
+3.5G	/work/kc-sunflower-3344da5

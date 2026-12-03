@@ -1,0 +1,210 @@
+Script sha256: 78940564b3ce74b039fcc45dfab8f3d937e3543871ffc3323780049a67eb7276  /buildq/files/kernelcheck-sunflower-3344da5-run3.sh
+/buildq/files/kernelcheck-sunflower-3344da5-run3.sh: OK
+
+=== [2026-12-02T14:07:35Z] 0 omgeving, controle hergebruikte werkmap /work/kc-sunflower-3344da5
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=51539607552 memory.peak=33754714112 memory.current=16080097280 
+/dev/nvme1n1    1.8T  1.5T  294G  84% /work
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (HEAD-bestand gelezen, geen git aangeroepen)
+c41d8543d6dda41fc82ae703886b963b2e895f7e5ef12aaefb4d9609c7689c50  /work/kc-sunflower-3344da5/trusted/lakefile.toml
+6550f5db655fa13e62cc68031111829f053b5b4b34c789015c08075935451428  /work/kc-sunflower-3344da5/trusted/lake-manifest.json
+a7767f1e102aa9e79c7b22e057516388a8c4f679e87968211956d0b4a2f3e6cd  /work/kc-sunflower-3344da5/trusted/KernelAuditChallenge.lean
+a41bcacc66b5fa9d96169f409006e1b368962e357f05fa847be7468e98eac61b  /work/kc-sunflower-3344da5/trusted/KernelAudit.lean
+gekopieerde .olean's: ongewijzigd sinds run 2 (7388 bestanden)
+
+=== [2026-12-02T14:08:02Z] 1 nieuwe bestanden naar /work/kc-sunflower-3344da5/run3
+31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+adbce965f4a1e03c121f7e1f2fd882ba11b1692622294635858582946dc2195a  /work/kc-sunflower-3344da5/run3/LtsChallenge.lean
+ae334d5c79184726483aea8433a01fe9d30c690e226475d8742b2543268cbd83  /work/kc-sunflower-3344da5/run3/bridge-out/SunflowerBridge.lean
+
+=== [2026-12-02T14:08:02Z] 2 LtsChallenge compileren (importeert alleen Mathlib)
+
+real	0m3.644s
+user	0m1.923s
+sys	0m1.622s
+9382cf0b1a9ddfcda59507dc739a44ecd5cb7606f9599479485b77b20b119aed  /work/kc-sunflower-3344da5/run3/trusted-out/LtsChallenge.olean
+
+=== [2026-12-02T14:08:06Z] A KernelAudit (uitgebreid) op OAI.Combinatorics.Sunflower.erdosRadoSunflower tegen KernelAuditChallenge.Statement
+memory.max=51539607552 memory.peak=33754714112 memory.current=17874624512 
+modules geïmporteerd: 18580
+formulering KernelAuditChallenge.Statement uit module KernelAuditChallenge, universes [v]
+stelling OAI.Combinatorics.Sunflower.erdosRadoSunflower uit module OAI.Combinatorics.Sunflower.FixedBase, universes [u]
+KERNEL: OAI.Combinatorics.Sunflower.erdosRadoSunflower heeft het type KernelAuditChallenge.Statement (geaccepteerd)
+formulering gebruikt 2016 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 176620 constanten, waarvan 78098 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 176620 constanten naar module (eerste passende groep):
+  BorderVNP: 58492 constanten uit 4623 modules
+  VPVNP: 8276 constanten uit 395 modules
+  Combinatorics: 380 constanten uit 31 modules
+  OAI-overig: 9848 constanten uit 893 modules
+  Lemmata: 793 constanten uit 24 modules
+  FixedPointTheorems: 309 constanten uit 5 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 98522 constanten uit 2974 modules
+  som: 176620 (moet 176620 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  58492	OAI.Computability.BorderVNP
+  8276	OAI.Computability.VPVNP
+  6932	OAI.LinearAlgebra.SpectralBooks
+  884	OAI.Computability.QuantumFactoring
+  655	OAI.Geometry.HyperbolicGroups
+  653	OAI.Computability.RationalHitting
+  380	OAI.Combinatorics.Sunflower
+  353	OAI.LinearAlgebra.MatrixMultiplication
+  300	OAI.Computability.BinPacking
+  196	FixedPointTheorems.cubical_sperner_prep
+  144	Lemmata.FockCircuits.SignedKernel
+  80	Lemmata.FockCircuits.FiniteIdentity
+  69	FixedPointTheorems.cubical_sperner
+  65	Lemmata.FockCircuits.LaurentExterior
+  63	Lemmata.FockCircuits.PartialCancellation
+  62	Lemmata.FockCircuits.Matching
+  50	Lemmata.FockCircuits.KernelScaling
+  50	Lemmata.FockCircuits.MatchingResidue
+  47	OAI.Probability.Perceptron
+  39	Lemmata.FockCircuits.Kernel
+  35	FixedPointTheorems.apply_cubical_sperner
+  31	Lemmata.FockCircuits.NormalSymbol
+  26	Lemmata.FockCircuits.KernelCoevaluation
+  23	Lemmata.FockCircuits.PartitionAnalysis
+  20	Lemmata.FockCircuits.ExteriorMatching
+  20	Lemmata.FockCircuits.Modes
+  19	Lemmata.FockCircuits.KernelOperators
+  18	Lemmata.FockCircuits.Duality
+  17	Lemmata.FockCircuits.Exterior
+  13	Lemmata.FockCircuits.Asymptotics
+  13	Lemmata.FockCircuits.Wick
+  11	Lemmata.FockCircuits.OperatorMatrix
+  11	OAI.Computability.FiniteCompiler
+  10	Lemmata.FockCircuits.BasisAction
+  8	FixedPointTheorems.convex_homeos
+  7	Lemmata.FockCircuits.KernelRectangle
+  7	OAI.Probability.SpanningForest
+  5	Lemmata.FockCircuits.Laplace
+  5	Lemmata.FockCircuits.Partition
+  4	OAI.Analysis.AffineBernstein
+  2	Lemmata.FockCircuits.Pascal
+  2	OAI.Geometry.IntegralFillings
+  1	FixedPointTheorems.brouwer
+IN AFSLUITING: OAI.Computability.BorderVNP.ProvedStretch.profile (module OAI.Computability.BorderVNP.DiagonalPaidColumns)
+IN AFSLUITING: OAI.Combinatorics.Sunflower.exists_planar_point (module OAI.Combinatorics.Sunflower.PlanarInput)
+KERNELAUDIT: OK
+
+real	5m1.044s
+user	4m56.289s
+sys	0m4.729s
+KernelAudit A: exit 0 na 5 minuten
+memory.max=51539607552 memory.peak=33754714112 memory.current=17873899520 
+
+=== [2026-12-02T14:13:07Z] B0 hashes vóór het compileren van de brug
+snapshot /work/kc-sunflower-3344da5/run3-voor.sha256: 133643 bestanden, sha256 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7
+
+=== [2026-12-02T14:13:44Z] B1 brug compileren met de verse toolchain (laadt OAI met initializers)
+memory.max=51539607552 memory.peak=33754714112 memory.current=19515265024 
+'SunflowerBridge.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.061s
+user	0m3.543s
+sys	0m2.529s
+brug: exit 0 na 0 minuten
+memory.max=51539607552 memory.peak=33754714112 memory.current=19515215872 
+-rw-r--r-- 1 node node 63712 Dec  2 14:13 /work/kc-sunflower-3344da5/run3/bridge-out/SunflowerBridge.olean
+e8bc7f800e39235921dca7652243172e55b20e4522e09965ddff5540cc30903d  /work/kc-sunflower-3344da5/run3/bridge-out/SunflowerBridge.olean
+
+=== [2026-12-02T14:13:50Z] B2 hashes na het compileren van de brug
+snapshot /work/kc-sunflower-3344da5/run3-na.sha256: 133643 bestanden, sha256 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7
+vertrouwde bestanden: ongewijzigd
+gekopieerde .olean's: ongewijzigd
+
+=== [2026-12-02T14:14:47Z] B3 KernelAudit op SunflowerBridge.main tegen LtsChallenge.Statement
+modules geïmporteerd: 18581
+formulering LtsChallenge.Statement uit module LtsChallenge, universes []
+stelling SunflowerBridge.main uit module SunflowerBridge, universes []
+KERNEL: SunflowerBridge.main heeft het type LtsChallenge.Statement (geaccepteerd)
+formulering gebruikt 2022 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 176621 constanten, waarvan 78099 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 176621 constanten naar module (eerste passende groep):
+  BorderVNP: 58492 constanten uit 4623 modules
+  VPVNP: 8276 constanten uit 395 modules
+  Combinatorics: 380 constanten uit 31 modules
+  OAI-overig: 9848 constanten uit 893 modules
+  Lemmata: 793 constanten uit 24 modules
+  FixedPointTheorems: 309 constanten uit 5 modules
+  niet-vertrouwd, geen groep: 1 constanten uit 1 modules
+  vertrouwd (Lean, Mathlib, pakketten): 98522 constanten uit 2974 modules
+  som: 176621 (moet 176621 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  58492	OAI.Computability.BorderVNP
+  8276	OAI.Computability.VPVNP
+  6932	OAI.LinearAlgebra.SpectralBooks
+  884	OAI.Computability.QuantumFactoring
+  655	OAI.Geometry.HyperbolicGroups
+  653	OAI.Computability.RationalHitting
+  380	OAI.Combinatorics.Sunflower
+  353	OAI.LinearAlgebra.MatrixMultiplication
+  300	OAI.Computability.BinPacking
+  196	FixedPointTheorems.cubical_sperner_prep
+  144	Lemmata.FockCircuits.SignedKernel
+  80	Lemmata.FockCircuits.FiniteIdentity
+  69	FixedPointTheorems.cubical_sperner
+  65	Lemmata.FockCircuits.LaurentExterior
+  63	Lemmata.FockCircuits.PartialCancellation
+  62	Lemmata.FockCircuits.Matching
+  50	Lemmata.FockCircuits.KernelScaling
+  50	Lemmata.FockCircuits.MatchingResidue
+  47	OAI.Probability.Perceptron
+  39	Lemmata.FockCircuits.Kernel
+  35	FixedPointTheorems.apply_cubical_sperner
+  31	Lemmata.FockCircuits.NormalSymbol
+  26	Lemmata.FockCircuits.KernelCoevaluation
+  23	Lemmata.FockCircuits.PartitionAnalysis
+  20	Lemmata.FockCircuits.ExteriorMatching
+  20	Lemmata.FockCircuits.Modes
+  19	Lemmata.FockCircuits.KernelOperators
+  18	Lemmata.FockCircuits.Duality
+  17	Lemmata.FockCircuits.Exterior
+  13	Lemmata.FockCircuits.Asymptotics
+  13	Lemmata.FockCircuits.Wick
+  11	Lemmata.FockCircuits.OperatorMatrix
+  11	OAI.Computability.FiniteCompiler
+  10	Lemmata.FockCircuits.BasisAction
+  8	FixedPointTheorems.convex_homeos
+  7	Lemmata.FockCircuits.KernelRectangle
+  7	OAI.Probability.SpanningForest
+  5	Lemmata.FockCircuits.Laplace
+  5	Lemmata.FockCircuits.Partition
+  4	OAI.Analysis.AffineBernstein
+  2	Lemmata.FockCircuits.Pascal
+  2	OAI.Geometry.IntegralFillings
+  1	SunflowerBridge
+  1	FixedPointTheorems.brouwer
+IN AFSLUITING: OAI.Computability.BorderVNP.ProvedStretch.profile (module OAI.Computability.BorderVNP.DiagonalPaidColumns)
+IN AFSLUITING: OAI.Combinatorics.Sunflower.exists_planar_point (module OAI.Combinatorics.Sunflower.PlanarInput)
+KERNELAUDIT: OK
+
+real	5m27.863s
+user	5m23.109s
+sys	0m4.741s
+KernelAudit B: exit 0 na 5 minuten
+
+=== [2026-12-02T14:20:15Z] samenvatting: A=0 B1=0 B3=0
+
+=== [2026-12-02T14:20:15Z] KLAAR
+
+=== [2026-12-02T14:20:15Z] einde (exit 0)
+memory.max=51539607552 memory.peak=33754714112 memory.current=19537879040 
+/dev/nvme1n1    1.8T  1.5T  294G  84% /work

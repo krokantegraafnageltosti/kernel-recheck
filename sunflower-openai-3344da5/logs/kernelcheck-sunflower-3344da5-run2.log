@@ -1,0 +1,85 @@
+Script sha256: b271a5414486a0dfd14b5312760ed31bb3f1ef43bb77e424aa1d63c5dc423601  /buildq/files/kernelcheck-sunflower-3344da5-run2.sh
+proxyvariabelen voor run: HTTPS_PROXY HTTP_PROXY https_proxy http_proxy NO_PROXY
+
+=== [2026-12-02T08:40:32Z] 0 omgeving
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=51539607552 memory.peak=3862806528 memory.current=3844620288 
+MemTotal:       65768844 kB
+MemAvailable:   53857868 kB
+/dev/nvme1n1    1.8T  1.4T  310G  83% /work
+git version 2.39.5
+curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.0.22 zlib/1.2.13 brotli/1.0.9 zstd/1.5.4 libidn2/2.3.3 libpsl/0.21.2 (+libidn2/2.3.3) libssh2/1.10.0 nghttp2/1.52.0 librtmp/2.3 OpenLDAP/2.5.13
+/usr/bin/zstd
+/usr/bin/unzip
+oude build-uitvoer (.lake/build/lib/lean): 8 GB
+
+=== [2026-12-02T08:40:32Z] 1 toolchain Lean 4.34.1 (zonder elan)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+-rwxr-xr-x 1 node node 51080 Sep 24 17:51 /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+
+=== [2026-12-02T08:40:32Z] 2 vertrouwde werkmap /work/kc-sunflower-3344da5/trusted
+c41d8543d6dda41fc82ae703886b963b2e895f7e5ef12aaefb4d9609c7689c50  lakefile.toml
+6550f5db655fa13e62cc68031111829f053b5b4b34c789015c08075935451428  lake-manifest.json
+a7767f1e102aa9e79c7b22e057516388a8c4f679e87968211956d0b4a2f3e6cd  KernelAuditChallenge.lean
+a41bcacc66b5fa9d96169f409006e1b368962e357f05fa847be7468e98eac61b  KernelAudit.lean
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 8908 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/8908 = 0%, 200 KB/s], Decompressed: 0Downloaded: 69 file(s) [attempted 69/8908 = 0%, 2795 KB/s], Decompressed: 31Downloaded: 130 file(s) [attempted 130/8908 = 1%, 168 KB/s], Decompressed: 68Downloaded: 198 file(s) [attempted 198/8908 = 2%, 1288 KB/s], Decompressed: 99Downloaded: 260 file(s) [attempted 260/8908 = 2%, 48 KB/s], Decompressed: 150Downloaded: 314 file(s) [attempted 314/8908 = 3%, 441 KB/s], Decompressed: 208Downloaded: 386 file(s) [attempted 386/8908 = 4%, 882 KB/s], Decompressed: 263Downloaded: 447 file(s) [attempted 447/8908 = 5%, 2729 KB/s], Decompressed: 263Downloaded: 519 file(s) [attempted 519/8908 = 5%, 507 KB/s], Decompressed: 348Downloaded: 581 file(s) [attempted 581/8908 = 6%, 243 KB/s], Decompressed: 454Downloaded: 652 file(s) [attempted 652/8908 = 7%, 1319 KB/s], Decompressed: 454Downloaded: 714 file(s) [attempted 714/8908 = 8%, 672 KB/s], Decompressed: 574Downloaded: 806 file(s) [attempted 806/8908 = 9%, 823 KB/s], Decompressed: 574Downloaded: 866 file(s) [attempted 866/8908 = 9%, 2849 KB/s], Decompressed: 704Downloaded: 915 file(s) [attempted 915/8908 = 10%, 264 KB/s], Decompressed: 704Downloaded: 960 file(s) [attempted 960/8908 = 10%, 160 KB/s], Decompressed: 864Downloaded: 1038 file(s) [attempted 1038/8908 = 11%, 236 KB/s], Decompressed: 864Downloaded: 1103 file(s) [attempted 1103/8908 = 12%, 180 KB/s], Decompressed: 960Downloaded: 1158 file(s) [attempted 1158/8908 = 12%, 92 KB/s], Decompressed: 1055Downloaded: 1243 file(s) [attempted 1243/8908 = 13%, 1779 KB/s], Decompressed: 1055Downloaded: 1325 file(s) [attempted 1325/8908 = 14%, 348 KB/s], Decompressed: 1148Downloaded: 1410 file(s) [attempted 1410/8908 = 15%, 66 KB/s], Decompressed: 1148Downloaded: 1472 file(s) [attempted 1472/8908 = 16%, 188 KB/s], Decompressed: 1274Downloaded: 1530 file(s) [attempted 1530/8908 = 17%, 972 KB/s], Decompressed: 1274Downloaded: 1625 file(s) [attempted 1625/8908 = 18%, 703 KB/s], Decompressed: 1417Downloaded: 1718 file(s) [attempted 1718/8908 = 19%, 75 KB/s], Decompressed: 1417Downloaded: 1806 file(s) [attempted 1806/8908 = 20%, 292 KB/s], Decompressed: 1417Downloaded: 1875 file(s) [attempted 1875/8908 = 21%, 136 KB/s], Decompressed: 1578Downloaded: 1939 file(s) [attempted 1939/8908 = 21%, 367 KB/s], Decompressed: 1578Downloaded: 2028 file(s) [attempted 2028/8908 = 22%, 939 KB/s], Decompressed: 1578Downloaded: 2093 file(s) [attempted 2093/8908 = 23%, 672 KB/s], Decompressed: 1810Downloaded: 2199 file(s) [attempted 2199/8908 = 24%, 62 KB/s], Decompressed: 1810Downloaded: 2325 file(s) [attempted 2325/8908 = 26%, 2633 KB/s], Decompressed: 1810Downloaded: 2451 file(s) [attempted 2451/8908 = 27%, 999 KB/s], Decompressed: 1810Downloaded: 2574 file(s) [attempted 2574/8908 = 28%, 971 KB/s], Decompressed: 2042Downloaded: 2707 file(s) [attempted 2707/8908 = 30%, 373 KB/s], Decompressed: 2042Downloaded: 2844 file(s) [attempted 2844/8908 = 31%, 413 KB/s], Decompressed: 2042Downloaded: 2967 file(s) [attempted 2967/8908 = 33%, 1246 KB/s], Decompressed: 2042Downloaded: 3079 file(s) [attempted 3079/8908 = 34%, 359 KB/s], Decompressed: 2042Downloaded: 3193 file(s) [attempted 3193/8908 = 35%, 523 KB/s], Decompressed: 2042Downloaded: 3311 file(s) [attempted 3311/8908 = 37%, 445 KB/s], Decompressed: 2462Downloaded: 3414 file(s) [attempted 3414/8908 = 38%, 1733 KB/s], Decompressed: 2462Downloaded: 3530 file(s) [attempted 3530/8908 = 39%, 1130 KB/s], Decompressed: 2462Downloaded: 3642 file(s) [attempted 3642/8908 = 40%, 246 KB/s], Decompressed: 2462Downloaded: 3779 file(s) [attempted 3779/8908 = 42%, 461 KB/s], Decompressed: 2462Downloaded: 3898 file(s) [attempted 3898/8908 = 43%, 215 KB/s], Decompressed: 2462Downloaded: 4041 file(s) [attempted 4041/8908 = 45%, 528 KB/s], Decompressed: 2462Downloaded: 4188 file(s) [attempted 4188/8908 = 47%, 258 KB/s], Decompressed: 2462Downloaded: 4308 file(s) [attempted 4308/8908 = 48%, 649 KB/s], Decompressed: 2462Downloaded: 4444 file(s) [attempted 4444/8908 = 49%, 1340 KB/s], Decompressed: 2462Downloaded: 4560 file(s) [attempted 4560/8908 = 51%, 1834 KB/s], Decompressed: 2462Downloaded: 4659 file(s) [attempted 4659/8908 = 52%, 244 KB/s], Decompressed: 2462Downloaded: 4780 file(s) [attempted 4780/8908 = 53%, 84 KB/s], Decompressed: 2462Downloaded: 4905 file(s) [attempted 4905/8908 = 55%, 350 KB/s], Decompressed: 2462Downloaded: 5034 file(s) [attempted 5034/8908 = 56%, 436 KB/s], Decompressed: 3311Downloaded: 5166 file(s) [attempted 5166/8908 = 57%, 554 KB/s], Decompressed: 3311Downloaded: 5287 file(s) [attempted 5287/8908 = 59%, 368 KB/s], Decompressed: 3311Downloaded: 5396 file(s) [attempted 5396/8908 = 60%, 956 KB/s], Decompressed: 3311Downloaded: 5529 file(s) [attempted 5529/8908 = 62%, 176 KB/s], Decompressed: 3311Downloaded: 5655 file(s) [attempted 5655/8908 = 63%, 2851 KB/s], Decompressed: 3311Downloaded: 5775 file(s) [attempted 5775/8908 = 64%, 80 KB/s], Decompressed: 3311Downloaded: 5853 file(s) [attempted 5853/8908 = 65%, 657 KB/s], Decompressed: 3311Downloaded: 5932 file(s) [attempted 5932/8908 = 66%, 2165 KB/s], Decompressed: 3311Downloaded: 6062 file(s) [attempted 6062/8908 = 68%, 643 KB/s], Decompressed: 3311Downloaded: 6171 file(s) [attempted 6171/8908 = 69%, 878 KB/s], Decompressed: 3311Downloaded: 6304 file(s) [attempted 6304/8908 = 70%, 793 KB/s], Decompressed: 3311Downloaded: 6362 file(s) [attempted 6362/8908 = 71%, 1533 KB/s], Decompressed: 3311Downloaded: 6430 file(s) [attempted 6430/8908 = 72%, 2433 KB/s], Decompressed: 3311Downloaded: 6495 file(s) [attempted 6495/8908 = 72%, 502 KB/s], Decompressed: 3311Downloaded: 6573 file(s) [attempted 6573/8908 = 73%, 375 KB/s], Decompressed: 3311Downloaded: 6642 file(s) [attempted 6642/8908 = 74%, 1251 KB/s], Decompressed: 3311Downloaded: 6717 file(s) [attempted 6717/8908 = 75%, 404 KB/s], Decompressed: 3311Downloaded: 6795 file(s) [attempted 6795/8908 = 76%, 2582 KB/s], Decompressed: 3311Downloaded: 6863 file(s) [attempted 6863/8908 = 77%, 80 KB/s], Decompressed: 3311Downloaded: 6928 file(s) [attempted 6928/8908 = 77%, 240 KB/s], Decompressed: 3311Downloaded: 6983 file(s) [attempted 6983/8908 = 78%, 3363 KB/s], Decompressed: 3311Downloaded: 7031 file(s) [attempted 7031/8908 = 78%, 1353 KB/s], Decompressed: 3311Downloaded: 7072 file(s) [attempted 7072/8908 = 79%, 84 KB/s], Decompressed: 5007Downloaded: 7123 file(s) [attempted 7123/8908 = 79%, 304 KB/s], Decompressed: 5007Downloaded: 7178 file(s) [attempted 7178/8908 = 80%, 74 KB/s], Decompressed: 5007Downloaded: 7232 file(s) [attempted 7232/8908 = 81%, 239 KB/s], Decompressed: 5007Downloaded: 7297 file(s) [attempted 7297/8908 = 81%, 622 KB/s], Decompressed: 5007Downloaded: 7362 file(s) [attempted 7362/8908 = 82%, 234 KB/s], Decompressed: 5007Downloaded: 7406 file(s) [attempted 7406/8908 = 83%, 148 KB/s], Decompressed: 5007Downloaded: 7509 file(s) [attempted 7509/8908 = 84%, 878 KB/s], Decompressed: 5007Downloaded: 7632 file(s) [attempted 7632/8908 = 85%, 2030 KB/s], Decompressed: 5007Downloaded: 7761 file(s) [attempted 7761/8908 = 87%, 396 KB/s], Decompressed: 5007Downloaded: 7884 file(s) [attempted 7884/8908 = 88%, 821 KB/s], Decompressed: 5007Downloaded: 8003 file(s) [attempted 8003/8908 = 89%, 387 KB/s], Decompressed: 5007Downloaded: 8126 file(s) [attempted 8126/8908 = 91%, 1189 KB/s], Decompressed: 5007Downloaded: 8239 file(s) [attempted 8239/8908 = 92%, 1186 KB/s], Decompressed: 5007Downloaded: 8314 file(s) [attempted 8314/8908 = 93%, 144 KB/s], Decompressed: 5007Downloaded: 8427 file(s) [attempted 8427/8908 = 94%, 999 KB/s], Decompressed: 5007Downloaded: 8543 file(s) [attempted 8543/8908 = 95%, 876 KB/s], Decompressed: 5007Downloaded: 8679 file(s) [attempted 8679/8908 = 97%, 191 KB/s], Decompressed: 5007Downloaded: 8788 file(s) [attempted 8788/8908 = 98%, 1398 KB/s], Decompressed: 5007Downloaded: 8908 file(s) [attempted 8908/8908 = 100%, 1398 KB/s], Decompressed: 5007
+Decompressed 8908 file(s)
+Already decompressed 8908 file(s)
+All targets up-to-date (8923 jobs).
+✔ [8924/8925] Built KernelAuditChallenge (2.9s)
+Build completed successfully (8925 jobs).
+Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707
+Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+aesop 355695d523e41d0554926416cba2a2b3544fbbc9
+batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+importGraph e928b72544873815af278d38681b31c0293588e3
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+plausible 118aa17ee84656b8bd727fef7c458ee8c833385c
+proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+
+=== [2026-12-02T08:41:37Z] 3 kopie .olean-bestanden uit /work/sunflower-3344da5/proj
+gekopieerd: 7314 modules, 8.3G
+sha256 van de lijst met checksums: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d
+ad2a6e5386534091508c05ef84abc8db8b88a3752eb55c8eb13e6a51ef4f5d5a  /work/kc-sunflower-3344da5/untrusted/lib/OAI/Combinatorics/Sunflower/FixedBase.olean
+
+=== [2026-12-02T08:42:12Z] 4 leanchecker --fresh OAI.Combinatorics.Sunflower.FixedBase (alle constanten van Lean, Mathlib en OAI in de importsluiting)
+memory.max=51539607552 memory.peak=25410506752 memory.current=25408655360 
+
+real	275m51.281s
+user	270m14.920s
+sys	4m41.018s
+leanchecker: exit 0 na 275 minuten
+memory.max=51539607552 memory.peak=33754714112 memory.current=15112372224 
+
+=== [2026-12-02T13:18:03Z] 5 KernelAudit: formulering via de kernel, axioma's zelf berekend
+modules geïmporteerd: 18580
+formulering KernelAuditChallenge.Statement uit module KernelAuditChallenge, universes [v]
+stelling OAI.Combinatorics.Sunflower.erdosRadoSunflower uit module OAI.Combinatorics.Sunflower.FixedBase, universes [u]
+KERNEL: OAI.Combinatorics.Sunflower.erdosRadoSunflower heeft het type KernelAuditChallenge.Statement (geaccepteerd)
+formulering gebruikt 2016 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 176620 constanten, waarvan 78098 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+KERNELAUDIT: OK
+
+real	4m11.913s
+user	4m5.938s
+sys	0m4.937s
+KernelAudit: exit 0 na 4 minuten
+
+=== [2026-12-02T13:22:15Z] KLAAR
+
+=== [2026-12-02T13:22:15Z] einde (exit 0)
+memory.max=51539607552 memory.peak=33754714112 memory.current=15991787520 
+/dev/nvme1n1    1.8T  1.5T  294G  84% /work
+20G	/work/kc-sunflower-3344da5

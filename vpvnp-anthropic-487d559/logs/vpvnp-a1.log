@@ -1,0 +1,25 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten gecontroleerd in 27 s
+ok: 332 bestanden onder /scratch/vpvnp-487d559/src kloppen met src.sha256
+ok: 5 bestanden onder /scratch/vpvnp-487d559/own kloppen met own.sha256
+modules gevonden: 327
+
+=== [2026-12-02T16:57:22Z] 2 build: Statement LtsChallenge
+geheugen: 40 GB volgens cgroup memory.max=42949672960; 5 GB per opdracht
+te bouwen: 2 modules, 8 tegelijk
+16:57:28 LtsChallenge                                  rc=0     6s [1/2]
+16:57:28 Statement                                     rc=0     6s [2/2]
+klaar in 0 min; mislukt: 0
+memory.max=42949672960 memory.peak=7911178240 memory.current=6519050240 
+traagste modules:
+6 Statement
+6 LtsChallenge
+waarschuwingen 'sorry': 0 logbestanden
+
+=== [2026-12-02T16:57:28Z] KLAAR (build)
+
+=== [2026-12-02T16:57:28Z] einde build (exit 0)
+memory.max=42949672960 memory.peak=7911178240 memory.current=6520610816 
+/dev/nvme1n1    1.8T  1.5T  294G  84% /scratch
+204K	/scratch/vpvnp-487d559/build
