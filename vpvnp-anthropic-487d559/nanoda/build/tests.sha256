@@ -1,0 +1,5 @@
+5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022  ./ProjFromProp.ndjson
+2eaa3fd33d082f23197af29560be6fafa28e7bef66cbf047c38f851b23430108  ./info-spoof94.ndjson
+272c27092bc4e2008ba16d726648eae661edb6f4f8f3d9e1bd1df57ab338e545  ./neg-axiom.ndjson
+698071557fe9fba1da5de5411f96c0c674eae9f290f1f3197aa0781dae63bcfe  ./neg-typemismatch.ndjson
+a8cf67f9cf0463eb7ba3319daf8c9a65da8dea22a7af0c69a45acd05edfde951  ./pos-def.ndjson

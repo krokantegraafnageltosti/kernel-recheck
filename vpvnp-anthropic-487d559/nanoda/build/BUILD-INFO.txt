@@ -1,0 +1,30 @@
+nanoda build record (second kernel), builder container, run kchk-build-r2, 2026-12-03 10:31-10:32 UTC
+All values below are copied from logs/kchk-build-r2.log and logs/kchk-rustupcheck.log in this folder.
+
+Source
+  repository          https://github.com/ammkrn/nanoda_lib
+  commit              7aa17cf6d5aca6a298db935f5a317076db2d1e25 (master, 30 November 2026; crate version 0.4.33)
+  git archive (tar)   sha256 721efe379752d8e90583e0a32a150c421306932b1b7d211d81d4193b19ec577c
+  Cargo.lock          sha256 b5e760944612c80f23247460dbbdfc76974274644e15aed2689652877f4ee8f2
+                      (lockfile version 4, 29 packages; unchanged after the build)
+
+Toolchain
+  rustup-init         1.29.3 (edbc831ce 2026-11-02), sha256 b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55
+                      from https://static.rust-lang.org/rustup/dist/x86_64-unknown-linux-gnu/rustup-init
+  rustc               1.100.1 (20ddd0171 2026-11-25), commit-hash 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf, LLVM 23.1.5
+  cargo               1.100.1 (3acc79c0c 2026-11-05)
+  toolchain files     rustc 4b5fa0c9e8728ad557ac46724cfeee63b8e5849dd3c3e93f9f21ff32967730df
+                      cargo f5feea24962b670205ff7e8d9d465e4a2444f8e5b741beb063d3060d09c40f7f
+                      libLLVM-23-rust-1.100.1-stable.so cbcb12bc4569bce1731f4a3b398e9f7c672cf5b6529b10dbdec20ba005463f85
+                      librustc_driver-4f6ebaf8368ebbbd.so c6941304064840a050225a7df1a20e3b062cfeea40d6ce87ab28781bc321c56f
+  linker              cc (Debian 12.2.0-14+deb12u1) 12.2.0
+  glibc (builder)     2.36 (Debian 2.36-9+deb12u14); highest symbol version in the binary: GLIBC_2.34
+
+Build
+  command             cargo build --release --locked   (exit 0, 13 s)
+  tests               cargo test --release --locked    (54 passed, 0 failed)
+
+Binary (not included here)
+  file                target/release/nanoda_bin, 1,378,448 bytes, reports "nanoda_bin 0.4.33"
+  sha256              4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f
+  dynamic libraries   libgcc_s.so.1, libc.so.6, ld-linux-x86-64.so.2

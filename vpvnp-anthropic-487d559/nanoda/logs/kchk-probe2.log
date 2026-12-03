@@ -1,0 +1,3 @@
+Probe sha256: f17298af9c2db665790c75d50ea6830dd5ae9da02333fcaeb072ea75f38ae574  /checkq/files/kchk4/Probe.lean
+lean exit 127
+/checkq/files/kchk4/probe.sh: line 9: /usr/bin/time: No such file or directory

@@ -1,0 +1,85 @@
+Script sha256: acc3523807141cf29cfeccd37a68fc858d802ef7637f38ebe489c9d6afba3c79  /checkq/files/kchk2/kchk-nanoda.sh
+/checkq/files/kchk2/kchk-nanoda.sh: OK
+
+=== [2026-12-03T12:10:02Z] 0 omgeving
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=5870022656 memory.current=2272485376 
+glibc van de checker: ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.8T  1.5T  292G  84% /scratch
+
+=== [2026-12-03T12:10:02Z] 1 nanoda-binary uit de bouwer
+gevonden: /scratch/kchk/nanoda_bin-7aa17cf
+4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /scratch/kchk/nanoda_bin-7aa17cf
+ok: /scratch/kchk/nanoda_bin-7aa17cf heeft de sha256 uit het bouwlog; werkkopie /scratch/kchk-proef/nanoda/bin/nanoda_bin
+--- ldd:
+	linux-vdso.so.1 (0x00007f586e411000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f586e2ca000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f586e0e8000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f586e413000)
+--help: nanoda_bin 0.4.33 (rc 0)
+
+=== [2026-12-03T12:10:02Z] 2 exports en testbestanden
+ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+ok: exports en 6 testbestanden ongewijzigd
+
+=== [2026-12-03T12:10:03Z] 3 rooktest van de drie uitkomsten
+smoke-accept             exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      0.205 s  VmHWM       2 MB  ok
+    Checked 1 declarations with no typechecker errors, 1 pretty printer errors: [
+smoke-reject-type        exit 101 AFGEWEZEN    verwacht AFGEWEZEN         0.204 s  VmHWM       1 MB  ok
+    thread 'thread_0' (45476) panicked at src/tc.rs:1006:71:
+smoke-decline            exit 2   GEWEIGERD    verwacht GEWEIGERD         0.205 s  VmHWM       0 MB  ok
+    Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+/checkq/files/kchk2/kchk-nanoda.sh: line 42: 45504 Killed                  "$@" > "$out" 2>&1
+smoke-timeout            exit 124 GEWEIGERD    verwacht GEWEIGERD         2.247 s  VmHWM     208 MB  ok
+smoke-memory             exit 101 AFGEWEZEN    verwacht GEWEIGERD         1.429 s  VmHWM     141 MB  AFWIJKING
+    thread 'main' (45567) panicked at src/tc.rs:177:29:
+    failed to spawn checking thread 0 with stack_size_bytes=1073741824: Resource temporarily unavailable (os error 11)
+--- ter informatie (nanoda-issue #94, open; verwacht: ten onrechte geaccepteerd):
+info-spoof94             exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      0.204 s  VmHWM       1 MB  ok
+    Checked 1 declarations with no typechecker errors, 1 pretty printer errors: [
+LET OP: rooktest wijkt af
+
+=== [2026-12-03T12:10:08Z] 4 negatieve controles
+neg-projfromprop         exit 101 AFGEWEZEN    verwacht AFGEWEZEN         0.204 s  VmHWM       2 MB  ok
+    thread 'thread_0' (45626) panicked at src/tc.rs:535:21:
+neg-sorry-export         exit 1   AFGEWEZEN    verwacht AFGEWEZEN         0.205 s  VmHWM       0 MB  ok
+    Error: export file declares unpermitted axiom "sorryAx"
+neg_sorry: afgewezen wegens niet-toegestaan axioma sorryAx
+neg-axiom-small          exit 1   AFGEWEZEN    verwacht AFGEWEZEN         0.205 s  VmHWM       2 MB  ok
+    Error: export file declares unpermitted axiom "sorryAx"
+
+=== [2026-12-03T12:10:08Z] 5 nanoda op de export van LtsBridge.bridge (8 threads)
+memory.max=42949672960 memory.peak=5870022656 memory.current=2275348480 
+bridge-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      2.247 s  VmHWM     210 MB  ok
+    Checked 24384 declarations with no typechecker errors, 1 pretty printer errors: [
+memory.max=42949672960 memory.peak=5870022656 memory.current=2275602432 
+
+=== [2026-12-03T12:10:11Z] 5b dezelfde export, 1 thread (tweede meetpunt)
+bridge-1thread           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      7.953 s  VmHWM     159 MB  ok
+    Checked 24384 declarations with no typechecker errors, 1 pretty printer errors: [
+memory.max=42949672960 memory.peak=5870022656 memory.current=2275586048 
+
+=== [2026-12-03T12:10:19Z] samenvatting
+smoke-accept             exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      0.205 s  VmHWM       2 MB  ok
+smoke-reject-type        exit 101 AFGEWEZEN    verwacht AFGEWEZEN         0.204 s  VmHWM       1 MB  ok
+smoke-decline            exit 2   GEWEIGERD    verwacht GEWEIGERD         0.205 s  VmHWM       0 MB  ok
+smoke-timeout            exit 124 GEWEIGERD    verwacht GEWEIGERD         2.247 s  VmHWM     208 MB  ok
+smoke-memory             exit 101 AFGEWEZEN    verwacht GEWEIGERD         1.429 s  VmHWM     141 MB  AFWIJKING
+info-spoof94             exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      0.204 s  VmHWM       1 MB  ok
+neg-projfromprop         exit 101 AFGEWEZEN    verwacht AFGEWEZEN         0.204 s  VmHWM       2 MB  ok
+neg-sorry-export         exit 1   AFGEWEZEN    verwacht AFGEWEZEN         0.205 s  VmHWM       0 MB  ok
+neg-axiom-small          exit 1   AFGEWEZEN    verwacht AFGEWEZEN         0.205 s  VmHWM       2 MB  ok
+bridge-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      2.247 s  VmHWM     210 MB  ok
+bridge-1thread           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      7.953 s  VmHWM     159 MB  ok
+237d4958c364e8a98f9476da5128b335aa12f707ea4bf29511ca964c75956dbd  /scratch/kchk-proef/nanoda/cfg/bridge-8threads.json
+
+=== [2026-12-03T12:10:19Z] KLAAR (exit 63)
+
+=== [2026-12-03T12:10:19Z] einde (exit 63)
+memory.max=42949672960 memory.peak=5870022656 memory.current=2276560896 
+/dev/nvme1n1    1.8T  1.5T  292G  84% /scratch
+1.5M	/scratch/kchk-proef/nanoda

@@ -1,0 +1,31 @@
+VP != VNP (anthropics/formal-math @ 487d559): hashes of the files the nanoda runs used or produced.
+None of these files is included here. Every value is copied from a log in logs/ or build/logs/.
+
+Programs
+  nanoda_bin (ammkrn/nanoda_lib @ 7aa17cf)    4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  (build/BUILD-INFO.txt)
+  lean4export binary (tag v4.33.0 = 15f6055e299ad5b89345e533cc2192f4cc00f659, built with Lean 4.33.1)
+                                              805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  (logs/kchk-proef.log)
+  lean4export source, git archive (tar)       95b51a4ec7df4bbdcfa32eac051f6f22433b12ecdde73ce89c1302006c7e5b93  (scripts/proef/kchk.sha256)
+  Lean 4.33.1                                 see lists/toolchain.sha256 in the parent folder
+
+Exports (lean4export format 3.1.0, Lean 4.33.1, githash 819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+  bridge.ndjson  LtsBridge.bridge, 140,236,919 B          ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  (logs/kchk-proef.log)
+  neg.ndjson     neg_sorry (negative control), 578,691 B  d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  (logs/kchk-proef.log)
+  main.ndjson    the six NanodaCheck theorems, 622,497,880 B
+                                                          20e743c5361f9b9ac6957174c7cd97f13087042ba611872730f0d94358647706  (logs/kchk-main.log)
+  full.ndjson    whole import closure of NanodaCheck, 6,396,550,524 B (identical in full runs 1 and 2)
+                                                          e6faeb249e1bdbbab34152730e7288fc0a46414d6d56ed439ce874566bf927d2  (logs/kchk-full.log, logs/kchk-full2.log)
+
+Own compiled module
+  NanodaCheck.olean                                       0f6355aa940490fe1fffe892c39347a682dbdda39c8357c0bef436d6576b76d1  (logs/kchk-main.log, logs/kchk-full2.log)
+
+nanoda configuration files (reconstructed in config/ from the scripts; byte-identical to the hash in the log)
+  main-8threads.json        fb4466dfc13bb427217a85b7341bc66ea24e9e97a5a561ab3735fec7f99c5dc4  (logs/kchk-main.log)
+  full-run1-8threads.json   67d2a3932b3f96910d47e5611422d15cdb2bf51454991d35231005bf7428cf4c  (logs/kchk-full.log)
+  full-run2-8threads.json   07764e639450eb20b5da53a7d418d100b8fd2e61e56f67e976f13fbac16d85df  (logs/kchk-full2.log)
+
+Third-party test file used by the smoke tests, not included
+  ProjFromProp.ndjson = test_resources/ProjFromProp/export of nanoda_lib @ 7aa17cf
+                                                          5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022
+  info-spoof94.ndjson = the reproducer from nanoda_lib issue #94, keys reordered
+                                                          2eaa3fd33d082f23197af29560be6fafa28e7bef66cbf047c38f851b23430108

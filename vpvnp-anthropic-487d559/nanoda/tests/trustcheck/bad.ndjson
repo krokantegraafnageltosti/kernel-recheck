@@ -1,0 +1,6 @@
+{"meta":{}}
+{"in":1,"str":{"pre":0,"str":"True"}}
+{"in":2,"str":{"pre":0,"str":"Lean"}}
+{"in":3,"str":{"pre":2,"str":"trustCompiler"}}
+{"const":{"name":2,"us":[]},"ie":0}
+{"axiom":{"isUnsafe":false,"levelParams":[],"name":3,"type":0}}

@@ -1,0 +1,122 @@
+Script sha256: 9fcce9ca15e1f2b23c9332df28e348465136e7093e713075ec03a9186d129c11  /checkq/files/kchk/kchk-check.sh
+/checkq/files/kchk/kchk-check.sh: OK
+
+=== [2026-12-03T10:21:10Z] 0 omgeving
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=5870022656 memory.current=317521920 
+MemTotal:       65768844 kB
+MemAvailable:   53466580 kB
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  293G  84% /scratch
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  211G  8.0G  97% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  211G  8.0G  97% /checkq
+glibc van de checker: ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+/home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/clang
+/usr/bin/awk
+/usr/bin/python3
+
+=== [2026-12-03T10:21:10Z] 1 hashes
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten in 18 s
+ok: 332 bestanden onder /checkq/files/vpvnp/src kloppen met src.sha256
+ok: 6 bestanden onder /checkq/files/vpvnp/own kloppen met own.sha256
+ok: 3 bestanden onder /checkq/files/kchk kloppen met kchk.sha256
+8de77c24e658bfc097912f93f046bdd8053832ebc9f08e955ec1d220a5aba3a6  /scratch/kchk-proef/srcp/LtsBridge.lean
+9858e15973edbae6394916a572dfdd07db196c752f2e455aca7aeab2b4fa22f0  /scratch/kchk-proef/srcp/LtsChallenge.lean
+1e5703ac177ef18e7b4560215c5d50326bc8eab9e99f6a307cf8589be82243ef  /scratch/kchk-proef/srcp/Neg.lean
+f090345dafa13c7629ff0c0737bb1c2fe5d60e8b2d08372281cbb2e65b506ffd  /scratch/kchk-proef/srcp/Statement.lean
+ade452e495c9906f57ec73e599b255c4b6971f24e3c884b242837fc0b0db8ceb  /scratch/kchk-proef/axscan.sh
+
+=== [2026-12-03T10:21:38Z] 2 lean4export v4.33.0 (15f6055) bouwen met Lean 4.33.1
+lean-toolchain in de bron: leanprover/lean4:v4.33.0 (gebouwd met 4.33.1, zoals Anthropic's CI)
+lake-build-lean4export       exit 0        4.486 s  VmHWM      368 MB
+✔ [2/6] Built Export (1.6s)
+✔ [3/6] Built Main (711ms)
+✔ [4/6] Built Main:c.o (162ms)
+✔ [5/6] Built Export:c.o (1.0s)
+✔ [6/6] Built lean4export:exe (647ms)
+Build completed successfully (6 jobs).
+805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+-rwxr-xr-x 1 node node 231168568 Dec  3 10:21 /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+
+=== [2026-12-03T10:21:43Z] 3 Statement, LtsChallenge, LtsBridge, Neg compileren (vers)
+lean-Statement               exit 0        3.878 s  VmHWM     6948 MB
+lean-LtsChallenge            exit 0        3.470 s  VmHWM     6899 MB
+lean-LtsBridge               exit 0        4.694 s  VmHWM     7030 MB
+lean-Neg                     exit 0        0.205 s  VmHWM        1 MB
+Neg.lean:2:8: warning: declaration uses `sorry`
+5e188bb6c03073eb9fc8c4279b8c930831a577aa193319dc37441a41b280150a  /scratch/kchk-proef/olean/LtsBridge.olean
+21ceead0114f8ae4273232d8a713083c3b974716287384093857f057669119d7  /scratch/kchk-proef/olean/LtsChallenge.olean
+1142bb00a21acbe4ddb851efee3faa625d544aeae4ce1900529711d75740474c  /scratch/kchk-proef/olean/Neg.olean
+ea6abedac1c2144bc434ce93de8002112e85a5b00f6bc0994658c405e69ee380  /scratch/kchk-proef/olean/Statement.olean
+
+=== [2026-12-03T10:21:56Z] 4 export: afsluiting van LtsBridge.bridge
+memory.max=42949672960 memory.peak=5870022656 memory.current=2371985408 
+export-bridge                exit 0        8.159 s  VmHWM     6714 MB
+memory.max=42949672960 memory.peak=5870022656 memory.current=2502557696 
+-rw-r--r-- 1 node node 140236919 Dec  3 10:22 /scratch/kchk-proef/exp/bridge.ndjson
+ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+axscan: /scratch/kchk-proef/exp/bridge.ndjson
+meta: {"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"819816b2e0a3bf405af45ae5c7af2491d8f5bee6","version":"4.33.1"}}}
+regels: 2628033
+  axiom     3
+  def       5908
+  thm       16568
+  opaque    6
+  quot      4
+  inductive 606
+namen: 149596 (onleesbaar: 0, dubbel: 0)
+  axioma propext: toegestaan
+  axioma Quot.sound: toegestaan
+  axioma Classical.choice: toegestaan
+axioma-records: 3
+verwachte declaratie LtsBridge.bridge (naam-id 149585): 1 thm/def-record(s)
+axscan: exit 0
+
+=== [2026-12-03T10:22:16Z] 4b export: negatieve controle neg_sorry
+export-neg                   exit 0        0.614 s  VmHWM      742 MB
+-rw-r--r-- 1 node node 578691 Dec  3 10:22 /scratch/kchk-proef/exp/neg.ndjson
+d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+axscan: /scratch/kchk-proef/exp/neg.ndjson
+meta: {"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"819816b2e0a3bf405af45ae5c7af2491d8f5bee6","version":"4.33.1"}}}
+regels: 10462
+  axiom     1
+  def       190
+  thm       61
+  opaque    0
+  quot      0
+  inductive 40
+namen: 1796 (onleesbaar: 0, dubbel: 0)
+  axioma sorryAx: NIET TOEGESTAAN
+axioma-records: 1
+axscan: NIET-TOEGESTAAN AXIOMA
+verwachte declaratie neg_sorry (naam-id 1649): 1 thm/def-record(s)
+axscan: exit 3
+negatieve controle: sorryAx herkend als niet-toegestaan axioma (axscan exit 3)
+
+=== [2026-12-03T10:22:17Z] 5 nanoda
+4024010edd2918323ec568ce652bd7cc64366fc988c30d9ff4b3c8a65528358d  /scratch/kchk-proef/exp/nanoda-config.json
+nanoda NIET gestart: het binary uit de bouwer mag in deze proefstap niet in de checker draaien.
+Klaar voor later: /scratch/kchk-proef/exp/bridge.ndjson, /scratch/kchk-proef/exp/neg.ndjson en de config hierboven.
+
+=== [2026-12-03T10:22:17Z] samenvatting metingen
+lake-build-lean4export       exit 0        4.486 s  VmHWM      368 MB
+lean-Statement               exit 0        3.878 s  VmHWM     6948 MB
+lean-LtsChallenge            exit 0        3.470 s  VmHWM     6899 MB
+lean-LtsBridge               exit 0        4.694 s  VmHWM     7030 MB
+lean-Neg                     exit 0        0.205 s  VmHWM        1 MB
+export-bridge                exit 0        8.159 s  VmHWM     6714 MB
+export-neg                   exit 0        0.614 s  VmHWM      742 MB
+bridge.ndjson: 140236919 B, 2628033 regels
+memory.max=42949672960 memory.peak=5870022656 memory.current=2502713344 
+
+=== [2026-12-03T10:22:17Z] KLAAR
+
+=== [2026-12-03T10:22:17Z] einde (exit 0)
+memory.max=42949672960 memory.peak=5870022656 memory.current=2503356416 
+/dev/nvme1n1    1.8T  1.5T  293G  84% /scratch
+360M	/scratch/kchk-proef

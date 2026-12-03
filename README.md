@@ -1,6 +1,6 @@
 # Independent kernel re-check of two claimed Lean proofs
 
-This repository holds the scripts, my own Lean files and the complete logs of an independent re-check of two machine-checked Lean 4 proofs published by AI labs:
+This repository holds the scripts, my own Lean files and the complete logs of an independent re-check of two machine-checked Lean 4 proofs published by AI labs, first with Lean's own kernel and then with a second, independently written kernel (nanoda):
 
 | Folder | Proof re-checked | Pinned at |
 |---|---|---|
@@ -11,9 +11,9 @@ In both cases the proof was also connected, through a small bridge file of my ow
 
 **No source code, patch, PDF or compiled file of the original authors is included here.** Every third-party input is referenced by commit and hash (see "Inputs" below). The small statement excerpts that my own files reproduce word for word are listed under "Third-party material".
 
-**How this was done.** The work was done in December 2026 by an AI agent (Claude Code, running on an Anthropic Claude model) under the supervision of the repository owner, who approved each step. The scripts, the Lean files in this repository and the bridge proofs were written by the agent. Note that one of the two proofs checked here was published by Anthropic, the company that makes the model that did the checking. Weigh that as you see fit; the procedure is meant to be repeatable by anyone without trusting the agent.
+**How this was done.** The work was done in December 2026 by an AI agent (Claude Code, running on an Anthropic Claude model) under the supervision of the repository owner, who approved each step. The scripts, the Lean files in this repository and the bridge proofs were written by the agent. Note that one of the two proofs checked here was published by Anthropic, the company that makes the model that did the checking. This also holds for the later re-check with the second kernel, nanoda, which the same agent prepared and ran; nanoda itself was written independently of both labs. Weigh that as you see fit; the procedure is meant to be repeatable by anyone without trusting the agent.
 
-The scripts' comments and log messages are in Dutch. The files are published byte for byte as they were run, because their SHA-256 hashes were posted earlier in public notes; they have not been translated or edited.
+The scripts' comments and log messages are in Dutch. The files are published byte for byte as they were run, so that their SHA-256 hashes match the logs (and, for the files of the first re-check, the hashes posted earlier in public notes); they have not been translated or edited. There is one exception, in the nanoda files: in `vpvnp-anthropic-487d559/nanoda/scripts/proef2/kchk-nanoda.sh` a personal name in a comment on line 3 was replaced by "de eigenaar" ("the owner"). That script therefore no longer has the hash in its log (`acc35238…`); see "Gaps".
 
 ## What was checked
 
@@ -62,14 +62,55 @@ Run `vpvnp-c`:
 
 `LtsChallenge.lean` is byte for byte `statements/wpc-vp-vs-vnp.lean` of lefttosolve2/open-math-agents (last changed in commit `a01e4efcd9e1523d2df6b109047299ce3f312321`, file sha256 `5d9ad748ea374edb3e5da6123d169015e705d160e1c0efa0ae34b7756239034f`), with `theorem main :` replaced by `def Statement : Prop :=` and the trailing `:= by sorry` removed.
 
+### Second kernel: nanoda (both projects)
+
+Everything above uses Lean's own C++ kernel. Both proofs were afterwards also re-checked by **nanoda**, an independently written Lean 4 type checker in Rust ([ammkrn/nanoda_lib](https://github.com/ammkrn/nanoda_lib), written by a human author, not by an AI lab). The files are in `vpvnp-anthropic-487d559/nanoda/` and `sunflower-openai-3344da5/nanoda/`.
+
+**Version and build.** nanoda_lib commit `7aa17cf6d5aca6a298db935f5a317076db2d1e25` (crate version 0.4.33, the master of 30 November 2026; the same commit the Lean Kernel Arena runs). It is newer than the pin `68d5ca9` that Anthropic's own CI used, and includes the soundness fixes made since then. It was built once, in the builder, with `build/kchk-build.sh`: `cargo build --release --locked` from a `git archive` of that commit, with rustc 1.100.1 and rustup 1.29.3. Both checks used the same binary, sha256 `4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f`. The commit, the Cargo.lock and binary hashes and the Rust versions are in `build/BUILD-INFO.txt`; the binary itself is not included. The first build attempt (`build/logs/kchk-build.log`, exit 12) stopped because the builder had no C linker; nothing was downloaded. The second (`kchk-build-r2.log`) ran the same script after a linker was added.
+
+**How the input was made.** nanoda reads an export file, not `.olean` files. The exports were written by lean4export (tag `v4.33.0` = `15f6055` for VP ≠ VNP, tag `v4.34.0` = `076e8e5` for the sunflower; there are no tags for 4.33.1 or 4.34.1, so each was built offline with the matching checked Lean release, as Anthropic's own CI does). To make nanoda check the link between each theorem and its statement itself, a small module of my own restates every main theorem against its statement: `NanodaCheck.lean` (six theorems, e.g. `theorem lts : OMA.S_wpc_vp_vs_vnp.Statement := LtsBridge.main`) and `NanodaSun.lean` (`NanodaSun.sun : KernelAuditChallenge.Statement` and `NanodaSun.lts : LtsChallenge.Statement`). The export starts from those theorems.
+
+**nanoda settings** (files in `config/`, reconstructed from the scripts and byte-identical to the hash or text in the log): 8 threads, 1 GiB stack per thread, Nat and String literal extensions on (as in Lean's kernel, nanoda then computes with literals natively), `pp_to_stdout` and `print_axioms` on, so nanoda prints the axioms it admitted.
+
+**Outcome rules** (the same function in every script): ACCEPTED only with exit 0, the success line `Checked N declarations with no errors` as the last line of stdout, no panic, and N equal to the number of declarations counted in the export by my own `expscan.py`. REJECTED only with exit 1 and "unpermitted axiom", or exit 101 with a panic from the type checker (`tc.rs`, `inductive.rs`, `quot.rs`) and no resource message. Everything else (exit 2, time limit, signal, other panics) is DECLINED, meaning no verdict.
+
+| Run | Where | What was checked | Result |
+|---|---|---|---|
+| VP ≠ VNP, trial (`scripts/proef`, `proef2`) | checker, offline | `LtsBridge.bridge` and its closure, 24,384 declarations; only the three standard axioms permitted | accepted. Script exit 63 only because the smoke test "memory exhausted" was misclassified (exit 101 from a failed thread start counted as REJECTED); the rule above was fixed before the main runs |
+| **VP ≠ VNP, targeted** (`scripts/main`, log `kchk-main.log`) | checker, offline | the closure of the six `NanodaCheck` theorems: **63,313 declarations**, equal to the count in the export. Only `propext`, `Classical.choice` and `Quot.sound` permitted, any other axiom a hard error | **accepted**, 13.1 s, 835 MB |
+| VP ≠ VNP, full, run 1 (`scripts/full-run1`, `kchk-full.log`) | checker, offline | as below, but without `Lean.trustCompiler` | rejected on Lean's own `Init`: `Lean.reduceNat` and `Lean.reduceBool` depend on `Lean.trustCompiler`. Expected in hindsight; says nothing about the proof |
+| **VP ≠ VNP, full** (`scripts/full-run2`, `kchk-full2.log`) | checker, offline | the whole export of the import closure of `NanodaCheck`: 10,823 modules, **719,961 declarations** (see "full" below). Permitted: the three standard axioms plus `Lean.trustCompiler`; its type was checked in the export itself to be `True` (`trustcheck.py`) | **accepted**, 195.6 s, 7.5 GB |
+| sunflower, Z0 (`scripts/z0`, `z0.log`) | builder | smoke tests and negative controls; the two statements alone (2,096 declarations, accepted); compiling `NanodaSun` and writing the export of its closure. nanoda did not see that export in Z0 | as expected |
+| **sunflower, targeted** (`scripts/z1`, `z1.log`) | builder, network reachable through the proxy | the closure of `NanodaSun.sun` and `NanodaSun.lts`: **178,480 declarations**, equal to the count in the export, of which at least 58,492 come from OpenAI's `BorderVNP` modules. Only the three standard axioms permitted, hard error. **The full import closure was not checked** | **accepted**, 22.2 min, 9.4 GB |
+
+**What "full" means for VP ≠ VNP.** lean4export without a list of constants exports every non-internal constant of the environment (501,842 of 784,768) and everything those refer to. It skips `unsafe` declarations (714, including 8 unsafe compiler axioms such as `lcProof`) and does not start from internal names (`_private…`, `_proof_…`, `_unsafe_rec`); internal constants that nothing refers to are therefore not in the file. The file holds 719,964 declarations. `sorryAx`, `Lean.ofReduceBool` and `Lean.ofReduceNat` were in the file but not permitted; nanoda skipped them (`unpermitted_axiom_hard_error: false`) and reported exactly that list, so any declaration that used one of them (`sorry`, `native_decide`) would have failed. 719,964 − 3 = 719,961, the number nanoda reported. The export was byte-identical in both runs. lean4export v4.33.0 does not filter `partial` definitions; a probe (`scripts/probe`, `lean/Probe.lean`) found 3,800 of them, all internal.
+
+**Negative controls and smoke test**, run in the same script before each VP ≠ VNP run and in Z0 for the sunflower, all as expected (see the logs): a one-line ill-typed definition (`def bad : Prop := Prop`) and nanoda's own test file `ProjFromProp` are rejected with a type-checker panic; a file declaring `sorryAx`, and the real export of `theorem neg_sorry : False := sorry`, are rejected as "unpermitted axiom" (with the skip setting of the full run: "depends on sorryAx which was not found"); a well-typed file is accepted; a malformed file is declined (exit 2); a duplicate declaration (parser panic) is declined; a time limit (exit 124) and SIGKILL (exit 137) are declined. In the sunflower run, timeout and signal were simulated with wrappers, so they test the classification only. **Running out of memory was not tested**: `/sys/fs/cgroup` was read-only in both containers.
+
+**nanoda issue #94** (open). nanoda compares permitted axiom names as flattened strings, so a one-component name `«Quot.sound»` with any type, for example `False`, passes as `Quot.sound`. A fix is proposed in PR #38 but not merged at `7aa17cf`. It was ruled out separately: `expscan.py` (and in the VP ≠ VNP runs also `axscan.sh`) rebuilds every axiom name from its components and permits only `[propext]`, `[Classical, choice]`, `[Quot, sound]` (plus `[Lean, trustCompiler]` in the full run). The targeted exports contain no name with a dot inside a component; the full export contains 27 such names, all notation, none an axiom. The smoke test includes the reproducer from the issue: nanoda accepts it, as the issue says, and `expscan.py` rejects it (exit 3).
+
+**Rebuilding with rustup: an expected warning.** `rustup-init` 1.29.3 prints 18 lines like `cargo:rerun-if-env-changed=CC` and `CFLAGS = None` after "Rust is installed now. Great!". These come from rustup itself (it calls the `cc` crate to look for a default linker without turning off its build-script output; rust-lang/rustup#5059, fixed on rustup's main branch but not in 1.29.3). `build/kchk-rustupcheck.sh` confirmed this: the strings are in the `rustup-init` binary, and a fresh install produced the same lines and byte-identical `rustc`, `cargo`, `libLLVM` and `librustc_driver` (`build/logs/kchk-rustupcheck.log`). That check accidentally created an empty `~/.rustup` in the builder, removed again with `kchk-rmrustup.sh`. Note also that the build script installs whatever `stable` is on the day; to get rustc 1.100.1 again, use `--default-toolchain 1.100.1` (which changes the script's hash).
+
+**The rustup-init hash only rules out a damaged download.** The script checks `rustup-init` against the `.sha256` file next to it on `static.rust-lang.org`, fetched over the same connection. That catches a truncated or corrupted file. It does not protect against a compromised server or proxy, which could serve a matching pair. The same goes for the toolchain rustup then downloads. The crates are checked by cargo against the hashes in `Cargo.lock` from the nanoda repository.
+
+**What the nanoda runs add, and their limits.** A second kernel, written independently, in another language and runtime, re-typed every declaration in the closure of each main theorem, including the links to the statements, and accepted them all, with only the three standard axioms. For VP ≠ VNP it also accepted the whole exported import closure. That makes it much less likely that a bug in Lean's C++ kernel let either proof through. It does not remove:
+
+- **the shared front end.** lean4export runs on Lean and reads the `.olean` files with Lean's own reader. A fault or manipulation that Lean's reader passes on reaches both kernels in the same form;
+- **the shared design.** nanoda deliberately follows the rules of Lean's kernel (literal arithmetic, proof irrelevance and so on). A mistake in that design, as opposed to a coding error, would most likely be shared;
+- **the build environment.** The binary was built in the builder, where the build scripts of crates and `rustup-init` ran with network access, and copied to the checker by the repository owner, where its hash was checked;
+- **for the sunflower: where it ran.** nanoda ran in the builder, a container with network access through the proxy (it was started under `env -i` without the proxy variables, and no credentials are present), not offline in the checker. The `.olean` files were not moved, for lack of disk space. A malicious builder or proxy could in principle have influenced the result. The builder had earlier compiled `NanodaSun` against OpenAI's modules, which runs their initializers; hashes of the toolchain, the trusted files and the OpenAI `.olean` files were taken before and after and were unchanged;
+- **for the sunflower: targeted only.** Declarations of Mathlib or openai/math outside the closure of the two theorems were not checked by nanoda. That is not needed for the theorem, but it is less than for VP ≠ VNP;
+- **the open nanoda issues #95 and #96**, which need a hand-crafted export file; ours were written by lean4export;
+- everything listed under "What this shows, and what it does not" about statements, mathematics, logs and Mathlib.
+
 ## What this shows, and what it does not
 
-It shows, for each project, that a fresh, checksum-verified Lean kernel accepts every declaration the proof depends on, starting from an empty environment. It also shows that the main theorem has exactly the type of a statement file that imports only Mathlib (one of mine and the Left to Solve statement), and that the proof uses only the three standard axioms. These axioms were computed independently of the data stored in the `.olean` files. No initializer code from the checked projects ran during these steps. That rules out declarations smuggled past the kernel during compilation (e.g. via `run_cmd`, `addDecl` or `debug.skipKernelTC`) and changes to the meaning of Mathlib notions by the checked code.
+It shows, for each project, that a fresh, checksum-verified Lean kernel accepts every declaration the proof depends on, starting from an empty environment. It also shows that the main theorem has exactly the type of a statement file that imports only Mathlib (one of mine and the Left to Solve statement), and that the proof uses only the three standard axioms. These axioms were computed independently of the data stored in the `.olean` files. No initializer code from the checked projects ran during these steps (for the nanoda runs, see the previous section). That rules out declarations smuggled past the kernel during compilation (e.g. via `run_cmd`, `addDecl` or `debug.skipKernelTC`) and changes to the meaning of Mathlib notions by the checked code.
 
 It does **not** show:
 
 - **that the mathematics or the statements are right.** Whether these formal statements say what the sunflower conjecture or VP ≠ VNP say is a matter for human reading. So is whether a proof relies on a quirk of the formal statement;
-- **anything independent of Lean's own kernel.** `leanchecker` and `KernelAudit` use the same C++ kernel as the compiler. No second kernel (e.g. nanoda) was run;
+- **anything independent of Lean's own kernel, in the steps above.** `leanchecker` and `KernelAudit` use the same C++ kernel as the compiler. A second kernel, nanoda, was run afterwards: see "Second kernel: nanoda" for what it checked and what it still shares with Lean;
 - **that the logs are genuine.** The logs were written inside containers in which third-party code had run (the sunflower build compiled OpenAI's code in the same container, and the VP/VNP builds compiled Anthropic's code in the checker). The toolchain, package files, sources and my own files were verified by hash, but the system tools in those containers (bash, sha256sum) were not. Treat the logs as a record of what happened, and re-run the scripts if you need certainty;
 - **that Mathlib's `.olean` files match its source.** They came from the official cache. They were re-checked by the kernel, but they were not rebuilt from source;
 - **that the sunflower `.olean` files come from the source at 3344da5.** That rests on the build log. The kernel re-check reads them as data;
@@ -104,6 +145,13 @@ The scripts were written for one particular three-container setup and contain fi
 - The checker must see the same package tree at the same path, and `/scratch` must be writable.
 - Each run is started by a three-line request script (`scripts/*/vpvnp-*.sh`) that checks the hash of `vpvnp.sh` and then calls it.
 
+**nanoda (both projects).**
+
+- Build: `build/kchk-build.sh` in the builder, with network access to `static.rust-lang.org`, `index.crates.io` and `static.crates.io`, a C linker (`cc`) and at least 5 GB free on `/work`. It reads the `git archive` of nanoda_lib `7aa17cf` and the test files from `/buildq/files/kchk/` and keeps all Rust files under `/work/kchk-nanoda`. `build/prep-kchk.sh` made those inputs (and those of the VP ≠ VNP trial) on a host with network, from clones in `/work/tmp/kchk-src`. Expect the rustup lines described above.
+- VP ≠ VNP: the request scripts `scripts/*/req-*.sh` start the runs in the checker. The scripts expect the binary at `/scratch/kchk/nanoda_bin-7aa17cf`, the inputs in `/checkq/files/kchk{,2,3,4}/` (lists `kchk.sha256`, `tests.sha256`, `kchk3.sha256`), the VP ≠ VNP build of `vpvnp-c` under `/scratch/vpvnp-487d559`, and Python 3 for `expscan.py`. Order: `proef` → `proef2` → `main` → `full-run2` (`full-run1` is the rejected first attempt). Disk: about 7 GB on `/scratch` for the full export.
+- Sunflower: `scripts/z0/z0.sh` then `scripts/z1/z1.sh` in the builder, on the workspace of kernel check runs 2–3 (`/work/kc-sunflower-3344da5`), with inputs in `/buildq/files/z0/` (list `z0.sha256`). Each refuses to start if that workspace has changed. Disk: about 4 GB for the export; memory: nanoda used 9.4 GB.
+- `ProjFromProp.ndjson` (from nanoda's `test_resources/ProjFromProp/export`) and `info-spoof94.ndjson` (the reproducer in nanoda issue #94) are not included; their hashes are in `nanoda/HASHES.txt`.
+
 To check that the files here are the ones that ran: `sha256sum -c SHA256SUMS`. The script hashes also appear at the top of each log (`… vpvnp.sh: OK` / `Script sha256: …`).
 
 ## Inputs (referenced, not included)
@@ -118,6 +166,9 @@ To check that the files here are the ones that ran: `sha256sum -c SHA256SUMS`. T
 | Lean 4.34.1 | release asset `lean-4.34.1-linux.tar.zst`, sha256 `47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4`, commit `5045d0056413266e57c625dcd7c365b10e377c52` |
 | Lean 4.33.1 | release asset `lean-4.33.1-linux.tar.zst`, sha256 `890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235`, commit `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`; per-file list `lists/toolchain.sha256` |
 | Mathlib | `d13f23b723b8a846827a245b89c10fc7d3f11612` (sunflower), `0df444a3` (VP/VNP; per-file list `lists/deps.sha256`) |
+| ammkrn/nanoda_lib | commit `7aa17cf6d5aca6a298db935f5a317076db2d1e25`; `git archive` sha256 `721efe379752d8e90583e0a32a150c421306932b1b7d211d81d4193b19ec577c`; `Cargo.lock` sha256 `b5e760944612c80f23247460dbbdfc76974274644e15aed2689652877f4ee8f2`; binary sha256 `4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f` (see `nanoda/build/BUILD-INFO.txt`) |
+| leanprover/lean4export | tag `v4.33.0` = `15f6055e299ad5b89345e533cc2192f4cc00f659` (VP/VNP), tag `v4.34.0` = `076e8e57707e813375e8f9da8bf989799ace9680` (sunflower); archive and binary hashes in `nanoda/HASHES.txt` |
+| Rust | rustup-init 1.29.3 (sha256 `b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55`), rustc and cargo 1.100.1 |
 
 ## Files
 
@@ -136,6 +187,17 @@ To check that the files here are the ones that ran: `sha256sum -c SHA256SUMS`. T
 | `vpvnp-anthropic-487d559/lean/` | `LtsChallenge`, `LtsBridge`, `LtsBridgeMain`, `PermChallenge`, `AxiomsReport`, `KernelAudit` (as used in C), `KernelAudit.lean.a41bcacc` (the version in the own-file list of A2; present there, not used by A2), `vpvnp-ax.lean` (B4) | own (`LtsChallenge` and `PermChallenge` reproduce third-party statements) |
 | `vpvnp-anthropic-487d559/lists/` | hash lists; `own.sha256` is the own-file list of C, `own-a2.sha256` that of A2 (reconstructed) | own |
 | `vpvnp-anthropic-487d559/logs/*` | complete logs and exit codes of all checker runs | written by the checker |
+| `*/nanoda/build/` | nanoda build script, rustup check and clean-up scripts, `prep-kchk.sh`, request scripts, own smoke-test files, `BUILD-INFO.txt`, build logs. Identical in both folders | own; logs written by the builder |
+| `*/nanoda/HASHES.txt` | hashes of the binary, lean4export, exports and own `.olean` files, with the log each value comes from | own |
+| `*/nanoda/config/` | nanoda configuration of the main runs | own; reconstructed from the scripts, hash or text equal to the log |
+| `*/nanoda/tests/` | own small export files for the smoke test and negative controls; `vpvnp…/nanoda/tests/trustcheck/` tests `trustcheck.py` | own |
+| `*/nanoda/tools/` | `expscan.py` (counts declarations, checks axioms per name component and the links to the statements), `axscan.sh`, `trustcheck.py`, `zcount.py` | own |
+| `vpvnp-anthropic-487d559/nanoda/lean/` | `NanodaCheck.lean` (links the six theorems to their statements), `Neg.lean` (negative control), `Probe.lean` (counts constants, axioms, `partial`) | own |
+| `vpvnp-anthropic-487d559/nanoda/scripts/` | checker scripts per run, with request scripts and input lists | own |
+| `vpvnp-anthropic-487d559/nanoda/logs/` | logs and exit codes of the trial, main and full runs and of the probes | written by the checker |
+| `sunflower-openai-3344da5/nanoda/lean/` | `NanodaSun.lean` (links the theorem and the bridge to their statements), `Neg.lean`, `ZClosure.lean` (computes the closure from the constant table, for counting per module group) | own |
+| `sunflower-openai-3344da5/nanoda/scripts/` | `z0/` and `z1/` with request scripts and the input list | own |
+| `sunflower-openai-3344da5/nanoda/logs/` | logs and exit codes of Z0 and Z1 | written by the builder |
 
 ## Gaps
 
@@ -143,6 +205,10 @@ To check that the files here are the ones that ran: `sha256sum -c SHA256SUMS`. T
 - Four files were overwritten after use and **reconstructed** from the template and the hash lists: `scripts/a2/vpvnp.sh`, `scripts/a2/vpvnp-a2.sh`, `scripts/a2/prep-vpvnp.sh` and `lists/own-a2.sha256`. Each matches the SHA-256 recorded at the time: `c8ec1c18…f3b7` in full, `7beb03c4…`, `cc078b90…` in full, and the value of `OWN_LIST_SHA` inside `c8ec1c18…`. They are therefore byte-identical to the originals.
 - The sunflower request scripts (the two-line wrappers in the build queue) were not kept; each log starts with the hash check they performed.
 - The list of `.olean` checksums for the sunflower check (`untrusted-oleans.sha256`, sha256 `37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d`) stayed inside the builder and is not included.
+- nanoda: `scripts/proef2/kchk-nanoda.sh` is the script that ran (`acc3523807141cf29cfeccd37a68fc858d802ef7637f38ebe489c9d6afba3c79`) with one change: a personal name in the comment on line 3 was replaced. All other lines are unchanged, but that cannot be checked by hash here.
+- nanoda: the request scripts of the full runs and the probes were not kept, and neither was the script of the failed probe `kchk-probe2` (`/usr/bin/time` missing; `scripts/probe/probe.sh` is the version of `kchk-probe3`). An earlier probe attempt failed because the queue runs `sh`; no log of it is present. Run 1 of the full check used a script that was overwritten in the queue by run 2; the copy here is the one kept on the preparing host, with the hash in the log (`b8e707ee…`).
+- nanoda: the hash of the 4.34.1 export of `neg_sorry` in Z0 was not logged. Which declaration took the last four minutes of the sunflower run is not known: nanoda does not report progress.
+- nanoda: the exports themselves (up to 6.4 GB) are not included; the hashes are.
 
 ## Third-party material
 
@@ -155,7 +221,7 @@ Three of my files reproduce formal statements of others word for word. All three
 | `vpvnp-anthropic-487d559/lean/LtsChallenge.lean` | the whole of `statements/wpc-vp-vs-vnp.lean` @ `a01e4efc` (Apache-2.0), itself adapted from openai/math `lean/ComparatorChallenges/VPVNP.lean` @ `3344da5` (Copyright OpenAI, Apache-2.0) as its header states | `theorem main :` → `def Statement : Prop :=`, `:= by sorry` removed |
 | `vpvnp-anthropic-487d559/lean/PermChallenge.lean` | `Computes`, `perm`, `Beyond` from anthropics/formal-math `vp-vnp/Statement.lean` and the type of `permanent_over_real` from `vp-vnp/Solution.lean` @ `487d559` (Copyright 2026 Anthropic, PBC, Apache-2.0) | new namespace; `PermanentOverReal` stated as a `def` |
 
-The scripts also embed a `lake-manifest.json` listing the package pins of openai/math's `lean/lake-manifest.json`. The logs quote the names of third-party modules and the compiler messages produced while building them.
+The scripts also embed a `lake-manifest.json` listing the package pins of openai/math's `lean/lake-manifest.json`. The logs quote the names of third-party modules and the compiler messages produced while building them. The nanoda folders contain no third-party source, export or binary: nanoda_lib (including its `Cargo.lock` and test file), lean4export and the nanoda binary are referenced by commit and hash only. The build log lists the crate names and versions cargo downloaded and the names of nanoda's own unit tests.
 
 ## License
 

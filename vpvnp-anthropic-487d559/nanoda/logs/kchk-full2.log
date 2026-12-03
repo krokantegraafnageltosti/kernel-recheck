@@ -1,0 +1,317 @@
+Script sha256: 34cdf1e2f4e947b19569ba58e2f32a0e14fde20a4dc167051d4eedd7e77e97f8  /checkq/files/kchk4/kchk-full.sh
+/checkq/files/kchk4/kchk-full.sh: OK
+
+=== [2026-12-03T14:15:21Z] 0 omgeving
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=16608919552 memory.current=8889843712 oom_kill=0
+glibc: ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+Python 3.11.2
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.8T  1.5T  286G  84% /scratch
+cgroup: controllers=[cpuset cpu io memory hugetlb pids rdma misc] subtree_control=[]
+drwxr-xr-x 2 root root 0 Dec  2 17:07 /sys/fs/cgroup
+-rw-r--r-- 1 root root 0 Dec  2 17:07 /sys/fs/cgroup/cgroup.procs
+-rw-r--r-- 1 root root 0 Dec  2 17:07 /sys/fs/cgroup/cgroup.subtree_control
+
+=== [2026-12-03T14:15:21Z] 1 hashes
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten in 18 s
+ok: 10 bestanden onder /checkq/files/kchk3 kloppen met kchk3.sha256
+--- nanoda-binary
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /scratch/kchk-full/bin/nanoda_bin
+bron: /scratch/kchk/nanoda_bin-7aa17cf
+	linux-vdso.so.1 (0x00007f0e76f08000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f0e76dc1000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f0e76bdf000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f0e76f0a000)
+--help: nanoda_bin 0.4.33
+--- lean4export, exports van de proef
+ok: 805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+ok: ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+ok: d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+--- bouwuitvoer van gisteren (/scratch/vpvnp-487d559/build/lib/lean)
+ok: afe8511394e60b5b2715f60b25b2bc03b2d43366c5db1bbd74337791b05a79f2  /scratch/vpvnp-487d559/build/lib/lean/Solution.olean
+ok: 75aeaa72a68f38899a90e5f917c9216eb616785a467ee739292f166837d86d6f  /scratch/vpvnp-487d559/build/lib/lean/LtsBridgeMain.olean
+build: 326 .olean-bestanden, lijst-sha256 bb287a7400d6326bca8199d115bf45c08951eac00657a0f5b1264b21ed5253c7
+nieuwste .olean: 2026-12-02 17:22 /scratch/vpvnp-487d559/build/lib/lean/PermChallenge.olean
+5e188bb6c03073eb9fc8c4279b8c930831a577aa193319dc37441a41b280150a  ./LtsBridge.olean
+75aeaa72a68f38899a90e5f917c9216eb616785a467ee739292f166837d86d6f  ./LtsBridgeMain.olean
+21ceead0114f8ae4273232d8a713083c3b974716287384093857f057669119d7  ./LtsChallenge.olean
+066d15ff4392c98647b0b3025f2c0886735689065a6f39a77937a4cc9dfc4bbc  ./PermChallenge.olean
+afe8511394e60b5b2715f60b25b2bc03b2d43366c5db1bbd74337791b05a79f2  ./Solution.olean
+ea6abedac1c2144bc434ce93de8002112e85a5b00f6bc0994658c405e69ee380  ./Statement.olean
+
+=== [2026-12-03T14:15:51Z] 2 rooktest (nieuwe indeling)
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         3 ms  VmHWM      0 MB  ok
+    reden: succesregel, N=1
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+    reden: typechecker: src/tc.rs:1006:71:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 172 B, sha256 5177eefa46371ccd49792329054a3fa6f344f39657a50299317961149783037c)
+    | 
+    | thread 'thread_0' (79641) panicked at src/tc.rs:1006:71:
+    | assertion failed: self.def_eq(u, v)
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD            2 ms  VmHWM      0 MB  ok
+    reden: nanoda weigert (exit 2): Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (1 regels, 99 B, sha256 a4d8bad000ea5ed8b5c7573e42e743a56208ff66789c216e28cfaddddd9553ee)
+    | Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+    reden: exit 101 zonder herkende typecheckermelding (thread 'main' (79730) panicked at src/parser.rs:869:17:)
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 201 B, sha256 3ddf6cb0d7940b430695a6184b89092f6c52f7a9f3231da79d08b8c48e4029e8)
+    | 
+    | thread 'main' (79730) panicked at src/parser.rs:869:17:
+    | assertion failed: self.declars.insert(name, definition).is_none()
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+/checkq/files/kchk4/kchk-full.sh: line 100: 79760 Killed                  "$@" > "$out" 2> "$err"
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD         1069 ms  VmHWM    138 MB  ok
+    reden: tijdslimiet bereikt
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD          509 ms  VmHWM      2 MB  ok
+    reden: signaal 9
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (1 regels, 46 B, sha256 26c5357c46848ac632148cb67791dd7f7286970aa9a2bd55c1e8ef3f657e27d9)
+    | _: line 1: 79845 Killed                  "$@"
+--- geheugen op, via een kind-cgroup (past bij de 1 GiB stack: cgroup telt gebruikt geheugen, geen adresruimte)
+smoke-memory           VERVALLEN: mkdir /sys/fs/cgroup/kchk-memtest: mkdir: cannot create directory '/sys/fs/cgroup/kchk-memtest': Read-only file system
+    reden: zonder kind-cgroup is een geheugengrens alleen via ulimit -v te zetten; die telt adresruimte,
+    en de 1 GiB stack per checkthread laat de thread-start dan al mislukken vóór er iets gecontroleerd wordt
+    (proef: exit 101, 'failed to spawn'). Na de start groeit het geheugen op de bridge maar ≈ 20 MB, te weinig
+    voor een betrouwbare grens. Geheugen op in de hoofdrun = OOM-kill door de cgroup van de checker (SIGKILL)
+    en valt onder GEWEIGERD; dat pad (signaal -> GEWEIGERD) is hierboven met smoke-signal getest.
+info-oud-pp            exit 0   GEWEIGERD    verwacht INFO-OUD             2 ms  VmHWM      0 MB  info
+    reden: exit 0 zonder de succesregel 'Checked N declarations with no errors' (laatste regel: ])
+    --- stdout (3 regels, 110 B, sha256 0a71b2efda8d7ee74114196e589667bc12b5f598b05d08491491855e27a10762)
+    | Checked 1 declarations with no typechecker errors, 1 pretty printer errors: [
+    |     "Unable to print axioms",
+    | ]
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    (ter informatie: proefconfig, volledige regel met 'pretty printer errors')
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                 2 ms  VmHWM      0 MB  info
+    reden: succesregel, N=1
+    --- stdout (3 regels, 67 B, sha256 2007fdbe7e47335ccb24aef466493370570c07c7cc4ab87f97d53c0fcf219e8d)
+    | axiom «Quot.sound» : Prop
+    | 
+    | Checked 1 declarations with no errors
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    (ter informatie: nanoda-issue #94; expscan moet dit wel afkeuren:)
+    axioma ('Quot.sound',): NIET TOEGESTAAN
+    declaraties met een punt binnen een naamcomponent (#94-constructie): 1, waarvan axioma's: 1
+    UITSLAG: niet-toegestane axioma's ["('Quot.sound',)"]
+    expscan: exit 3 (niet-toegestaan axioma), zoals verwacht
+--- overslaan-pad (config skip: hard_error=false)
+smoke-skip-unused      exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         3 ms  VmHWM      0 MB  ok
+    reden: succesregel met overgeslagen [sorryAx], N=0
+    --- stdout (1 regels, 92 B, sha256 3b2da93054e500e53044df731f434ec321ae40aa0d4888a1f6f1b791047be5aa)
+    | Checked 0 declarations with no errors, skipping exported but unpermitted axioms ["sorryAx"]
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+smoke-skip-used        exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD        20 ms  VmHWM      2 MB  ok
+    reden: typechecker: src/tc.rs:238:17:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 228 B, sha256 d9c1b4676933b8296af8b862ea3b4c8e2e7f91414e2831cbf330c9bc028c323a)
+    | 
+    | thread 'thread_0' (80002) panicked at src/tc.rs:238:17:
+    | infer_const: declaration neg_sorry depends on sorryAx which was not found in the environment
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+--- bridge (bekende export) met telling
+smoke-bridge           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      2149 ms  VmHWM    215 MB  ok
+    reden: succesregel, N=24384
+    bestand: /scratch/kchk-proef/exp/bridge.ndjson
+    regels: 2628033; namen: 149596; const-expressies: 64613
+    meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6", "version": "4.33.1"}}
+    records: axiom=3, def=5908, thm=16568, opaque=6, quot=4, inductive=606
+    inductive-records bevatten: types=606, ctors=681, recs=608
+    NANODA_VERWACHT 24384
+    unieke declaratienamen: 24384; dubbel: 0 []
+    axioma ('Classical', 'choice'): toegestaan
+    axioma ('Quot', 'sound'): toegestaan
+    axioma ('propext',): toegestaan
+    declaraties met een punt binnen een naamcomponent (#94-constructie): 0, waarvan axioma's: 0
+    vereist LtsBridge.bridge: thm
+    UITSLAG: in orde
+    telling: nanoda 24384, expscan 24384, proef 24384; expscan exit 0
+
+=== [2026-12-03T14:15:56Z] 2b negatieve controles
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN            4 ms  VmHWM      2 MB  ok
+    reden: typechecker: src/tc.rs:535:21:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 151 B, sha256 e94881a30af9af5057623ccfb5c8ad78b0aa1937a5236d68a0e3ce60171939e4)
+    | 
+    | thread 'thread_0' (80163) panicked at src/tc.rs:535:21:
+    | infer_proj prop
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+neg-sorry-export       exit 1   AFGEWEZEN    verwacht AFGEWEZEN            2 ms  VmHWM      0 MB  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+    neg_sorry: afgewezen wegens sorryAx
+
+=== [2026-12-03T14:15:56Z] 3 NanodaCheck.lean compileren
+lean-NanodaCheck       exit 0        3842 ms  VmHWM   7015 MB (telt gemapte .oleans mee)
+0f6355aa940490fe1fffe892c39347a682dbdda39c8357c0bef436d6576b76d1  /scratch/kchk-full/olean/NanodaCheck.olean
+
+=== [2026-12-03T14:16:00Z] 4 export: volledige importsluiting van NanodaCheck (lean4export zonder --, limiet 21600 s)
+memory.max=42949672960 memory.peak=16608919552 memory.current=3129057280 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  292G  84% /scratch
+export-full            exit 0      310864 ms  VmHWM  14937 MB (telt gemapte .oleans mee)
+memory.max=42949672960 memory.peak=18227585024 memory.current=9450934272 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  286G  84% /scratch
+-rw-r--r-- 1 node node 6396550524 Dec  3 14:21 /scratch/kchk-full/exp/full.ndjson
+e6faeb249e1bdbbab34152730e7288fc0a46414d6d56ed439ce874566bf927d2  /scratch/kchk-full/exp/full.ndjson
+export byte-gelijk aan run 1
+regels: 113523285
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"819816b2e0a3bf405af45ae5c7af2491d8f5bee6","version":"4.33.1"}}}
+
+--- axscan.sh: overgeslagen (opdracht); expscan doet de axiomacontrole per component
+--- expscan.py (python, per component; telling, namen, koppeling, #94)
+expscan-full           exit 3       52064 ms  VmHWM   1307 MB
+bestand: /scratch/kchk-full/exp/full.ndjson
+regels: 113523285; namen: 4211077; const-expressies: 1403636
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6", "version": "4.33.1"}}
+records: axiom=7, def=179791, thm=513986, opaque=2587, quot=4, inductive=6825
+inductive-records bevatten: types=6858, ctors=9761, recs=6970
+NANODA_VERWACHT 719964
+unieke declaratienamen: 719964; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Lean', 'ofReduceBool'): NIET TOEGESTAAN
+axioma ('Lean', 'ofReduceNat'): NIET TOEGESTAAN
+axioma ('Lean', 'trustCompiler'): NIET TOEGESTAAN
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+axioma ('sorryAx',): NIET TOEGESTAAN
+declaraties met een punt binnen een naamcomponent (#94-constructie): 27, waarvan axioma's: 0
+  def ('Batteries', 'Tactic', 'tacticMatch_,,With.')
+  def ('Dioph', 'termD._')
+  def ('Lean', 'termMacro.trace[_]_')
+  def ('LibraryNote', 'no_index_around_OfNat.ofNat')
+  def ('Mathlib', 'Tactic', 'tacticSimp_intro_____..Only_')
+  def ('ProofWidgets', 'Jsx', 'proofWidgetsJsxAttr{..._}')
+  def ('ProofWidgets', 'Jsx', 'proofWidgetsJsxChild{..._}')
+  def ('Rat', 'term_/._')
+  def ('Std', 'term*...*')
+  def ('Std', 'term*...<_')
+  def ('Std', 'term*...=_')
+  def ('Std', 'term*..._')
+  def ('Std', 'term_...*')
+  def ('Std', 'term_...<_')
+  def ('Std', 'term_...=_')
+  def ('Std', 'term_..._')
+  def ('Std', 'term_<...*')
+  def ('Std', 'term_<...<_')
+  def ('Std', 'term_<...=_')
+  def ('Std', 'term_<..._')
+vereist NanodaCheck.lts: thm
+vereist NanodaCheck.sep: thm
+vereist NanodaCheck.sepClosure: thm
+vereist NanodaCheck.main: thm
+vereist NanodaCheck.mainApprox: thm
+vereist NanodaCheck.perm: thm
+vereist LtsBridge.main: thm
+vereist LtsBridge.bridge: thm
+vereist Solution.separation: thm
+vereist Solution.separationClosure: thm
+vereist Solution.mainTheorem: thm
+vereist Solution.mainTheoremApprox: thm
+vereist Solution.permanent_over_real: thm
+vereist OMA.S_wpc_vp_vs_vnp.Statement: def
+vereist Statement.Separation: def
+vereist Statement.SeparationClosure: def
+vereist Statement.MainTheorem: def
+vereist Statement.MainTheoremApprox: def
+vereist PermChallenge.PermanentOverReal: def
+link NanodaCheck.lts : OMA.S_wpc_vp_vs_vnp.Statement := LtsBridge.main  -> ok (verwacht OMA.S_wpc_vp_vs_vnp.Statement := LtsBridge.main)
+link NanodaCheck.sep : Statement.Separation := Solution.separation  -> ok (verwacht Statement.Separation := Solution.separation)
+link NanodaCheck.sepClosure : Statement.SeparationClosure := Solution.separationClosure  -> ok (verwacht Statement.SeparationClosure := Solution.separationClosure)
+link NanodaCheck.main : Statement.MainTheorem := Solution.mainTheorem  -> ok (verwacht Statement.MainTheorem := Solution.mainTheorem)
+link NanodaCheck.mainApprox : Statement.MainTheoremApprox := Solution.mainTheoremApprox  -> ok (verwacht Statement.MainTheoremApprox := Solution.mainTheoremApprox)
+link NanodaCheck.perm : PermChallenge.PermanentOverReal := Solution.permanent_over_real  -> ok (verwacht PermChallenge.PermanentOverReal := Solution.permanent_over_real)
+namespace NanodaCheck: 6 declaraties (verwacht 6): ['NanodaCheck.lts', 'NanodaCheck.main', 'NanodaCheck.mainApprox', 'NanodaCheck.perm', 'NanodaCheck.sep', 'NanodaCheck.sepClosure']
+UITSLAG: niet-toegestane axioma's ["('Lean', 'ofReduceBool')", "('Lean', 'ofReduceNat')", "('Lean', 'trustCompiler')", "('sorryAx',)"]
+expscan exit 3 na 52064 ms
+expscan NIET TOEGESTAAN: [Lean.ofReduceBool Lean.ofReduceNat Lean.trustCompiler sorryAx]; verwacht [Lean.ofReduceBool Lean.ofReduceNat Lean.trustCompiler sorryAx]
+expscan: in orde op de vier verwachte axioma's na (trustCompiler toegestaan in nanoda, drie overgeslagen)
+telling export: 719964 declaraties, waarvan 3 overgeslagen axioma's; nanoda moet 719961 melden
+ok: 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  /checkq/files/kchk4/trustcheck.py
+trustcheck: Lean.trustCompiler levelParams=[] isUnsafe=False type=(('True',), [])
+trustcheck: type is True, in orde
+trustcheck exit 0 na 38385 ms
+
+=== [2026-12-03T14:23:20Z] 5 nanoda op de volledige export (8 threads, limiet 10800 s)
+memory.max=42949672960 memory.peak=18227585024 memory.current=9451167744 oom_kill=0
+full-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD    195640 ms  VmHWM   7512 MB  ok
+    reden: succesregel met overgeslagen [Lean.ofReduceBool Lean.ofReduceNat sorryAx], N=719961
+    --- stdout (9 regels, 398 B, sha256 3010530b4b3ca680575f2465849fe4c2c2fb050baffd7c6535ff52f313e0bbfc)
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | axiom Lean.trustCompiler : True
+    | 
+    | Checked 719961 declarations with no errors, skipping exported but unpermitted axioms ["Lean.ofReduceNat", "sorryAx", "Lean.ofReduceBool"]
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+memory.max=42949672960 memory.peak=18227585024 memory.current=9452302336 oom_kill=0
+oom_kill in de checker-cgroup: 0 -> 0
+--- stdout van nanoda (axioma's zoals nanoda ze zelf afdrukt, en de succesregel):
+    --- stdout (9 regels, 398 B, sha256 3010530b4b3ca680575f2465849fe4c2c2fb050baffd7c6535ff52f313e0bbfc)
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | axiom Lean.trustCompiler : True
+    | 
+    | Checked 719961 declarations with no errors, skipping exported but unpermitted axioms ["Lean.ofReduceNat", "sorryAx", "Lean.ofReduceBool"]
+07764e639450eb20b5da53a7d418d100b8fd2e61e56f67e976f13fbac16d85df  /scratch/kchk-full/cfg/full-8threads.json
+{ "export_file_path": "/scratch/kchk-full/exp/full.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound", "Lean.trustCompiler"],
+  "unpermitted_axiom_hard_error": false, "nat_extension": true, "string_extension": true,
+  "num_threads": 8, "stack_size_bytes": 1073741824, "print_success_message": true,
+  "pp_to_stdout": true, "print_axioms": true }
+
+=== [2026-12-03T14:26:36Z] 6 telling en samenvatting
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         3 ms  VmHWM      0 MB  ok
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD            2 ms  VmHWM      0 MB  ok
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD         1069 ms  VmHWM    138 MB  ok
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD          509 ms  VmHWM      2 MB  ok
+smoke-memory           VERVALLEN (mkdir /sys/fs/cgroup/kchk-memtest: mkdir: cannot create directory '/sys/fs/cgroup/kchk-memtest': Read-only file system)
+info-oud-pp            exit 0   GEWEIGERD    verwacht INFO-OUD             2 ms  VmHWM      0 MB  info
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                 2 ms  VmHWM      0 MB  info
+smoke-skip-unused      exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         3 ms  VmHWM      0 MB  ok
+smoke-skip-used        exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD        20 ms  VmHWM      2 MB  ok
+smoke-bridge           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD      2149 ms  VmHWM    215 MB  ok
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN            4 ms  VmHWM      2 MB  ok
+neg-sorry-export       exit 1   AFGEWEZEN    verwacht AFGEWEZEN            2 ms  VmHWM      0 MB  ok
+lean-NanodaCheck       exit 0        3842 ms  VmHWM   7015 MB (telt gemapte .oleans mee)
+export-full            exit 0      310864 ms  VmHWM  14937 MB (telt gemapte .oleans mee)
+expscan-full           exit 3       52064 ms  VmHWM   1307 MB
+full-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD    195640 ms  VmHWM   7512 MB  ok
+telling: nanoda 719961; export (expscan) 719964 - 3 overgeslagen axioma's = 719961
+
+=== [2026-12-03T14:26:36Z] KLAAR: GEACCEPTEERD, 719961 declaraties, gelijk aan de export
+
+=== [2026-12-03T14:26:36Z] einde (exit 0)
+memory.max=42949672960 memory.peak=18227585024 memory.current=9452376064 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  286G  84% /scratch
+6.0G	/scratch/kchk-full

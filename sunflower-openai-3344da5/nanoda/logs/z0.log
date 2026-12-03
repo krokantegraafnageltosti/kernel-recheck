@@ -1,0 +1,264 @@
+Script sha256: 868c7b9da8320626965e1b3eaf2267b2c6a7d8fc8cbe56e5e7dba3d789d493f4  /buildq/files/z0/z0.sh
+/buildq/files/z0/z0.sh: OK
+
+=== [2026-12-03T15:00:43Z] 0 omgeving
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=34359738368 memory.peak=2119700480 memory.current=561504256 oom_kill=0
+glibc: ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  286G  84% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.6G  98% /buildq
+bron van /work: /dev/nvme1n1; bron van /buildq: /dev/mapper/ubuntu--vg-ubuntu--lv
+ok: /buildq ligt op een andere schijf dan /work
+vrij op /work: 286 GB (minimum 20)
+python3: /usr/bin/python3, Python 3.11.2
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-03T15:00:43Z] 1 hashes: werkmap /work/kc-sunflower-3344da5
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden (toolchain, Mathlib, pakketten, eigen): ongewijzigd sinds run 3 (133643 bestanden), 81 s
+ok: 9382cf0b1a9ddfcda59507dc739a44ecd5cb7606f9599479485b77b20b119aed  /work/kc-sunflower-3344da5/run3/trusted-out/LtsChallenge.olean
+ok: ae334d5c79184726483aea8433a01fe9d30c690e226475d8742b2543268cbd83  /work/kc-sunflower-3344da5/run3/bridge-out/SunflowerBridge.lean
+ok: e8bc7f800e39235921dca7652243172e55b20e4522e09965ddff5540cc30903d  /work/kc-sunflower-3344da5/run3/bridge-out/SunflowerBridge.olean
+-rw-r--r-- 1 node node 15600 Dec  2 08:41 /work/kc-sunflower-3344da5/trusted/.lake/build/lib/lean/KernelAuditChallenge.olean
+df605086ae31edce9db2b5101625d77cc0bc6a7bb24c1a8d7c4137236ad03cda  /work/kc-sunflower-3344da5/trusted/.lake/build/lib/lean/KernelAuditChallenge.olean
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (HEAD-bestand gelezen)
+--- invoer van Z0 (/buildq/files/z0)
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+6ef7bf9395bbe0e5517086b08931e9be206a4cd7c28eb4c92d852cba05392916  lean4export-076e8e5.tar
+887a3c72b580ea2b84fe2832670f9d9e71a1d5cf7670943ecf63f015d0c08cc5  NanodaSun.lean
+1e5703ac177ef18e7b4560215c5d50326bc8eab9e99f6a307cf8589be82243ef  Neg.lean
+b35e3a21e64e643d06165d4fb5a538e9ada9a187cba4ddfd42a7f4acf2fa3ec4  ZClosure.lean
+376ad34e0db81736f25a0fb6eb908625c3142a03cef0aff962e4c0f88d656bd9  expscan.py
+98e1b3f0cbeff9bd98b86989100119762986114b867572418585d7b2a8fe774c  zcount.py
+5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022  tests/ProjFromProp.ndjson
+5ed9e91c573eed4c3cd600081d3a52be574cacac689c145910b5aba075e991df  tests/decline-backref.ndjson
+2eaa3fd33d082f23197af29560be6fafa28e7bef66cbf047c38f851b23430108  tests/info-spoof94.ndjson
+272c27092bc4e2008ba16d726648eae661edb6f4f8f3d9e1bd1df57ab338e545  tests/neg-axiom.ndjson
+698071557fe9fba1da5de5411f96c0c674eae9f290f1f3197aa0781dae63bcfe  tests/neg-typemismatch.ndjson
+a8cf67f9cf0463eb7ba3319daf8c9a65da8dea22a7af0c69a45acd05edfde951  tests/pos-def.ndjson
+f067cb9762273d479965205bdcbcca86b11cca2ce2ee7ae5b477ed67ac83f852  tests/smoke-dup.ndjson
+
+=== [2026-12-03T15:02:04Z] 2 nanoda-binary
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /buildq/out/kchk/nanoda_bin-7aa17cf
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+	linux-vdso.so.1 (0x00007fdf845cc000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fdf84484000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fdf842a2000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fdf845ce000)
+--help: nanoda_bin 0.4.33
+
+=== [2026-12-03T15:02:04Z] 3 lean4export v4.34.0 (076e8e5) bouwen met Lean 4.34.1, offline
+lean-toolchain in de bron: leanprover/lean4:v4.34.0
+423:    ("version", "3.1.0")
+426:    ("version", "3.1.0")
+lake-build-l4e           exit 0        6567 ms  VmHWM    319 MB  RssAnon-max    225 MB  cgroup.current-max  12816 MB
+tail: option used in invalid context -- 5
+lean4export sha256 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1
+
+=== [2026-12-03T15:02:11Z] 4 rooktest (indeling als kchk3)
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         2 ms  VmHWM      0 MB  ok
+    reden: succesregel, N=1
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+    reden: typechecker: src/tc.rs:1006:71:
+    --- stdout (0 regels, 0 B)
+    --- stderr (4 regels, 172 B)
+    | 
+    | thread 'thread_0' (10241) panicked at src/tc.rs:1006:71:
+    | assertion failed: self.def_eq(u, v)
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B)
+    --- stderr (3 regels, 92 B)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD            2 ms  VmHWM      0 MB  ok
+    reden: nanoda weigert (exit 2): Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+    --- stdout (0 regels, 0 B)
+    --- stderr (1 regels, 99 B)
+    | Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+    reden: exit 101 zonder herkende typecheckermelding (thread 'main' (10309) panicked at src/parser.rs:869:17:)
+    --- stdout (0 regels, 0 B)
+    --- stderr (4 regels, 201 B)
+    | 
+    | thread 'main' (10309) panicked at src/parser.rs:869:17:
+    | assertion failed: self.declars.insert(name, definition).is_none()
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+/buildq/files/z0/z0.sh: line 89: 10332 Killed                  "$@" > "$out" 2> "$err"
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD         1105 ms  VmHWM      2 MB  ok
+    reden: tijdslimiet bereikt
+    --- stdout (0 regels, 0 B)
+    --- stderr (0 regels, 0 B)
+    (smoke-timeout: wrapper slaapt 30 s vóór nanoda, dus test het pad 'limiet -> GEWEIGERD')
+/buildq/files/z0/z0.sh: line 89: 10472 Killed                  "$@" > "$out" 2> "$err"
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+    reden: signaal 9
+    --- stdout (0 regels, 0 B)
+    --- stderr (0 regels, 0 B)
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                 3 ms  VmHWM      0 MB  info
+    reden: succesregel, N=1
+    --- stdout (3 regels, 67 B)
+    | axiom «Quot.sound» : Prop
+    | 
+    | Checked 1 declarations with no errors
+    --- stderr (0 regels, 0 B)
+    expscan op spoof94: exit 3, zoals verwacht
+
+=== [2026-12-03T15:02:12Z] 4b negatieve controles, neg_sorry opnieuw geëxporteerd met 4.34.1
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN            4 ms  VmHWM      0 MB  ok
+    reden: typechecker: src/tc.rs:535:21:
+    --- stdout (0 regels, 0 B)
+    --- stderr (4 regels, 151 B)
+    | 
+    | thread 'thread_0' (10524) panicked at src/tc.rs:535:21:
+    | infer_proj prop
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Neg.lean:2:8: warning: declaration uses `sorry`
+export-neg               exit 0         562 ms  VmHWM    704 MB  RssAnon-max    273 MB  cgroup.current-max  12741 MB
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+    axioma ('sorryAx',): NIET TOEGESTAAN
+    UITSLAG: niet-toegestane axioma's ["('sorryAx',)"]
+neg-sorry-export       exit 1   AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B)
+    --- stderr (3 regels, 92 B)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+    neg_sorry: afgewezen wegens sorryAx
+
+=== [2026-12-03T15:02:13Z] 5 export van KernelAuditChallenge.Statement en LtsChallenge.Statement (alleen Mathlib) + nanoda
+export-stmts             exit 0        4051 ms  VmHWM   6609 MB  RssAnon-max    475 MB  cgroup.current-max  13192 MB
+grootte 6433487 B, sha256 854e089beee380a13c7ac84a884812a9361f8b620efd3d29fd1ff10799bc22ca
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+    bestand: /work/kc-sunflower-3344da5/z0/exp/stmts.ndjson
+    regels: 124517; namen: 12171; const-expressies: 2778
+    meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "5045d0056413266e57c625dcd7c365b10e377c52", "version": "4.34.1"}}
+    records: axiom=3, def=792, thm=962, opaque=1, quot=4, inductive=102
+    inductive-records bevatten: types=102, ctors=128, recs=104
+    NANODA_VERWACHT 2096
+    unieke declaratienamen: 2096; dubbel: 0 []
+    axioma ('Classical', 'choice'): toegestaan
+    axioma ('Quot', 'sound'): toegestaan
+    axioma ('propext',): toegestaan
+    declaraties met een punt binnen een naamcomponent (#94-constructie): 0, waarvan axioma's: 0
+    vereist KernelAuditChallenge.Statement: def
+    vereist LtsChallenge.Statement: def
+    UITSLAG: in orde
+stmts-8threads         exit 0   GEACCEPTEERD verwacht GEACCEPTEERD        82 ms  VmHWM      2 MB  ok
+    reden: succesregel, N=2096
+    telling: nanoda 2096, expscan 2096
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | Checked 2096 declarations with no errors
+
+=== [2026-12-03T15:02:17Z] 6a hashes vóór het compileren van NanodaSun
+snapshot /work/kc-sunflower-3344da5/z0/logs/snap-voor.sha256: 133651 bestanden, sha256 08459dcbc2049805eedfe24f71df6eacd24b9f6f02a9434b4b1fc5a6b1d477d2
+
+=== [2026-12-03T15:02:53Z] 6b NanodaSun compileren (laadt OAI met initializers)
+lean-NanodaSun           exit 0        7325 ms  VmHWM  10756 MB  RssAnon-max    641 MB  cgroup.current-max  14459 MB
+
+=== [2026-12-03T15:03:00Z] 6c hashes na het compileren van NanodaSun
+snapshot /work/kc-sunflower-3344da5/z0/logs/snap-na.sha256: 133653 bestanden, sha256 1a0de5210ec0c2a51a7ee6832887db26c81b7fa0148aea10f4729f95a45090ca
+vertrouwde bestanden, nanoda en lean4export: ongewijzigd
+z0/olean na het compileren (nieuw, verwacht: Neg.olean blijft gelijk, NanodaSun.* erbij):
+0a1,2
+> 3ff51c624e6a8a0fb3368e824e540a259eb1c6ebd730c597d4333fe1fed491d3  z0/olean/NanodaSun.ilean
+> e5bc3de779996b1c7024f1a4dd6e5b2d3833a33a0f281304d59888ec9662375d  z0/olean/NanodaSun.olean
+OAI-.olean's: ongewijzigd
+NanodaSun.olean sha256 e5bc3de779996b1c7024f1a4dd6e5b2d3833a33a0f281304d59888ec9662375d
+
+=== [2026-12-03T15:03:59Z] 7a export van de gerichte afsluiting: NanodaSun.sun en NanodaSun.lts (GEEN nanoda)
+memory.max=34359738368 memory.peak=15953199104 memory.current=15953637376 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  285G  84% /work
+export-sun               exit 0      777448 ms  VmHWM  18325 MB  RssAnon-max   5605 MB  cgroup.current-max  22238 MB
+memory.max=34359738368 memory.peak=23318581248 memory.current=16896221184 oom_kill=0
+grootte 3959323666 B; regels 72704397
+sha256 81552bcdb483f387b1005039ab67f249cae92326045c1de702f347a1630adea4 (12 s)
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+/dev/nvme1n1    1.8T  1.5T  282G  84% /work
+
+=== [2026-12-03T15:17:10Z] 7b expscan (achtergrond) en ZClosure (voorgrond) tegelijk; de export is dan al klaar en gemeten
+zclosure                 exit 0      143845 ms  VmHWM  15471 MB  RssAnon-max   2561 MB  cgroup.current-max  21727 MB (expscan liep tegelijk)
+expscan-sun              exit 0       28625 ms
+--- expscan
+bestand: /work/kc-sunflower-3344da5/z0/exp/sun.ndjson
+regels: 72704397; namen: 1155564; const-expressies: 387560
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "5045d0056413266e57c625dcd7c365b10e377c52", "version": "4.34.1"}}
+records: axiom=3, def=38320, thm=130691, opaque=56, quot=4, inductive=2717
+inductive-records bevatten: types=2717, ctors=3970, recs=2719
+NANODA_VERWACHT 178480
+unieke declaratienamen: 178480; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+declaraties met een punt binnen een naamcomponent (#94-constructie): 0, waarvan axioma's: 0
+vereist NanodaSun.sun: thm
+vereist NanodaSun.lts: thm
+vereist OAI.Combinatorics.Sunflower.erdosRadoSunflower: thm
+vereist SunflowerBridge.main: thm
+vereist KernelAuditChallenge.Statement: def
+vereist LtsChallenge.Statement: def
+link NanodaSun.sun : KernelAuditChallenge.Statement := OAI.Combinatorics.Sunflower.erdosRadoSunflower  -> ok (verwacht KernelAuditChallenge.Statement := OAI.Combinatorics.Sunflower.erdosRadoSunflower)
+link NanodaSun.lts : LtsChallenge.Statement := SunflowerBridge.main  -> ok (verwacht LtsChallenge.Statement := SunflowerBridge.main)
+namespace NanodaSun: 2 declaraties (verwacht 2): ['NanodaSun.lts', 'NanodaSun.sun']
+UITSLAG: in orde
+--- ZClosure
+modules geïmporteerd: 18583
+afsluiting: 176625 constanten; ontbrekend: []
+AXIOMA'S: #[propext, Classical.choice, Quot.sound]
+closure.tsv: 176625 regels
+
+=== [2026-12-03T15:19:34Z] 7d zcount: declaraties in de export per modulegroep
+zcount                   exit 0       19820 ms  VmHWM    365 MB  RssAnon-max    358 MB  cgroup.current-max  18973 MB
+declaraties in de export: 178480
+  BorderVNP: 58492 declaraties uit 4623 modules
+  VPVNP: 8276 declaraties uit 395 modules
+  Combinatorics: 380 declaraties uit 31 modules
+  OAI-overig: 9848 declaraties uit 893 modules
+  Lemmata: 793 declaraties uit 24 modules
+  FixedPointTheorems: 309 declaraties uit 5 modules
+  vertrouwd/eigen (Lean, Mathlib, pakketten, eigen modules): 100382 declaraties uit 2979 modules
+export-declaraties zonder module in de afsluiting: 1855 ['OfNat.rec', 'Equivalence.rec', 'Membership.rec', 'Iff.rec', 'HAdd.rec', 'Add.rec', 'HasSubset.rec', 'HAppend.rec', 'Append.rec', 'SetLike.rec']
+constanten in de afsluiting die niet in de export staan: 0 []
+zcount-telling 178480 = expscan 178480
+
+=== [2026-12-03T15:19:54Z] samenvatting
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         2 ms  VmHWM      0 MB  ok
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD            2 ms  VmHWM      0 MB  ok
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD         1105 ms  VmHWM      2 MB  ok
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                 3 ms  VmHWM      0 MB  info
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN            4 ms  VmHWM      0 MB  ok
+neg-sorry-export       exit 1   AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+export-stmts             exit 0        4051 ms  VmHWM   6609 MB  RssAnon-max    475 MB  cgroup.current-max  13192 MB
+stmts-8threads         exit 0   GEACCEPTEERD verwacht GEACCEPTEERD        82 ms  VmHWM      2 MB  ok
+lean-NanodaSun           exit 0        7325 ms  VmHWM  10756 MB  RssAnon-max    641 MB  cgroup.current-max  14459 MB
+export-sun               exit 0      777448 ms  VmHWM  18325 MB  RssAnon-max   5605 MB  cgroup.current-max  22238 MB
+zclosure                 exit 0      143845 ms  VmHWM  15471 MB  RssAnon-max   2561 MB  cgroup.current-max  21727 MB
+expscan-sun              exit 0       28625 ms
+zcount                   exit 0       19820 ms  VmHWM    365 MB  RssAnon-max    358 MB  cgroup.current-max  18973 MB
+gerichte export: 3959323666 B, nanoda zou moeten melden: 178480 declaraties
+bestanden voor Z1: /work/kc-sunflower-3344da5/z0/exp/sun.ndjson, /work/kc-sunflower-3344da5/z0/bin/nanoda_bin, /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+
+=== [2026-12-03T15:19:54Z] Z0 KLAAR (nanoda niet gestart op de gerichte export)
+
+=== [2026-12-03T15:19:54Z] einde (exit 0)
+memory.max=34359738368 memory.peak=23318581248 memory.current=19519287296 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  282G  84% /work
+4.0G	/work/kc-sunflower-3344da5/z0

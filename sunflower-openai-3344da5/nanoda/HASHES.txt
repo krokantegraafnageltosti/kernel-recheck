@@ -1,0 +1,35 @@
+Sunflower (openai/math @ 3344da5): hashes of the files the nanoda runs used or produced.
+None of these files is included here. Every value is copied from a log in logs/ or build/logs/.
+
+Programs
+  nanoda_bin (ammkrn/nanoda_lib @ 7aa17cf)    4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  (build/BUILD-INFO.txt; logs/z0.log, logs/z1.log)
+  lean4export binary (tag v4.34.0 = 076e8e57707e813375e8f9da8bf989799ace9680, built with Lean 4.34.1)
+                                              8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  (logs/z0.log)
+  lean4export source, git archive (tar)       6ef7bf9395bbe0e5517086b08931e9be206a4cd7c28eb4c92d852cba05392916  (scripts/z0/z0.sha256)
+  Lean 4.34.1 (bin/lean, from the release asset checked in kernel check run 2)
+                                              e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  (logs/z0.log)
+
+Exports (lean4export format 3.1.0, Lean 4.34.1, githash 5045d0056413266e57c625dcd7c365b10e377c52)
+  stmts.ndjson   KernelAuditChallenge.Statement and LtsChallenge.Statement, 6,433,487 B
+                                                          854e089beee380a13c7ac84a884812a9361f8b620efd3d29fd1ff10799bc22ca  (logs/z0.log)
+  sun.ndjson     closure of NanodaSun.sun and NanodaSun.lts, 3,959,323,666 B, 72,704,397 lines
+                                                          81552bcdb483f387b1005039ab67f249cae92326045c1de702f347a1630adea4  (logs/z0.log, checked again in logs/z1.log)
+  neg.ndjson     neg_sorry exported with 4.34.1 (negative control): hash not logged
+
+Own compiled module
+  NanodaSun.olean                                         e5bc3de779996b1c7024f1a4dd6e5b2d3833a33a0f281304d59888ec9662375d  (logs/z0.log)
+
+Inputs checked by hash before export (from earlier runs)
+  untrusted-oleans.sha256 (7,388 OAI/Lemmata/FixedPointTheorems .olean files)
+                                                          37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d
+  LtsChallenge.olean (run 3)                              9382cf0b1a9ddfcda59507dc739a44ecd5cb7606f9599479485b77b20b119aed
+  SunflowerBridge.olean (run 3)                           e8bc7f800e39235921dca7652243172e55b20e4522e09965ddff5540cc30903d
+
+nanoda configuration file (reconstructed in config/ from scripts/z1/z1.sh; identical to the text printed in logs/z1.log)
+  sun-8threads.json         a9069c9a99916e0a66b655c5b46b8411e628e6c806be166f35bd9da7770eaae1
+
+Third-party test files used by the smoke tests, not included
+  ProjFromProp.ndjson = test_resources/ProjFromProp/export of nanoda_lib @ 7aa17cf
+                                                          5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022
+  info-spoof94.ndjson = the reproducer from nanoda_lib issue #94, keys reordered
+                                                          2eaa3fd33d082f23197af29560be6fafa28e7bef66cbf047c38f851b23430108

@@ -1,0 +1,95 @@
+Script sha256: 71b725099acdb0848cd125482da30dce5439a3e514a0e90f29caec7a80d35b73  /buildq/files/z1/z1.sh
+/buildq/files/z1/z1.sh: OK
+
+=== [2026-12-03T15:24:56Z] 0 omgeving
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+geheugenlimiet /sys/fs/cgroup/memory.max: 34359738368
+memory.max=34359738368 memory.peak=23318581248 memory.current=19517767680 oom_kill=0
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  282G  84% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.6G  98% /buildq
+bron van /work: /dev/nvme1n1
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-03T15:24:56Z] 1 hashes
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+ok: 1a0de5210ec0c2a51a7ee6832887db26c81b7fa0148aea10f4729f95a45090ca  /work/kc-sunflower-3344da5/z0/logs/snap-na.sha256
+snapshot na Z0 (toolchain, vertrouwd, run3, z0/bin, lean4export, z0/olean): ongewijzigd (133653 bestanden), 87 s
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /buildq/out/kchk/nanoda_bin-7aa17cf
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+--help: nanoda_bin 0.4.33
+ok: 81552bcdb483f387b1005039ab67f249cae92326045c1de702f347a1630adea4  /work/kc-sunflower-3344da5/z0/exp/sun.ndjson
+(12 s)
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+verwachte telling (expscan Z0): 178480
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+UITSLAG: in orde
+
+=== [2026-12-03T15:26:35Z] 2 nanoda op de gerichte export, 8 threads, limiet 14400 s
+{ "export_file_path": "/work/kc-sunflower-3344da5/z0/exp/sun.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "unpermitted_axiom_hard_error": true, "nat_extension": true, "string_extension": true,
+  "num_threads": 8, "stack_size_bytes": 1073741824, "print_success_message": true,
+  "pp_to_stdout": true, "print_axioms": true }
+memory.max=34359738368 memory.peak=23318581248 memory.current=20963766272 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  282G  84% /work
+nanoda pid 107018, start 2026-12-03T15:26:35Z
+[voortgang +    10s] gelezen 1011265161/3959323666 B (25%) | threads 1 | workers(id:toestand/cpu-s) geen | RssAnon 1024 MB VmHWM 1045 MB | cgroup 21020 MB oom_kill 0
+[voortgang +    20s] gelezen 1923231369/3959323666 B (48%) | threads 1 | workers(id:toestand/cpu-s) geen | RssAnon 1976 MB VmHWM 2058 MB | cgroup 21974 MB oom_kill 0
+[voortgang +    30s] gelezen 2914758281/3959323666 B (73%) | threads 1 | workers(id:toestand/cpu-s) geen | RssAnon 2670 MB VmHWM 2673 MB | cgroup 22577 MB oom_kill 0
+[voortgang +    40s] gelezen 3645312649/3959323666 B (92%) | threads 1 | workers(id:toestand/cpu-s) geen | RssAnon 3760 MB VmHWM 4067 MB | cgroup 22811 MB oom_kill 0
+[voortgang +    50s] gelezen 3959335579/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/6 1:R/6 2:R/6 3:R/6 4:R/6 5:R/6 6:R/6 7:R/6 | RssAnon 4159 MB VmHWM 4162 MB | cgroup 23031 MB oom_kill 0
+[voortgang +   110s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/66 1:R/66 2:R/66 3:R/66 4:R/66 5:R/66 6:R/66 7:R/66 | RssAnon 5047 MB VmHWM 9194 MB | cgroup 23150 MB oom_kill 0
+[voortgang +   170s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/126 1:R/126 2:R/126 3:R/126 4:R/126 5:R/126 6:R/126 7:R/126 | RssAnon 5143 MB VmHWM 9194 MB | cgroup 23251 MB oom_kill 0
+[voortgang +   230s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/187 1:R/187 2:R/186 3:R/187 4:R/187 5:R/187 6:R/187 7:R/187 | RssAnon 5510 MB VmHWM 9194 MB | cgroup 23612 MB oom_kill 0
+[voortgang +   290s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/247 1:R/247 2:R/247 3:R/247 4:R/247 5:R/247 6:R/247 7:R/247 | RssAnon 5369 MB VmHWM 9194 MB | cgroup 23482 MB oom_kill 0
+[voortgang +   350s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/307 1:R/307 2:R/307 3:R/307 4:R/307 5:R/307 6:R/307 7:R/307 | RssAnon 5288 MB VmHWM 9194 MB | cgroup 23395 MB oom_kill 0
+[voortgang +   411s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/367 1:R/367 2:R/367 3:R/367 4:R/367 5:R/367 6:R/367 7:R/367 | RssAnon 5760 MB VmHWM 9194 MB | cgroup 23862 MB oom_kill 0
+[voortgang +   471s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/427 1:R/427 2:R/427 3:R/427 4:R/427 5:R/427 6:R/427 7:R/427 | RssAnon 6102 MB VmHWM 9194 MB | cgroup 24204 MB oom_kill 0
+[voortgang +   531s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/487 1:R/487 2:R/487 3:R/487 4:R/487 5:R/487 6:R/487 7:R/487 | RssAnon 6212 MB VmHWM 9194 MB | cgroup 24267 MB oom_kill 0
+[voortgang +   591s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/547 1:R/548 2:R/547 3:R/547 4:R/548 5:R/548 6:R/548 7:R/548 | RssAnon 5899 MB VmHWM 9194 MB | cgroup 24010 MB oom_kill 0
+[voortgang +   651s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/608 1:R/608 2:R/608 3:R/608 4:R/608 5:R/608 6:R/608 7:R/608 | RssAnon 7087 MB VmHWM 9194 MB | cgroup 25194 MB oom_kill 0
+[voortgang +   712s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/668 1:R/668 2:R/668 3:R/668 4:R/668 5:R/668 6:R/668 7:R/668 | RssAnon 5731 MB VmHWM 9194 MB | cgroup 23833 MB oom_kill 0
+[voortgang +   772s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/728 1:R/728 2:R/728 3:R/728 4:R/728 5:R/728 6:R/728 7:R/728 | RssAnon 6164 MB VmHWM 9194 MB | cgroup 24267 MB oom_kill 0
+[voortgang +   832s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/788 1:R/788 2:R/788 3:R/788 4:R/788 5:R/788 6:R/788 7:R/788 | RssAnon 6037 MB VmHWM 9194 MB | cgroup 24141 MB oom_kill 0
+[voortgang +   892s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/848 1:R/848 2:R/848 3:R/848 4:R/849 5:R/848 6:R/848 7:R/849 | RssAnon 5769 MB VmHWM 9194 MB | cgroup 23871 MB oom_kill 0
+[voortgang +   952s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/909 1:R/909 2:R/908 3:R/909 4:R/909 5:R/909 6:R/909 7:R/909 | RssAnon 7247 MB VmHWM 9194 MB | cgroup 25357 MB oom_kill 0
+[voortgang +  1013s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/969 1:R/969 2:R/969 3:R/969 4:R/969 5:R/969 6:R/969 7:R/969 | RssAnon 6672 MB VmHWM 9194 MB | cgroup 24790 MB oom_kill 0
+[voortgang +  1073s] gelezen 3959335580/3959323666 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/1029 1:R/1029 2:R/1029 3:R/1029 4:R/1029 5:R/1029 6:R/1029 7:R/1029 | RssAnon 8896 MB VmHWM 9200 MB | cgroup 27006 MB oom_kill 0
+[voortgang +  1133s] gelezen 3959335580/3959323666 B (100%) | threads 2 | workers(id:toestand/cpu-s) 7:R/1089 | RssAnon 6483 MB VmHWM 9432 MB | cgroup 24585 MB oom_kill 0
+[voortgang +  1193s] gelezen 3959335580/3959323666 B (100%) | threads 2 | workers(id:toestand/cpu-s) 7:R/1149 | RssAnon 6866 MB VmHWM 9432 MB | cgroup 24969 MB oom_kill 0
+[voortgang +  1253s] gelezen 3959335580/3959323666 B (100%) | threads 2 | workers(id:toestand/cpu-s) 7:R/1209 | RssAnon 7132 MB VmHWM 9432 MB | cgroup 25236 MB oom_kill 0
+[voortgang +  1313s] gelezen 3959335580/3959323666 B (100%) | threads 2 | workers(id:toestand/cpu-s) 7:R/1270 | RssAnon 7995 MB VmHWM 9432 MB | cgroup 26100 MB oom_kill 0
+
+=== [2026-12-03T15:48:49Z] 2b nanoda klaar
+nanoda exit 0, wandklok 1334767 ms (22.2 min)
+nanoda: VmHWM-piek 9432 MB, RssAnon-piek 9430 MB (bemonsterd elke 0,2 s)
+bouwer (cgroup): memory.current-max tijdens nanoda 27537 MB; memory.peak vóór 23318581248, na 28875993088 (peak telt de hele looptijd van de bouwer)
+oom_kill vóór 0, na 0
+memory.max=34359738368 memory.peak=28875993088 memory.current=18967498752 oom_kill=0
+
+=== [2026-12-03T15:48:49Z] UITSLAG: GEACCEPTEERD
+reden: succesregel, N=178480
+    --- stdout (7 regels, 270 B)
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | Checked 178480 declarations with no errors
+    --- stderr (0 regels, 0 B)
+sha256 stdout 6f065015473e6e0295078bb144ad04689fbd1c98475afc4e0ede17daef200cb3, stderr e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+=== [2026-12-03T15:48:49Z] Z1 KLAAR
+
+=== [2026-12-03T15:48:49Z] einde (exit 0)
+memory.max=34359738368 memory.peak=28875993088 memory.current=18968752128 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  282G  84% /work

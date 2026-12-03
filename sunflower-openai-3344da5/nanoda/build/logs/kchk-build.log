@@ -1,0 +1,28 @@
+Script sha256: 356a0d7a480e965dec41acc86a10c3cfc50f4812e48aa8b195359db55956bf0d  /buildq/files/kchk/kchk-build.sh
+/buildq/files/kchk/kchk-build.sh: OK
+
+=== [2026-12-03T10:21:10Z] 0 omgeving en schijf
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+MemTotal:       65768844 kB
+MemAvailable:   53466984 kB
+memory.max=34359738368
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         231G  211G  8.0G  97% /
+/dev/nvme1n1    1.8T  1.5T  293G  84% /work
+overlay         231G  211G  8.0G  97% /
+bron van /work: /dev/nvme1n1
+vrij op /work: 293 GB (minimum 5)
+proxyvariabelen: 5
+
+=== [2026-12-03T10:21:10Z] 1 bereikbaarheid
+200 https://static.rust-lang.org/rustup/release-stable.toml
+200 https://index.crates.io/config.json
+404 https://static.crates.io/
+
+=== [2026-12-03T10:21:10Z] 2 C-linker
+STOP: geen cc in de bouwer; geen omweg gekozen
+
+=== [2026-12-03T10:21:10Z] einde (exit 12)
+/dev/nvme1n1    1.8T  1.5T  293G  84% /work

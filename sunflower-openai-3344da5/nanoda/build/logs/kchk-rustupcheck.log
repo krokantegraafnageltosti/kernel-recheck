@@ -1,0 +1,138 @@
+Script sha256: a425ee7478c883fbe05e13f889b99e4a20aee71c8fde9ce0141c98be7c753341  /buildq/files/kchk3/kchk-rustupcheck.sh
+/buildq/files/kchk3/kchk-rustupcheck.sh: OK
+
+=== [2026-12-03T12:05:03Z] a. rustup-init: hash en strings
+b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55  /work/kchk-nanoda/dl/rustup-init
+strings: /usr/bin/strings (GNU strings (GNU Binutils for Debian) 2.40)
+--- 'CRATE_CC_NO_DEFAULTS': 1 string(s)
+-fno-vectorize-fno-slp-vectorizepicpiedynamic-no-pic-fPIE-fPIC-fno-omit-frame-pointer-mno-omit-leaf-frame-pointer-mred-zone-mno-red-zone-mhard-float-msoft-floatstrongall-fstack-protector-all-fstack-pr
+--- 'rerun-if-env-changed': 2 string(s)
+cargo:rerun-if-env-changed=
+       SHA224SHA256SHA384SHA512SHA512_256WrongAlgorithmInvalidEncodingUnexpectedErrorInconsistentComponentsEVP_MD_CTX_copy failedUnable to clone DigestContextinfallible AWS-LC functionUnable to clone 
+--- 'CC_ENABLE_DEBUG_OUTPUT': 2 string(s)
+       SHA224SHA256SHA384SHA512SHA512_256WrongAlgorithmInvalidEncodingUnexpectedErrorInconsistentComponentsEVP_MD_CTX_copy failedUnable to clone DigestContextinfallible AWS-LC functionUnable to clone 
+CC_ENABLE_DEBUG_OUTPUT-Ccode-model-Cno-vectorize-loops-Cno-vectorize-slp-Ccontrol-flow-guard-Clto-Clinker-plugin-lto-Crelocation-model-Cembed-bitcode-Cforce-frame-pointers-Cno-redzone-Csoft-float-Zbra
+--- 'OBJC_INCLUDE_PATH': 1 string(s)
+RUSTC_WRAPPERsccachebuildcachekacheCC_SHELL_ESCAPED_FLAGS-Wno-unused-command-line-argumentWASI_SDK_PATHflag_check-apple-darwinCPATHC_INCLUDE_PATHCPLUS_INCLUDE_PATHOBJC_INCLUDE_PATHOBJCPLUS_INCLUDE_PAT
+--- 'Rust is installed now': 2 string(s)
+# Rust is installed now. Great!
+P# Rust is installed now. Great!
+--- 'no default linker': 1 string(s)
+no default linker (`
+
+=== [2026-12-03T12:05:05Z] b. omgevingsvariabelen (alleen namen)
+proxy:
+HTTPS_PROXY=<gemaskeerd>
+HTTP_PROXY=<gemaskeerd>
+NO_PROXY=<gemaskeerd>
+http_proxy=<gemaskeerd>
+https_proxy=<gemaskeerd>
+CC/CFLAGS/CARGO/RUST/LD:
+(einde lijst)
+
+=== [2026-12-03T12:05:05Z] c. rustup-init opnieuw, zonder tail
+tijdelijke map: /work/kchk-rustupcheck.SMOCHA
+rustup-init: exit 0 na 7 s
+--- stdout: 42 regels, sha256 e44b538e738cb1287730b3485868b2a6ad68e47ae1c856b2ed25778aa29f20c9
+
+  stable-x86_64-unknown-linux-gnu installed - rustc 1.100.1 (20ddd0171 2026-11-25)
+
+
+Rust is installed now. Great!
+
+To get started you need Cargo's bin directory 
+(/work/kchk-rustupcheck.SMOCHA/cargo/bin) in your PATH
+environment variable. This has not been done automatically.
+
+To configure your current shell, you need to source
+the corresponding env file under /work/kchk-rustupcheck.SMOCHA/cargo.
+
+Consider running the right command for your shell (note the leading DOT):
+. "/work/kchk-rustupcheck.SMOCHA/cargo/env" # For sh/ash/dash/pdksh/bash
+cargo:rerun-if-env-changed=CC_x86_64-unknown-linux-gnu
+CC_x86_64-unknown-linux-gnu = None
+cargo:rerun-if-env-changed=CC_x86_64_unknown_linux_gnu
+CC_x86_64_unknown_linux_gnu = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+cargo:rerun-if-env-changed=CPATH
+cargo:rerun-if-env-changed=C_INCLUDE_PATH
+cargo:rerun-if-env-changed=CPLUS_INCLUDE_PATH
+cargo:rerun-if-env-changed=OBJC_INCLUDE_PATH
+cargo:rerun-if-env-changed=OBJCPLUS_INCLUDE_PATH
+cargo:rerun-if-env-changed=COMPILER_PATH
+cargo:rerun-if-env-changed=SOURCE_DATE_EPOCH
+cargo:rerun-if-env-changed=GCC_EXEC_PREFIX
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_unknown_linux_gnu
+CFLAGS_x86_64_unknown_linux_gnu = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-unknown-linux-gnu
+CFLAGS_x86_64-unknown-linux-gnu = None
+--- einde stdout
+--- stderr: 6 regels, sha256 856770e1bf70843255de655aa20f9174a08ea80f69bc4cd968fd9ccd59261ac3
+info: profile set to minimal
+info: default host tuple is x86_64-unknown-linux-gnu
+info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+info: latest update on 2026-11-27 for version 1.100.1 (20ddd0171 2026-11-25)
+info: downloading 3 components
+info: default toolchain set to stable-x86_64-unknown-linux-gnu
+--- einde stderr
+--- cc-regels per stroom:
+stdout: rerun-if-env-changed 18, '= None' 9
+stderr: rerun-if-env-changed 0, '= None' 0
+--- stdout: regelnummer 'Rust is installed now' vs eerste cc-regel:
+5:Rust is installed now. Great!
+16:cargo:rerun-if-env-changed=CC_x86_64-unknown-linux-gnu
+
+=== [2026-12-03T12:05:12Z] d. sha256 rustc en cargo: vers vs /work/kchk-nanoda
+/work/kchk-nanoda/rustup/toolchains:
+stable-x86_64-unknown-linux-gnu
+
+/work/kchk-rustupcheck.SMOCHA/rustup/toolchains:
+stable-x86_64-unknown-linux-gnu
+vers: error: rustup could not choose a version of rustc to run, because one wasn't specified explicitly, and no default is configured.
+vers: help: run 'rustup default stable' to download the latest stable release of Rust and set it as your default toolchain.
+r2:   rustc 1.100.1 (20ddd0171 2026-11-25)
+proxy cargo/bin/rustc        vers b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55
+                             r2   b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55  GELIJK
+proxy cargo/bin/cargo        vers b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55
+                             r2   b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55  GELIJK
+cargo/bin/rustup             vers b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55
+                             r2   b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55  GELIJK
+stable-x86_64-unknown-linux-gnu/bin/rustc vers 4b5fa0c9e8728ad557ac46724cfeee63b8e5849dd3c3e93f9f21ff32967730df
+                             r2   4b5fa0c9e8728ad557ac46724cfeee63b8e5849dd3c3e93f9f21ff32967730df  GELIJK
+stable-x86_64-unknown-linux-gnu/bin/cargo vers f5feea24962b670205ff7e8d9d465e4a2444f8e5b741beb063d3060d09c40f7f
+                             r2   f5feea24962b670205ff7e8d9d465e4a2444f8e5b741beb063d3060d09c40f7f  GELIJK
+stable-x86_64-unknown-linux-gnu/lib/libLLVM-23-rust-1.100.1-stable.so vers cbcb12bc4569bce1731f4a3b398e9f7c672cf5b6529b10dbdec20ba005463f85
+                             r2   cbcb12bc4569bce1731f4a3b398e9f7c672cf5b6529b10dbdec20ba005463f85  GELIJK
+stable-x86_64-unknown-linux-gnu/lib/librustc_driver-4f6ebaf8368ebbbd.so vers c6941304064840a050225a7df1a20e3b062cfeea40d6ce87ab28781bc321c56f
+                             r2   c6941304064840a050225a7df1a20e3b062cfeea40d6ce87ab28781bc321c56f  GELIJK
+
+=== [2026-12-03T12:05:14Z] e. home-map
+home-map GEWIJZIGD:
+1c1
+< /home/node 4096 1796293752.0000000000
+---
+> /home/node 4096 1796299512.5380418800
+16a17
+> /home/node/.rustup 4096 1796299512.5380418800
+uitvoer in /buildq/out/kchk-rustupcheck:
+total 24
+drwxr-xr-x 2 node node 4096 Dec  3 12:05 .
+drwxr-xr-x 4 node node 4096 Dec  3 12:05 ..
+-rw-r--r-- 1 node node  816 Dec  3 12:05 home-na.txt
+-rw-r--r-- 1 node node  770 Dec  3 12:05 home-voor.txt
+-rw-r--r-- 1 node node  319 Dec  3 12:05 rustup-init.stderr
+-rw-r--r-- 1 node node 1592 Dec  3 12:05 rustup-init.stdout
+tijdelijke map verwijderen: /work/kchk-rustupcheck.SMOCHA (620M)
+verwijderd
+
+=== [2026-12-03T12:05:14Z] einde (exit 0)

@@ -1,0 +1,10 @@
+Script sha256: e441ae332e8fa6ac8ffed43af972660602a8c229dfb1f3c70768b32233f984db  /buildq/files/kchk3/kchk-rmrustup.sh
+/buildq/files/kchk3/kchk-rmrustup.sh: OK
+== voor
+drwxr-xr-x 2 node node 4096 Dec  3 12:05 .rustup
+/home/node/.rustup 2026-12-03 12:05:12.538041880 +0000 4096
+/home/node/.rustup 4096 2026-12-03 12:05
+grootte: 4 kB
+verwijderd
+== na
+geen .rustup/.cargo in home
