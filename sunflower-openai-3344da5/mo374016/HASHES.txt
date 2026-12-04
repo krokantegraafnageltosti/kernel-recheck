@@ -1,0 +1,41 @@
+MathOverflow 374016 bridge: hashes of inputs and outputs that are not included here.
+Each value is followed by the log (in logs/) where it appears.
+
+Third-party inputs (not included)
+
+lefttosolve2/open-math-agents statements/mo-374016.lean
+  last changed in commit 4a3d0d0ed7594320c7c212c1099a85336542b8d9 (PR #82467), unchanged on main up to 0f5492f2c7b536c3363ef23e47700668bfe0421b (2026-12-04)
+  sha256 34c46d518a78d87ffd2e79c956bcf3741cbc62d5a03141f0b34714808e0dbc4b   (mo374eq.log, n374016.log; scripts/eq/SUMS, scripts/n374016/n374016.sha256)
+  used unchanged as Stmt374016.lean in the checker (mo374eq) and the builder (n374016)
+
+openai/math lean/OAI/Combinatorics/Sunflower/FixedBase.lean (erdosRadoSunflower)
+  commit 3344da59991ed94f9ba711217b29c1d760badfa6; .olean files from build run 2 of ../, list untrusted-oleans.sha256
+  sha256 of that list 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d   (n374016.log; mo374016-bridge-r2/-r3 compared against it in the script without printing it)
+
+Toolchains
+  builder: Lean 4.34.1 (commit 5045d0056413266e57c625dcd7c365b10e377c52), Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+    lean        e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550   (mo374016-bridge-r*.log, n374016.log)
+    leanchecker ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe   (mo374016-bridge-r*.log, n374016.log)
+  checker: Lean 4.33.1 (commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6), Mathlib 0df444a360eaa60ab8c11dca51a86af692955474   (mo374eq.log)
+  nanoda_bin 0.4.33 (nanoda_lib 7aa17cf), 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f   (n374016.log; built as in ../nanoda/build)
+  lean4export (v4.34.0, built with Lean 4.34.1) 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1   (n374016.log)
+  KernelAudit.lean = ../lean/run3/KernelAudit.lean, 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49   (mo374016-bridge-r2.log, -r3.log; run by r3)
+  expscan.py, zcount.py, ZClosure.lean and the smoke-test files = those of ../nanoda (checked against ../nanoda/scripts/z0/z0.sha256 in n374016.log)
+
+Compiled files (not included)
+  Lts374016.olean      f5283fb9316971f0868510077abd9deb49b511ee344b747a789c8d09d5a0a3c2   (builder; mo374016-bridge-r2.log, -r3.log, n374016.log)
+  Bridge374016.olean   96cd82b921eedf3a16746ca821ef0e44171de72e1f6b3328f08628ce74345c80   (builder; r2 and r3 byte-identical; mo374016-bridge-r2.log, -r3.log, n374016.log)
+  Stmt374016.olean     580f6e3ebd2ede3defa068ad98f0d29f5b542517846fcd647fe3c534fa18c491   (builder, Mathlib d13f23b; n374016.log)
+  Stmt374016.olean     8db8c0cfef7048a27640e3c2cb56f0d62e11500a2964f4febcd5ed814a7ab6fd   (checker, Mathlib 0df444a; mo374eq.log)
+  NanodaM374016.olean  3edf4511e5364308d4872a439a782a65df77e71f5970bfd38f54cd9b32a81e56   (builder; n374016.log)
+
+Exports (builder, not included)
+  m374016.ndjson  closure of NanodaM374016.main and NanodaM374016.real, 3,959,685,062 B, 178,485 declarations
+                  8d3a4fe2b5f968cf50b2d32a84465ce224f90e73976fcdcbb484ba47a4f6e19d   (n374016.log)
+  negM.ndjson     negative control NegM374016 (sorry of the statement file in the closure), 6,401,006 B
+                  fa802464dba90accb1a7966c4ac06fa5bfa83f304065d5b2bc59542ef0879b4e   (n374016.log)
+
+nanoda output of the main run
+  stdout 2e2ce0656920baa3eff0a6687667027e15356caa1c97750ed1ef18c6d80d13ed, stderr empty (e3b0c442…b855)   (n374016.log)
+
+Not recorded: the script of round 1 (mo374016-bridge-r1, overwritten), and the request scripts of rounds 1-3 and of mo374eq (see README, Gaps).

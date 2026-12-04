@@ -1,0 +1,44 @@
+Script sha256: d080d6962e78ec06d06343a6b62ff42b55144a52a29008caafe6bfe2ae388fe3  /buildq/files/mo374016-bridge-r2.sh
+/buildq/files/mo374016-bridge-r2.sh: OK
+
+=== [2026-12-02T20:29:25Z] 0 controle hergebruikte werkmap /work/kc-sunflower-3344da5
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (HEAD-bestand gelezen)
+gekopieerde .olean's: ongewijzigd sinds run 2 (7388 bestanden)
+vertrouwde bestanden van run 3: ongewijzigd (133643 bestanden)
+
+=== [2026-12-02T20:30:21Z] 1 nieuwe bestanden naar /work/kc-sunflower-3344da5/mo374016-r2
+7a12addd8a72fd2b259317975694ae52b035583f66e5c02d497a5b7a289cafaa  /work/kc-sunflower-3344da5/mo374016-r2/Lts374016.lean
+2073be2895807855b15ccbda201c05fe3923c461496e4c0e9a4d7e8f49079d65  /work/kc-sunflower-3344da5/mo374016-r2/bridge-out/Bridge374016.lean
+31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/mo374016-r2/KernelAudit.lean
+
+=== [2026-12-02T20:30:21Z] 2 Lts374016 compileren (alleen Mathlib, vertrouwd)
+
+real	0m3.485s
+user	0m1.933s
+sys	0m1.564s
+f5283fb9316971f0868510077abd9deb49b511ee344b747a789c8d09d5a0a3c2  /work/kc-sunflower-3344da5/mo374016-r2/trusted-out/Lts374016.olean
+
+=== [2026-12-02T20:30:24Z] B0 hashes vóór het compileren van de brug
+snapshot /work/kc-sunflower-3344da5/mo374016-r2-voor.sha256: 133643 bestanden, sha256 3350d8b22305c5793c51b30e537891e44cbe813a72f634e35fb1879a1a5663e7
+
+=== [2026-12-02T20:30:55Z] B1 brug compileren (laadt OAI met initializers)
+'Bridge374016.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.176s
+user	0m3.638s
+sys	0m2.594s
+brug: exit 0
+96cd82b921eedf3a16746ca821ef0e44171de72e1f6b3328f08628ce74345c80  /work/kc-sunflower-3344da5/mo374016-r2/bridge-out/Bridge374016.olean
+
+=== [2026-12-02T20:31:01Z] B2 hashes na het compileren van de brug
+snapshot /work/kc-sunflower-3344da5/mo374016-r2-na.sha256: 133643 bestanden, sha256 3350d8b22305c5793c51b30e537891e44cbe813a72f634e35fb1879a1a5663e7
+vertrouwde bestanden: ongewijzigd
+gekopieerde .olean's: ongewijzigd
+
+=== [2026-12-02T20:31:59Z] KLAAR (zonder fase C)
+
+=== [2026-12-02T20:31:59Z] einde (exit 0)

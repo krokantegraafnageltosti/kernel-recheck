@@ -22,6 +22,7 @@ listed in README.md, section "Third-party material".
 
 - lefttosolve2/open-math-agents (Left to Solve, https://lefttosolve.com)
   (statements/wp-sunflower-conjecture.lean @ 0733c3527f3d65c19269f443a0987b6972482c3b;
-  statements/wpc-vp-vs-vnp.lean @ a01e4efcd9e1523d2df6b109047299ce3f312321).
+  statements/wpc-vp-vs-vnp.lean @ a01e4efcd9e1523d2df6b109047299ce3f312321;
+  statements/mo-374016.lean @ 4a3d0d0ed7594320c7c212c1099a85336542b8d9).
   From its NOTICE: "Copyright 2026 Guillaume Baud and the Left to Solve
   contributors." Lean files in statements/ are licensed under the Apache License 2.0.

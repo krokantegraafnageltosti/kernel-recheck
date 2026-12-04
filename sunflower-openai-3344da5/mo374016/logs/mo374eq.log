@@ -1,0 +1,92 @@
+=== omgeving 2026-12-04T07:31:02Z
+memory.max=42949672960
+lean-toolchain: leanprover/lean4:v4.33.1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+manifest mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+manifest plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+manifest LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+manifest importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+manifest proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+manifest aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+manifest Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+manifest batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+manifest Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+--- invoer
+Stmt374016.lean: OK
+Eq374016.lean: OK
+NegR2.lean: OK
+NegI2.lean: OK
+=== 1 echt bestand compileren als module Stmt374016
+/scratch/mo374eq/src/Stmt374016.lean:27:8: warning: declaration uses `sorry`
+
+real	0m14.554s
+user	0m2.565s
+sys	0m3.582s
+Stmt374016 exit 0
+34c46d518a78d87ffd2e79c956bcf3741cbc62d5a03141f0b34714808e0dbc4b  /scratch/mo374eq/src/Stmt374016.lean
+8db8c0cfef7048a27640e3c2cb56f0d62e11500a2964f4febcd5ed814a7ab6fd  /scratch/mo374eq/olean/Stmt374016.olean
+=== 2 Eq374016
+'eq_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_374016.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+real	0m4.126s
+user	0m2.087s
+sys	0m2.093s
+Eq374016: exit 0
+=== 2 NegR2
+/checkq/files/mo374eq/NegR2.lean:29:0: error: Not a definitional equality: the left-hand side
+  ∀ (r : ℕ),
+    3 ≤ r →
+      ∃ C,
+        ∀ (k : ℕ) (F : Finset (Finset ℕ)),
+          (∀ A ∈ F, A.card = k) → (∀ G ⊆ F, G.card = r → OMA.S_mo_374016.Diverse r G) → F.card ≤ C ^ k
+is not definitionally equal to the right-hand side
+  Lts374016Copy.Statement
+/checkq/files/mo374eq/NegR2.lean:29:80: error: Type mismatch
+  rfl
+has type
+  ?m.3 = ?m.3
+but is expected to have type
+  (∀ (r : ℕ),
+      3 ≤ r →
+        ∃ C,
+          ∀ (k : ℕ) (F : Finset (Finset ℕ)),
+            (∀ A ∈ F, A.card = k) → (∀ G ⊆ F, G.card = r → OMA.S_mo_374016.Diverse r G) → F.card ≤ C ^ k) =
+    Lts374016Copy.Statement
+'eq_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OMA.S_mo_374016.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+real	0m3.825s
+user	0m2.113s
+sys	0m1.764s
+NegR2: exit 1
+=== 2 NegI2
+/checkq/files/mo374eq/NegI2.lean:29:0: error: Not a definitional equality: the left-hand side
+  ∀ (r : ℕ),
+    3 ≤ r →
+      ∃ C,
+        ∀ (k : ℕ) (F : Finset (Finset ℕ)),
+          (∀ A ∈ F, A.card = k) → (∀ G ⊆ F, G.card = r → OMA.S_mo_374016.Diverse r G) → F.card ≤ C ^ k
+is not definitionally equal to the right-hand side
+  Lts374016Copy.Statement
+/checkq/files/mo374eq/NegI2.lean:29:80: error: Type mismatch
+  rfl
+has type
+  ?m.3 = ?m.3
+but is expected to have type
+  (∀ (r : ℕ),
+      3 ≤ r →
+        ∃ C,
+          ∀ (k : ℕ) (F : Finset (Finset ℕ)),
+            (∀ A ∈ F, A.card = k) → (∀ G ⊆ F, G.card = r → OMA.S_mo_374016.Diverse r G) → F.card ≤ C ^ k) =
+    Lts374016Copy.Statement
+'eq_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'OMA.S_mo_374016.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+real	0m4.139s
+user	0m2.125s
+sys	0m2.082s
+NegI2: exit 1
+=== klaar 2026-12-04T07:31:29Z

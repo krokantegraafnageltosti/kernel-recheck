@@ -1,0 +1,130 @@
+Script sha256: 7e1de5dc839e416e3848b3a6b98d8dbe3893b3c584cf3a3c2cd242c913771351  /buildq/files/mo374016-bridge-r3.sh
+/buildq/files/mo374016-bridge-r3.sh: OK
+
+=== [2026-12-02T20:32:19Z] 0 controle hergebruikte werkmap /work/kc-sunflower-3344da5
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (HEAD-bestand gelezen)
+gekopieerde .olean's: ongewijzigd sinds run 2 (7388 bestanden)
+vertrouwde bestanden van run 3: ongewijzigd (133643 bestanden)
+
+=== [2026-12-02T20:33:15Z] 1 nieuwe bestanden naar /work/kc-sunflower-3344da5/mo374016-r3
+7a12addd8a72fd2b259317975694ae52b035583f66e5c02d497a5b7a289cafaa  /work/kc-sunflower-3344da5/mo374016-r3/Lts374016.lean
+2073be2895807855b15ccbda201c05fe3923c461496e4c0e9a4d7e8f49079d65  /work/kc-sunflower-3344da5/mo374016-r3/bridge-out/Bridge374016.lean
+31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/mo374016-r3/KernelAudit.lean
+
+=== [2026-12-02T20:33:15Z] 2 Lts374016 compileren (alleen Mathlib, vertrouwd)
+
+real	0m3.493s
+user	0m1.955s
+sys	0m1.551s
+f5283fb9316971f0868510077abd9deb49b511ee344b747a789c8d09d5a0a3c2  /work/kc-sunflower-3344da5/mo374016-r3/trusted-out/Lts374016.olean
+
+=== [2026-12-02T20:33:19Z] B0 hashes vóór het compileren van de brug
+snapshot /work/kc-sunflower-3344da5/mo374016-r3-voor.sha256: 133643 bestanden, sha256 59abc2703eb840469e4ec8b1c211543b54660da26783c4a7c03c297475e38a15
+
+=== [2026-12-02T20:33:50Z] B1 brug compileren (laadt OAI met initializers)
+'Bridge374016.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.084s
+user	0m3.651s
+sys	0m2.489s
+brug: exit 0
+96cd82b921eedf3a16746ca821ef0e44171de72e1f6b3328f08628ce74345c80  /work/kc-sunflower-3344da5/mo374016-r3/bridge-out/Bridge374016.olean
+
+=== [2026-12-02T20:33:56Z] B2 hashes na het compileren van de brug
+snapshot /work/kc-sunflower-3344da5/mo374016-r3-na.sha256: 133643 bestanden, sha256 59abc2703eb840469e4ec8b1c211543b54660da26783c4a7c03c297475e38a15
+vertrouwde bestanden: ongewijzigd
+gekopieerde .olean's: ongewijzigd
+
+=== [2026-12-02T20:34:53Z] C1 KernelAudit op Bridge374016.main tegen Lts374016.Statement (zonder initializers)
+modules geïmporteerd: 18581
+formulering Lts374016.Statement uit module Lts374016, universes []
+stelling Bridge374016.main uit module Bridge374016, universes []
+KERNEL: Bridge374016.main heeft het type Lts374016.Statement (geaccepteerd)
+formulering gebruikt 2016 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 176625 constanten, waarvan 78103 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 176625 constanten naar module (eerste passende groep):
+  Bridge: 5 constanten uit 1 modules
+  Sunflower: 380 constanten uit 31 modules
+  BorderVNP: 58492 constanten uit 4623 modules
+  OAI-overig: 18124 constanten uit 1288 modules
+  Lemmata: 793 constanten uit 24 modules
+  FixedPointTheorems: 309 constanten uit 5 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 98522 constanten uit 2974 modules
+  som: 176625 (moet 176625 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  58492	OAI.Computability.BorderVNP
+  8276	OAI.Computability.VPVNP
+  6932	OAI.LinearAlgebra.SpectralBooks
+  884	OAI.Computability.QuantumFactoring
+  655	OAI.Geometry.HyperbolicGroups
+  653	OAI.Computability.RationalHitting
+  380	OAI.Combinatorics.Sunflower
+  353	OAI.LinearAlgebra.MatrixMultiplication
+  300	OAI.Computability.BinPacking
+  196	FixedPointTheorems.cubical_sperner_prep
+  144	Lemmata.FockCircuits.SignedKernel
+  80	Lemmata.FockCircuits.FiniteIdentity
+  69	FixedPointTheorems.cubical_sperner
+  65	Lemmata.FockCircuits.LaurentExterior
+  63	Lemmata.FockCircuits.PartialCancellation
+  62	Lemmata.FockCircuits.Matching
+  50	Lemmata.FockCircuits.KernelScaling
+  50	Lemmata.FockCircuits.MatchingResidue
+  47	OAI.Probability.Perceptron
+  39	Lemmata.FockCircuits.Kernel
+  35	FixedPointTheorems.apply_cubical_sperner
+  31	Lemmata.FockCircuits.NormalSymbol
+  26	Lemmata.FockCircuits.KernelCoevaluation
+  23	Lemmata.FockCircuits.PartitionAnalysis
+  20	Lemmata.FockCircuits.ExteriorMatching
+  20	Lemmata.FockCircuits.Modes
+  19	Lemmata.FockCircuits.KernelOperators
+  18	Lemmata.FockCircuits.Duality
+  17	Lemmata.FockCircuits.Exterior
+  13	Lemmata.FockCircuits.Asymptotics
+  13	Lemmata.FockCircuits.Wick
+  11	Lemmata.FockCircuits.OperatorMatrix
+  11	OAI.Computability.FiniteCompiler
+  10	Lemmata.FockCircuits.BasisAction
+  8	FixedPointTheorems.convex_homeos
+  7	Lemmata.FockCircuits.KernelRectangle
+  7	OAI.Probability.SpanningForest
+  5	Bridge374016
+  5	Lemmata.FockCircuits.Laplace
+  5	Lemmata.FockCircuits.Partition
+  4	OAI.Analysis.AffineBernstein
+  2	Lemmata.FockCircuits.Pascal
+  2	OAI.Geometry.IntegralFillings
+  1	FixedPointTheorems.brouwer
+IN AFSLUITING: OAI.Combinatorics.Sunflower.erdosRadoSunflower (module OAI.Combinatorics.Sunflower.FixedBase)
+KERNELAUDIT: OK
+
+real	5m29.174s
+user	5m24.378s
+sys	0m4.782s
+KernelAudit: exit 0
+
+=== [2026-12-02T20:40:22Z] C2 leanchecker Bridge374016 (zonder --fresh: alleen deze module, zonder initializers)
+
+real	0m9.855s
+user	0m3.476s
+sys	0m6.360s
+leanchecker Bridge374016: exit 0
+
+=== [2026-12-02T20:40:32Z] C3 controle: hashes na fase C
+96cd82b921eedf3a16746ca821ef0e44171de72e1f6b3328f08628ce74345c80  /work/kc-sunflower-3344da5/mo374016-r3/bridge-out/Bridge374016.olean
+vertrouwde bestanden: ongewijzigd
+gekopieerde .olean's: ongewijzigd
+
+=== [2026-12-02T20:41:28Z] samenvatting: B1=0 KernelAudit=0 leanchecker=0
+
+=== [2026-12-02T20:41:28Z] einde (exit 0)
