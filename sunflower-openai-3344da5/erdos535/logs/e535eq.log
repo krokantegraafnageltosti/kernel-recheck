@@ -1,0 +1,86 @@
+=== omgeving 2026-12-03T21:35:38Z
+memory.max=42949672960
+lean-toolchain: leanprover/lean4:v4.33.1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+formal-conjectures HEAD-bestand: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+manifest mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+manifest plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+manifest LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+manifest importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+manifest proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+manifest aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+manifest Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+manifest batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+manifest Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+cc80f1d6c45e59838775a20735d4d77df3bb0273a582ab26cfc2a1e6ca8d4591  FormalConjectures/ErdosProblems/535.lean
+--- invoer
+eb7ec0ec034160e9cde2745d41294df24b20c4c0d9c2be276ec25a49d6ae2d3c  Eq535.lean
+bcf61b6ff6dd6e79f9eec2984fcb175df3373929aa665eaac0035c13a2f6520c  Neg535f4.lean
+6722ebecab436bb33157e77f296f34baf364c0cf468a2d68856d3f8d18c10739  Neg535r2.lean
+=== 1 echt bestand bouwen: lake build FormalConjectures.ErdosProblems.«535»
+✔ [8987/8987] Built FormalConjectures.ErdosProblems.«535» (3.0s)
+Build completed successfully (8987 jobs).
+
+real	0m7.129s
+user	0m6.728s
+sys	0m4.264s
+lake build exit 0
+=== 2 Eq535
+/checkq/files/e535eq/Eq535.lean:37:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'eq_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'eq_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos535.erdos_535' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+real	0m12.270s
+user	0m2.635s
+sys	0m3.514s
+Eq535: exit 0
+=== 2 Neg535r2
+/checkq/files/e535eq/Neg535r2.lean:37:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/checkq/files/e535eq/Neg535r2.lean:38:0: error: Not a definitional equality: the left-hand side
+  ∀ r ≥ 3, ∃ c > 0, ∀ᶠ (N : ℕ) in atTop, ↑(Erdos535.f r N) ≤ ↑N ^ (c / Real.log (Real.log ↑N))
+is not definitionally equal to the right-hand side
+  Lts535Copy.Statement
+/checkq/files/e535eq/Neg535r2.lean:38:75: error: Type mismatch
+  rfl
+has type
+  ?m.3 = ?m.3
+but is expected to have type
+  (∀ r ≥ 3, ∃ c > 0, ∀ᶠ (N : ℕ) in atTop, ↑(Erdos535.f r N) ≤ ↑N ^ (c / Real.log (Real.log ↑N))) = Lts535Copy.Statement
+'eq_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'eq_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos535.erdos_535' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+real	0m4.698s
+user	0m2.488s
+sys	0m2.305s
+Neg535r2: exit 1
+=== 2 Neg535f4
+/checkq/files/e535eq/Neg535f4.lean:37:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/checkq/files/e535eq/Neg535f4.lean:39:0: error: Not a definitional equality: the left-hand side
+  ∃ c > 0, ∀ᶠ (N : ℕ) in atTop, ↑(Erdos535.f 3 N) ≤ ↑N ^ (c / Real.log (Real.log ↑N))
+is not definitionally equal to the right-hand side
+  Lts535Copy.StatementFirst
+/checkq/files/e535eq/Neg535f4.lean:40:91: error: Type mismatch
+  rfl
+has type
+  ?m.3 = ?m.3
+but is expected to have type
+  (∃ c > 0, ∀ᶠ (N : ℕ) in atTop, ↑(Erdos535.f 3 N) ≤ ↑N ^ (c / Real.log (Real.log ↑N))) = Lts535Copy.StatementFirst
+'eq_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'eq_first' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos535.erdos_535' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+real	0m4.834s
+user	0m2.622s
+sys	0m2.323s
+Neg535f4: exit 1
+=== klaar 2026-12-03T21:36:07Z

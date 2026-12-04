@@ -16,6 +16,10 @@ listed in README.md, section "Third-party material".
   field" / Copyright 2026 Anthropic, PBC / This product is licensed under the
   Apache License, Version 2.0 (see LICENSE)."
 
+- google-deepmind/formal-conjectures, commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+  (FormalConjectures/ErdosProblems/535.lean). Copyright 2026 The Formal
+  Conjectures Authors.
+
 - lefttosolve2/open-math-agents (Left to Solve, https://lefttosolve.com)
   (statements/wp-sunflower-conjecture.lean @ 0733c3527f3d65c19269f443a0987b6972482c3b;
   statements/wpc-vp-vs-vnp.lean @ a01e4efcd9e1523d2df6b109047299ce3f312321).

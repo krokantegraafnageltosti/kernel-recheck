@@ -1,0 +1,75 @@
+Script sha256: 801865c17f57b857572b5caf914cbe6d2fdd05a3aa54352602993ad0cdf580cc  /buildq/files/e535/r1/e535.sh
+/buildq/files/e535/r1/e535.sh: OK
+
+=== [2026-12-03T20:59:42Z] 0 omgeving (ronde 1, fase 2)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=34359738368 memory.current=8728825856
+/dev/nvme1n1    1.8T  1.5T  274G  85% /work
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-03T20:59:42Z] 1 hashcontrole werkmap vooraf (zoals Z0/Z1)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+ok: 1a0de5210ec0c2a51a7ee6832887db26c81b7fa0148aea10f4729f95a45090ca  /work/kc-sunflower-3344da5/z0/logs/snap-na.sha256
+snapshot na Z0: ongewijzigd (133653 bestanden)
+(98 s)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (HEAD-bestand gelezen)
+
+=== [2026-12-03T21:01:20Z] 2 invoer naar /work/kc-sunflower-3344da5/e535-r1
+src/Bridge535.lean: OK
+src/FormalConjectures/ErdosProblems/535.lean: OK
+src/Lts535.lean: OK
+src/OMAProofs/Erdos535_R2_H2.lean: OK
+src/OMAReductions/R_Erdos535_erdos_535_R2.lean: OK
+ok: b72a6cbf838caf71334e09392c81b145dadd35de66083809540bf5e5bdb563ba  /buildq/files/e535/r1/SHA256SUMS
+1b6c3967131d154d3a9008082f45494d2c09d5dd0f0bf83134d5b99defe15434  ./Bridge535.lean
+a89de549efd184a531ec0ba4f152246b17118bce102249eb8297236c90b58fd5  ./FormalConjectures/ErdosProblems/535.lean
+30fe692a93eae2fd514a19c71d2dbf39dfa34c1a802a956c3c6a807dc0501013  ./Lts535.lean
+bac05596fcda984150328aa69b4ead2568553edfea233a298e7f18d8dd8532b2  ./OMAProofs/Erdos535_R2_H2.lean
+825303cb51b0ca376795d9fa879310fd5e1be8ab670915b4a8403fac45de3efe  ./OMAReductions/R_Erdos535_erdos_535_R2.lean
+
+=== [2026-12-03T21:01:20Z] 3 Lts535 (eigen formulering, alleen Mathlib) -> trusted-out
+Lts535: exit 0 (0 regels met 'error')
+    | real	0m3.547s
+    | user	0m2.006s
+    | sys	0m1.571s
+38694a8ae54421f1fae69b724d4d3b9644eea4d4ba172d610bdcda3b136ac54b  /work/kc-sunflower-3344da5/e535-r1/trusted-out/Lts535.olean
+
+=== [2026-12-03T21:01:24Z] 4 hashes voor het compileren van code van anderen
+snapshot /work/kc-sunflower-3344da5/e535-r1/voor.sha256: 133646 bestanden, sha256 34c26f67f20aed0e3e1532fbb16c67e44a63aeb09da2117eeaaa01166afa7ce2
+
+=== [2026-12-03T21:01:54Z] 5 vervangmodule, reductie, H2-bewijs (alleen Mathlib + Lts535) -> out
+FormalConjectures/ErdosProblems/535: exit 0 (0 regels met 'error')
+    | FormalConjectures/ErdosProblems/535.lean:17:8: warning: declaration uses `sorry`
+    | FormalConjectures/ErdosProblems/535.lean:22:8: warning: declaration uses `sorry`
+    | real	0m3.723s
+    | user	0m2.168s
+    | sys	0m1.582s
+8b41001d93a50f5f8522ef48ccd28d9cda8f9a88c62fa624c1e18fc39911dc45  /work/kc-sunflower-3344da5/e535-r1/out/FormalConjectures/ErdosProblems/535.olean
+OMAReductions/R_Erdos535_erdos_535_R2: exit 0 (0 regels met 'error')
+    | real	0m5.261s
+    | user	0m4.013s
+    | sys	0m1.588s
+6064a793d8699d7cd4dc5626f2350a31e4b6096d96193f9a843ad4aa1ca22b2d  /work/kc-sunflower-3344da5/e535-r1/out/OMAReductions/R_Erdos535_erdos_535_R2.olean
+OMAProofs/Erdos535_R2_H2: exit 0 (0 regels met 'error')
+    | real	0m3.919s
+    | user	0m2.656s
+    | sys	0m1.584s
+ae61c7d0979f4b0e246317feb47bc38e923a7ece4fd66defaf3650d82f262af2  /work/kc-sunflower-3344da5/e535-r1/out/OMAProofs/Erdos535_R2_H2.olean
+
+=== [2026-12-03T21:02:07Z] 6 hashes na fase 2
+snapshot /work/kc-sunflower-3344da5/e535-r1/na2.sha256: 133646 bestanden, sha256 34c26f67f20aed0e3e1532fbb16c67e44a63aeb09da2117eeaaa01166afa7ce2
+vertrouwde bestanden en invoer: ongewijzigd
+OAI-.olean's: ongewijzigd
+FASE 2 GESLAAGD: Lts535, vervangmodule, reductie en H2-bewijs compileren onder Lean 4.34.1 / Mathlib d13f23b
+
+=== [2026-12-03T21:03:05Z] KLAAR (alleen fase 2)
+
+=== [2026-12-03T21:03:05Z] einde (exit 0)
+memory.peak=28875993088 memory.max=34359738368

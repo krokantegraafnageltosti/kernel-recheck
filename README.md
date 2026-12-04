@@ -7,7 +7,7 @@ This repository holds the scripts, my own Lean files and the complete logs of an
 | `sunflower-openai-3344da5/` | `OAI.Combinatorics.Sunflower.erdosRadoSunflower` (Erdős–Rado sunflower conjecture) from [openai/math](https://github.com/openai/math) | commit `3344da59991ed94f9ba711217b29c1d760badfa6` |
 | `vpvnp-anthropic-487d559/` | `Solution.separation` and the other main theorems of the `vp-vnp` project ("VP ≠ VNP over every field") from [anthropics/formal-math](https://github.com/anthropics/formal-math) | commit `487d55985d80f85f6b749248c513ec43eae38336` |
 
-In both cases the proof was also connected, through a small bridge file of my own, to the formal statement of the same problem on [Left to Solve](https://lefttosolve.com) (repository [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents)).
+In both cases the proof was also connected, through a small bridge file of my own, to the formal statement of the same problem on [Left to Solve](https://lefttosolve.com) (repository [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents)). The sunflower theorem was in addition connected to Erdős Problem 535, through a reduction and a step proof written by others on Left to Solve; see "Erdős Problem 535 via a Left to Solve reduction" (folder `sunflower-openai-3344da5/erdos535/`).
 
 **No source code, patch, PDF or compiled file of the original authors is included here.** Every third-party input is referenced by commit and hash (see "Inputs" below). The small statement excerpts that my own files reproduce word for word are listed under "Third-party material".
 
@@ -103,6 +103,35 @@ Everything above uses Lean's own C++ kernel. Both proofs were afterwards also re
 - **the open nanoda issues #95 and #96**, which need a hand-crafted export file; ours were written by lean4export;
 - everything listed under "What this shows, and what it does not" about statements, mathematics, logs and Mathlib.
 
+### Erdős Problem 535 via a Left to Solve reduction (sunflower)
+
+Files in `sunflower-openai-3344da5/erdos535/`. This uses the sunflower theorem as a lemma for another problem: Erdős Problem 535 asks for the largest subset of {1,…,N} in which no r elements have the same pairwise gcd. The formal statement checked is `Erdos535.erdos_535` and its case r = 3, `Erdos535.erdos_535.variants.first_open_case`, in google-deepmind/formal-conjectures `FormalConjectures/ErdosProblems/535.lean` at commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53` (the commit Left to Solve pins), file sha256 `cc80f1d6c45e59838775a20735d4d77df3bb0273a582ab26cfc2a1e6ca8d4591`.
+
+**The chain.** Four pieces, of which only the last is mine:
+
+1. `OAI.Combinatorics.Sunflower.erdosRadoSunflower` (openai/math `3344da5`), checked as above;
+2. the reduction `reductions/Erdos535.erdos_535.R2.lean` of Left to Solve (PR #3194, commit `687d0d611e4de719c00092a1045203b57a304013`, sha256 `825303cb…3efe`): from H1 (the sunflower bound for families of k-sets of naturals) and H2 (a coding of integers by sets) it proves `erdos_535`;
+3. the proof of H2, `proofs/Erdos535.erdos_535.R2.H2.lean` (PR #5264, commit `a9b955dfc84389622013b4d5ba07a40467853f76`, sha256 `bac05596…32b2`);
+4. `src/Bridge535.lean`, about ten lines: H1 is `erdosRadoSunflower.{0}` with α = ℕ (up to the `DecidableEq` instance behind `∩`, closed by `convert`), and `main` applies the reduction to it and to the H2 proof; `first_open_case` is `main 3`.
+
+Files 2 and 3 were used byte for byte; they are not included here (full hashes in `erdos535/HASHES.txt` and `scripts/e535/SHA256SUMS`, which the script checks). They compile against Mathlib alone, but the reduction imports the formal-conjectures module, which is not present in the builder's workspace. So `src/FormalConjectures/ErdosProblems/535.lean` is a **substitute module** of my own with that module name: the `open` lines and the two theorem types copied word for word, with `sorry` as upstream, and `f` taken from `src/Lts535.lean`. `Lts535.lean` imports only Mathlib and states the two types as `def Statement : Prop` and `def StatementFirst : Prop`. `scripts/e535/mk.py` generated both files from the formal-conjectures file and asserts that each copied fragment occurs exactly once in the source and in the result. The reduction uses `erdos_535` only for its type (`type_of%`), so the `sorry` of the substitute is not in the proof; the checks below confirm that.
+
+| Run | Where | What was checked | Result |
+|---|---|---|---|
+| `e535-r1` (`scripts/e535/e535.sh`, phase 2) | builder | hashes of toolchain, trusted files and OpenAI `.olean` files; compiles `Lts535`, the substitute, the reduction and the H2 proof against Mathlib only (no OpenAI code on the path) | exit 0, no errors, only the two expected `sorry` warnings of the substitute |
+| `e535-r2` (same script, phase 3) | builder | as r1, then compiles `Bridge535` (loads OpenAI's modules, with initializers); `KernelAudit.lean` of run 3, without initializers: (9a) `Bridge535.main` has exactly the type `Erdos535.Statement`, (9b) `Bridge535.first_open_case` has exactly the type `Erdos535.StatementFirst`, (9c, negative) the substitute's `erdos_535` against `Statement` must fail; then `leanchecker` on `Bridge535`, the reduction module and the H2 module | 9a, 9b accepted, axioms computed from the constant table `propext`, `Classical.choice`, `Quot.sound`; 176,685 constants in the closure, none missing; 9c rejected (`sorryAx`) as it should; all three `leanchecker` runs exit 0; hashes before and after unchanged |
+| `e535eq` (`scripts/eq/eq.sh`) | checker, offline, Lean 4.33.1, Mathlib `0df444a3` | the real formal-conjectures module at `9097e2f` against a copy of `Lts535` in another namespace (`lean/Eq535.lean`): `(type_of% @Erdos535.erdos_535) = Lts535Copy.Statement := rfl`, the same for `first_open_case`. Negative controls `Neg535r2.lean` (`r ≥ 2`) and `Neg535f4.lean` (`f 4`) differ in one line | both equalities proved by `rfl`; both negative controls fail with "Not a definitional equality" |
+| `n535` (`scripts/n535/n535.sh`) | builder, network reachable through the proxy | nanoda as in Z1, on the closure of `lean/NanodaE535.lean` (`theorem main : Erdos535.Statement := Bridge535.main` and the same for `first`): **178,544 declarations**, equal to the count of `expscan.py`. Before nanoda: `sorryAx` 0 times in the export and in the closure, 0 constants from a `FormalConjectures.*` module. New negative control `lean/NegE535.lean` puts the substitute's `sorry` in the closure on purpose | **accepted**, 22.2 min, 9.4 GB; the negative control rejected (`unpermitted axiom "sorryAx"`); smoke test as in Z0; hashes before and after unchanged |
+
+The nanoda configuration (`config/e535-8threads.json`) is the text printed in `n535.log`, written by the script's `mkcfg`.
+
+**What this adds, and its limits.** Lean's C++ kernel (KernelAudit, leanchecker) and nanoda both accept a proof, using only the three standard axioms, of the statement `Statement`/`StatementFirst`, whose type Lean shows to be definitionally equal to that of `erdos_535`/`first_open_case` in the real formal-conjectures file. Beyond the limits listed for the sunflower and for nanoda above:
+
+- **Two Mathlib versions.** The equality with the real file was shown under Mathlib `0df444a3` (the checker, where formal-conjectures lives); the proof was checked under `d13f23b` (the builder, where OpenAI's files live). The text of the statement is identical in all files (`mk.py` asserts it, and `Eq535.lean` contains `Lts535.lean` with only the namespace changed), but that the Mathlib notions it uses (`Finset.Icc`, `sSup` on ℕ, `Set.Pairwise`, `Nat.gcd`, `Real.log`, real powers, `Filter.atTop`) mean the same in both versions was not checked;
+- **nanoda ran in the builder**, not offline, as for Z1; code of others (OpenAI's initializers when compiling `Bridge535` and `NanodaE535`, the formal-conjectures module in the checker) ran in the containers that wrote the logs;
+- **the substitute module** is my own work and replaces the real module, which contains more (other variants, attributes). The real module was not loaded in the builder;
+- **whether the statement says what Erdős asked** is a matter of reading. In particular, Erdős asked to "estimate" f_r(N); the formal statement takes the conjectured upper bound N^{c/log log N}. Everything rests on openai/math's unreviewed sunflower preprint.
+
 ## What this shows, and what it does not
 
 It shows, for each project, that a fresh, checksum-verified Lean kernel accepts every declaration the proof depends on, starting from an empty environment. It also shows that the main theorem has exactly the type of a statement file that imports only Mathlib (one of mine and the Left to Solve statement), and that the proof uses only the three standard axioms. These axioms were computed independently of the data stored in the `.olean` files. No initializer code from the checked projects ran during these steps (for the nanoda runs, see the previous section). That rules out declarations smuggled past the kernel during compilation (e.g. via `run_cmd`, `addDecl` or `debug.skipKernelTC`) and changes to the meaning of Mathlib notions by the checked code.
@@ -152,6 +181,12 @@ The scripts were written for one particular three-container setup and contain fi
 - Sunflower: `scripts/z0/z0.sh` then `scripts/z1/z1.sh` in the builder, on the workspace of kernel check runs 2–3 (`/work/kc-sunflower-3344da5`), with inputs in `/buildq/files/z0/` (list `z0.sha256`). Each refuses to start if that workspace has changed. Disk: about 4 GB for the export; memory: nanoda used 9.4 GB.
 - `ProjFromProp.ndjson` (from nanoda's `test_resources/ProjFromProp/export`) and `info-spoof94.ndjson` (the reproducer in nanoda issue #94) are not included; their hashes are in `nanoda/HASHES.txt`.
 
+**Erdős 535 (in the builder and the checker).**
+
+- `scripts/e535/e535.sh <round> <phase>` in the builder, on the workspace of kernel check runs 2–3 and Z0 (`/work/kc-sunflower-3344da5`); it refuses to start if that workspace, the toolchain or the OpenAI `.olean` files have changed. Inputs in `/buildq/files/e535/r<round>/`: `SHA256SUMS` and `src/` as here, plus the two Left to Solve files at the commits above, placed as `src/OMAReductions/R_Erdos535_erdos_535_R2.lean` and `src/OMAProofs/Erdos535_R2_H2.lean`. Phase 3 includes phase 2. It needs no network; KernelAudit took about 7 minutes per call.
+- `scripts/eq/eq.sh` in the checker, in a formal-conjectures workspace at `9097e2f` with its Mathlib cache, with `Eq535.lean`, `Neg535r2.lean` and `Neg535f4.lean` in `/checkq/files/e535eq/`. Expected: `Eq535` exit 0, both negative files exit 1.
+- `scripts/n535/n535.sh` in the builder after `e535-r2` and Z0, started by `req-n535.sh`, with `NanodaE535.lean`, `NegE535.lean` and `n535.sha256` in `/buildq/files/n535/`. Disk about 4 GB; memory: nanoda 9.4 GB, but the container's cgroup reached 90 % of its 32 GiB limit, mostly page cache.
+
 To check that the files here are the ones that ran: `sha256sum -c SHA256SUMS`. The script hashes also appear at the top of each log (`… vpvnp.sh: OK` / `Script sha256: …`).
 
 ## Inputs (referenced, not included)
@@ -162,7 +197,8 @@ To check that the files here are the ones that ran: `sha256sum -c SHA256SUMS`. T
 | ZIB-IOL/lemmata | commit `a2dd430f283febd755a6ee6932d0b0fdabfb330c` |
 | harfe/fixed-point-theorems-lean4 | commit `770940ddf9878cf61952ed53d910b92bca841838` |
 | anthropics/formal-math | commit `487d55985d80f85f6b749248c513ec43eae38336`, tree of `vp-vnp` `b076b4b081298c4e909bac3f87f0e4462d1fb2cb`; per-file sha256 in `vpvnp-anthropic-487d559/lists/src.sha256` (e.g. `Statement.lean` `f090345d…6ffd`, `Solution.lean` `97bdfbf8…4c85`) |
-| lefttosolve2/open-math-agents | `statements/wp-sunflower-conjecture.lean` @ `0733c3527f3d65c19269f443a0987b6972482c3b`; `statements/wpc-vp-vs-vnp.lean` @ `a01e4efcd9e1523d2df6b109047299ce3f312321` (sha256 above) |
+| lefttosolve2/open-math-agents | `statements/wp-sunflower-conjecture.lean` @ `0733c3527f3d65c19269f443a0987b6972482c3b`; `statements/wpc-vp-vs-vnp.lean` @ `a01e4efcd9e1523d2df6b109047299ce3f312321` (sha256 above); `reductions/Erdos535.erdos_535.R2.lean` @ `687d0d611e4de719c00092a1045203b57a304013`, sha256 `825303cb51b0ca376795d9fa879310fd5e1be8ab670915b4a8403fac45de3efe`; `proofs/Erdos535.erdos_535.R2.H2.lean` @ `a9b955dfc84389622013b4d5ba07a40467853f76`, sha256 `bac05596fcda984150328aa69b4ead2568553edfea233a298e7f18d8dd8532b2` |
+| google-deepmind/formal-conjectures | commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`; `FormalConjectures/ErdosProblems/535.lean`, sha256 `cc80f1d6c45e59838775a20735d4d77df3bb0273a582ab26cfc2a1e6ca8d4591` |
 | Lean 4.34.1 | release asset `lean-4.34.1-linux.tar.zst`, sha256 `47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4`, commit `5045d0056413266e57c625dcd7c365b10e377c52` |
 | Lean 4.33.1 | release asset `lean-4.33.1-linux.tar.zst`, sha256 `890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235`, commit `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`; per-file list `lists/toolchain.sha256` |
 | Mathlib | `d13f23b723b8a846827a245b89c10fc7d3f11612` (sunflower), `0df444a3` (VP/VNP; per-file list `lists/deps.sha256`) |
@@ -198,6 +234,12 @@ To check that the files here are the ones that ran: `sha256sum -c SHA256SUMS`. T
 | `sunflower-openai-3344da5/nanoda/lean/` | `NanodaSun.lean` (links the theorem and the bridge to their statements), `Neg.lean`, `ZClosure.lean` (computes the closure from the constant table, for counting per module group) | own |
 | `sunflower-openai-3344da5/nanoda/scripts/` | `z0/` and `z1/` with request scripts and the input list | own |
 | `sunflower-openai-3344da5/nanoda/logs/` | logs and exit codes of Z0 and Z1 | written by the builder |
+| `sunflower-openai-3344da5/erdos535/src/` | `Bridge535.lean` (the bridge), `Lts535.lean` (the statement, Mathlib only), `FormalConjectures/ErdosProblems/535.lean` (the substitute module) | own (`Lts535` and the substitute reproduce the formal-conjectures statement) |
+| `sunflower-openai-3344da5/erdos535/lean/` | `NanodaE535.lean` (links the bridge to the statements for nanoda), `NegE535.lean` (negative control), `Eq535.lean`, `Neg535r2.lean`, `Neg535f4.lean` (equality with the real module, checker) | own (the last three reproduce the formal-conjectures statement) |
+| `sunflower-openai-3344da5/erdos535/scripts/` | `e535/` (builder script, input list, `mk.py`), `eq/` (checker script), `n535/` (nanoda script, request, input list) | own |
+| `sunflower-openai-3344da5/erdos535/config/` | nanoda configuration of `n535` | own; text as printed in the log |
+| `sunflower-openai-3344da5/erdos535/logs/` | logs and exit codes of `e535-r1`, `e535-r2`, `n535` (builder) and `e535eq` (checker) | written by the builder and the checker |
+| `sunflower-openai-3344da5/erdos535/HASHES.txt` | hashes of the third-party inputs, `.olean` files and exports, with the log each value comes from | own |
 
 ## Gaps
 
@@ -209,16 +251,18 @@ To check that the files here are the ones that ran: `sha256sum -c SHA256SUMS`. T
 - nanoda: the request scripts of the full runs and the probes were not kept, and neither was the script of the failed probe `kchk-probe2` (`/usr/bin/time` missing; `scripts/probe/probe.sh` is the version of `kchk-probe3`). An earlier probe attempt failed because the queue runs `sh`; no log of it is present. Run 1 of the full check used a script that was overwritten in the queue by run 2; the copy here is the one kept on the preparing host, with the hash in the log (`b8e707ee…`).
 - nanoda: the hash of the 4.34.1 export of `neg_sorry` in Z0 was not logged. Which declaration took the last four minutes of the sunflower run is not known: nanoda does not report progress.
 - nanoda: the exports themselves (up to 6.4 GB) are not included; the hashes are.
+- Erdős 535: the request scripts of `e535-r1`, `e535-r2` and `e535eq` were not kept (each log starts with the hash checks the script itself performed). The hash of `mk.py` at the time it ran was not recorded; its output files are checked by `SHA256SUMS`. One earlier version of `mk.py` stopped on an over-strict assertion (it required the block with `f` also in the substitute); only the assertion changed. The first versions of `Neg535r2.lean` and `Neg535f4.lean` were identical to `Eq535.lean` because of a broken `sed`; this was seen before sending, and the checker saw only the files here.
 
 ## Third-party material
 
-Three of my files reproduce formal statements of others word for word. All three sources are licensed under the Apache License 2.0. Each excerpt is attributed and its change described here, as section 4 of that licence requires; see also `NOTICE`.
+Several of my files reproduce formal statements of others word for word. All sources are licensed under the Apache License 2.0. Each excerpt is attributed and its change described here, as section 4 of that licence requires; see also `NOTICE`.
 
 | File | Reproduces | Change |
 |---|---|---|
 | `sunflower-openai-3344da5/lean/run1-run2/KernelAuditChallenge.lean`, and the same text inside `scripts/sunflower-3344da5.sh` (`Audit.lean`) and `scripts/kernelcheck-sunflower-3344da5{,-run2}.sh` | the statement in openai/math `lean/ComparatorChallenges/Sunflower.lean` @ `3344da5` (Copyright OpenAI, Apache-2.0) | stated as a `def … : Prop` over all `r` in a new namespace |
 | `sunflower-openai-3344da5/lean/run3/LtsChallenge.lean`; the theorem type in `SunflowerBridge.lean` and `lean/build/Bridge.lean` | the type of `main` in lefttosolve2/open-math-agents `statements/wp-sunflower-conjecture.lean` @ `0733c352` (Apache-2.0) | `theorem … := by sorry` turned into `def Statement : Prop`; new namespace |
 | `vpvnp-anthropic-487d559/lean/LtsChallenge.lean` | the whole of `statements/wpc-vp-vs-vnp.lean` @ `a01e4efc` (Apache-2.0), itself adapted from openai/math `lean/ComparatorChallenges/VPVNP.lean` @ `3344da5` (Copyright OpenAI, Apache-2.0) as its header states | `theorem main :` → `def Statement : Prop :=`, `:= by sorry` removed |
+| `sunflower-openai-3344da5/erdos535/src/Lts535.lean`, `src/FormalConjectures/ErdosProblems/535.lean`, `lean/Eq535.lean`, `lean/Neg535r2.lean`, `lean/Neg535f4.lean` | the `open` lines, the definition of `f` with its docstring, and the types of `erdos_535` and `erdos_535.variants.first_open_case` from google-deepmind/formal-conjectures `FormalConjectures/ErdosProblems/535.lean` @ `9097e2f` (Copyright 2026 The Formal Conjectures Authors, Apache-2.0) | `theorem … := by sorry` turned into `def Statement : Prop` / `def StatementFirst : Prop` (substitute: kept as theorems with `sorry`, without `f`); new namespace in `Eq535`; the two negative files change one line each |
 | `vpvnp-anthropic-487d559/lean/PermChallenge.lean` | `Computes`, `perm`, `Beyond` from anthropics/formal-math `vp-vnp/Statement.lean` and the type of `permanent_over_real` from `vp-vnp/Solution.lean` @ `487d559` (Copyright 2026 Anthropic, PBC, Apache-2.0) | new namespace; `PermanentOverReal` stated as a `def` |
 
 The scripts also embed a `lake-manifest.json` listing the package pins of openai/math's `lean/lake-manifest.json`. The logs quote the names of third-party modules and the compiler messages produced while building them. The nanoda folders contain no third-party source, export or binary: nanoda_lib (including its `Cargo.lock` and test file), lean4export and the nanoda binary are referenced by commit and hash only. The build log lists the crate names and versions cargo downloaded and the names of nanoda's own unit tests.

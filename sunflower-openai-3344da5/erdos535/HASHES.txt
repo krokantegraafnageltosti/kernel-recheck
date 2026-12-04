@@ -1,0 +1,51 @@
+Erdős 535 bridge: hashes of inputs and outputs that are not included here.
+Each value is followed by the log (in logs/) where it appears.
+
+Third-party inputs (not included)
+
+lefttosolve2/open-math-agents reductions/Erdos535.erdos_535.R2.lean
+  added in commit 687d0d611e4de719c00092a1045203b57a304013 (PR #3194), unchanged on main up to 4076bdb4a3 (2026-12-04)
+  sha256 825303cb51b0ca376795d9fa879310fd5e1be8ab670915b4a8403fac45de3efe   (scripts/e535/SHA256SUMS; e535-r1.log, e535-r2.log)
+  used here as src/OMAReductions/R_Erdos535_erdos_535_R2.lean
+
+lefttosolve2/open-math-agents proofs/Erdos535.erdos_535.R2.H2.lean
+  added in commit a9b955dfc84389622013b4d5ba07a40467853f76 (PR #5264), unchanged on main up to 4076bdb4a3 (2026-12-04)
+  sha256 bac05596fcda984150328aa69b4ead2568553edfea233a298e7f18d8dd8532b2   (scripts/e535/SHA256SUMS; e535-r1.log, e535-r2.log)
+  used here as src/OMAProofs/Erdos535_R2_H2.lean
+
+google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/535.lean
+  commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53 (the pin of Left to Solve)
+  sha256 cc80f1d6c45e59838775a20735d4d77df3bb0273a582ab26cfc2a1e6ca8d4591   (e535eq.log)
+
+openai/math lean/OAI/Combinatorics/Sunflower/FixedBase.lean (erdosRadoSunflower)
+  commit 3344da59991ed94f9ba711217b29c1d760badfa6; .olean files from build run 2 of ../, list untrusted-oleans.sha256
+  sha256 of that list 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d   (e535-r1.log, e535-r2.log, n535.log)
+
+Toolchains
+  builder: Lean 4.34.1 (commit 5045d0056413266e57c625dcd7c365b10e377c52), Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+    lean        e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550   (e535-r*.log, n535.log)
+    leanchecker ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe   (e535-r*.log, n535.log)
+  checker: Lean 4.33.1 (commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6), Mathlib 0df444a360eaa60ab8c11dca51a86af692955474   (e535eq.log)
+  nanoda_bin 0.4.33 (nanoda_lib 7aa17cf), 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f   (n535.log; built as in ../nanoda/build)
+  lean4export (v4.34.0, built with Lean 4.34.1) 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1   (n535.log)
+  KernelAudit.lean = ../lean/run3/KernelAudit.lean, 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49   (e535-r2.log)
+  expscan.py, zcount.py, ZClosure.lean and the smoke-test files = those of ../nanoda (checked against ../nanoda/scripts/z0/z0.sha256 in n535.log)
+
+Compiled files (builder, not included)
+  Lts535.olean                                   38694a8ae54421f1fae69b724d4d3b9644eea4d4ba172d610bdcda3b136ac54b   (e535-r2.log, n535.log)
+  FormalConjectures/ErdosProblems/535.olean      8b41001d93a50f5f8522ef48ccd28d9cda8f9a88c62fa624c1e18fc39911dc45   (substitute module; e535-r2.log, n535.log)
+  OMAReductions/R_Erdos535_erdos_535_R2.olean    6064a793d8699d7cd4dc5626f2350a31e4b6096d96193f9a843ad4aa1ca22b2d   (e535-r2.log, n535.log)
+  OMAProofs/Erdos535_R2_H2.olean                 ae61c7d0979f4b0e246317feb47bc38e923a7ece4fd66defaf3650d82f262af2   (e535-r2.log, n535.log)
+  Bridge535.olean                                767749da6e26dfa15be7e2b7c3175e660d8c0d173ea0266d91df35b38c9af13c   (e535-r2.log, n535.log)
+  NanodaE535.olean                               b04d9c1860eb3d87d52d27f1125b7d2cc46c8505a09f86aaa1cc78c836fc65e3   (n535.log)
+
+Exports (builder, not included)
+  e535.ndjson   closure of NanodaE535.main and NanodaE535.first, 3,970,254,668 B, 178,544 declarations
+                24e0bcfc4ae257e7871065df28bee04be7286ff9ce7d7f8098f94971ec20aae1   (n535.log)
+  neg535.ndjson negative control NegE535 (sorry in the closure), 69,579,631 B
+                95b5692be0f1759f2793337a799f0a2411055409d7fbd78dfe6435eef316ecec   (n535.log)
+
+nanoda output of the main run
+  stdout 5dca6815b54b525ca584f83e478f5e1540b596a1325175a0cd68bd8847830c6f, stderr empty (e3b0c442…b855)   (n535.log)
+
+Not recorded: the hash of scripts/e535/mk.py at the time it ran, and that of scripts/n535/req-n535.sh (see README, Gaps).

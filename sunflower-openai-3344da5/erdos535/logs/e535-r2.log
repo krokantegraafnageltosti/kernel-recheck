@@ -1,0 +1,307 @@
+Script sha256: 801865c17f57b857572b5caf914cbe6d2fdd05a3aa54352602993ad0cdf580cc  /buildq/files/e535/r2/e535.sh
+/buildq/files/e535/r2/e535.sh: OK
+
+=== [2026-12-03T21:03:23Z] 0 omgeving (ronde 2, fase 3)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=34359738368 memory.current=20794302464
+/dev/nvme1n1    1.8T  1.5T  274G  85% /work
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-03T21:03:23Z] 1 hashcontrole werkmap vooraf (zoals Z0/Z1)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+ok: 1a0de5210ec0c2a51a7ee6832887db26c81b7fa0148aea10f4729f95a45090ca  /work/kc-sunflower-3344da5/z0/logs/snap-na.sha256
+snapshot na Z0: ongewijzigd (133653 bestanden)
+(86 s)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (HEAD-bestand gelezen)
+
+=== [2026-12-03T21:04:49Z] 2 invoer naar /work/kc-sunflower-3344da5/e535-r2
+src/Bridge535.lean: OK
+src/FormalConjectures/ErdosProblems/535.lean: OK
+src/Lts535.lean: OK
+src/OMAProofs/Erdos535_R2_H2.lean: OK
+src/OMAReductions/R_Erdos535_erdos_535_R2.lean: OK
+ok: b72a6cbf838caf71334e09392c81b145dadd35de66083809540bf5e5bdb563ba  /buildq/files/e535/r2/SHA256SUMS
+1b6c3967131d154d3a9008082f45494d2c09d5dd0f0bf83134d5b99defe15434  ./Bridge535.lean
+a89de549efd184a531ec0ba4f152246b17118bce102249eb8297236c90b58fd5  ./FormalConjectures/ErdosProblems/535.lean
+30fe692a93eae2fd514a19c71d2dbf39dfa34c1a802a956c3c6a807dc0501013  ./Lts535.lean
+bac05596fcda984150328aa69b4ead2568553edfea233a298e7f18d8dd8532b2  ./OMAProofs/Erdos535_R2_H2.lean
+825303cb51b0ca376795d9fa879310fd5e1be8ab670915b4a8403fac45de3efe  ./OMAReductions/R_Erdos535_erdos_535_R2.lean
+
+=== [2026-12-03T21:04:49Z] 3 Lts535 (eigen formulering, alleen Mathlib) -> trusted-out
+Lts535: exit 0 (0 regels met 'error')
+    | real	0m3.542s
+    | user	0m2.009s
+    | sys	0m1.564s
+38694a8ae54421f1fae69b724d4d3b9644eea4d4ba172d610bdcda3b136ac54b  /work/kc-sunflower-3344da5/e535-r2/trusted-out/Lts535.olean
+
+=== [2026-12-03T21:04:53Z] 4 hashes voor het compileren van code van anderen
+snapshot /work/kc-sunflower-3344da5/e535-r2/voor.sha256: 133646 bestanden, sha256 2b77251e0e4b3905bfd15d39924d169e7dc735d02ee804f8b479c9b04086e7cb
+
+=== [2026-12-03T21:05:24Z] 5 vervangmodule, reductie, H2-bewijs (alleen Mathlib + Lts535) -> out
+FormalConjectures/ErdosProblems/535: exit 0 (0 regels met 'error')
+    | FormalConjectures/ErdosProblems/535.lean:17:8: warning: declaration uses `sorry`
+    | FormalConjectures/ErdosProblems/535.lean:22:8: warning: declaration uses `sorry`
+    | real	0m3.716s
+    | user	0m2.132s
+    | sys	0m1.611s
+8b41001d93a50f5f8522ef48ccd28d9cda8f9a88c62fa624c1e18fc39911dc45  /work/kc-sunflower-3344da5/e535-r2/out/FormalConjectures/ErdosProblems/535.olean
+OMAReductions/R_Erdos535_erdos_535_R2: exit 0 (0 regels met 'error')
+    | real	0m5.232s
+    | user	0m3.978s
+    | sys	0m1.597s
+6064a793d8699d7cd4dc5626f2350a31e4b6096d96193f9a843ad4aa1ca22b2d  /work/kc-sunflower-3344da5/e535-r2/out/OMAReductions/R_Erdos535_erdos_535_R2.olean
+OMAProofs/Erdos535_R2_H2: exit 0 (0 regels met 'error')
+    | real	0m3.886s
+    | user	0m2.620s
+    | sys	0m1.590s
+ae61c7d0979f4b0e246317feb47bc38e923a7ece4fd66defaf3650d82f262af2  /work/kc-sunflower-3344da5/e535-r2/out/OMAProofs/Erdos535_R2_H2.olean
+
+=== [2026-12-03T21:05:36Z] 6 hashes na fase 2
+snapshot /work/kc-sunflower-3344da5/e535-r2/na2.sha256: 133646 bestanden, sha256 2b77251e0e4b3905bfd15d39924d169e7dc735d02ee804f8b479c9b04086e7cb
+vertrouwde bestanden en invoer: ongewijzigd
+OAI-.olean's: ongewijzigd
+FASE 2 GESLAAGD: Lts535, vervangmodule, reductie en H2-bewijs compileren onder Lean 4.34.1 / Mathlib d13f23b
+
+=== [2026-12-03T21:06:34Z] 7 brug compileren (laadt OAI met initializers)
+Bridge535: exit 0 (0 regels met 'error')
+    | 'Bridge535.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+    | 'Bridge535.first_open_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+    | real	0m6.384s
+    | user	0m3.580s
+    | sys	0m2.820s
+767749da6e26dfa15be7e2b7c3175e660d8c0d173ea0266d91df35b38c9af13c  /work/kc-sunflower-3344da5/e535-r2/out/Bridge535.olean
+
+=== [2026-12-03T21:06:40Z] 8 hashes na de brug
+snapshot /work/kc-sunflower-3344da5/e535-r2/na3.sha256: 133646 bestanden, sha256 2b77251e0e4b3905bfd15d39924d169e7dc735d02ee804f8b479c9b04086e7cb
+vertrouwde bestanden en invoer: ongewijzigd
+OAI-.olean's: ongewijzigd
+
+=== [2026-12-03T21:07:37Z] 9 KernelAudit (zonder initializers)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/e535-r2/KernelAudit.lean
+--- 9a Bridge535.main tegen Erdos535.Statement
+modules geïmporteerd: 18584
+formulering Erdos535.Statement uit module Lts535, universes []
+stelling Bridge535.main uit module Bridge535, universes []
+KERNEL: Bridge535.main heeft het type Erdos535.Statement (geaccepteerd)
+formulering gebruikt 16338 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 176685 constanten, waarvan 78147 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 176685 constanten naar module (eerste passende groep):
+  Bridge: 2 constanten uit 1 modules
+  Reductie: 47 constanten uit 2 modules
+  Sunflower: 380 constanten uit 31 modules
+  BorderVNP: 58492 constanten uit 4623 modules
+  OAI-overig: 18124 constanten uit 1288 modules
+  Lemmata: 793 constanten uit 24 modules
+  FixedPointTheorems: 309 constanten uit 5 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 98538 constanten uit 2975 modules
+  som: 176685 (moet 176685 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  58492	OAI.Computability.BorderVNP
+  8276	OAI.Computability.VPVNP
+  6932	OAI.LinearAlgebra.SpectralBooks
+  884	OAI.Computability.QuantumFactoring
+  655	OAI.Geometry.HyperbolicGroups
+  653	OAI.Computability.RationalHitting
+  380	OAI.Combinatorics.Sunflower
+  353	OAI.LinearAlgebra.MatrixMultiplication
+  300	OAI.Computability.BinPacking
+  196	FixedPointTheorems.cubical_sperner_prep
+  144	Lemmata.FockCircuits.SignedKernel
+  80	Lemmata.FockCircuits.FiniteIdentity
+  69	FixedPointTheorems.cubical_sperner
+  65	Lemmata.FockCircuits.LaurentExterior
+  63	Lemmata.FockCircuits.PartialCancellation
+  62	Lemmata.FockCircuits.Matching
+  50	Lemmata.FockCircuits.KernelScaling
+  50	Lemmata.FockCircuits.MatchingResidue
+  47	OAI.Probability.Perceptron
+  39	Lemmata.FockCircuits.Kernel
+  36	OMAProofs.Erdos535_R2_H2
+  35	FixedPointTheorems.apply_cubical_sperner
+  31	Lemmata.FockCircuits.NormalSymbol
+  26	Lemmata.FockCircuits.KernelCoevaluation
+  23	Lemmata.FockCircuits.PartitionAnalysis
+  20	Lemmata.FockCircuits.ExteriorMatching
+  20	Lemmata.FockCircuits.Modes
+  19	Lemmata.FockCircuits.KernelOperators
+  18	Lemmata.FockCircuits.Duality
+  17	Lemmata.FockCircuits.Exterior
+  13	Lemmata.FockCircuits.Asymptotics
+  13	Lemmata.FockCircuits.Wick
+  11	OMAReductions.R_Erdos535_erdos_535_R2
+  11	Lemmata.FockCircuits.OperatorMatrix
+  11	OAI.Computability.FiniteCompiler
+  10	Lemmata.FockCircuits.BasisAction
+  8	FixedPointTheorems.convex_homeos
+  7	Lemmata.FockCircuits.KernelRectangle
+  7	OAI.Probability.SpanningForest
+  5	Lemmata.FockCircuits.Laplace
+  5	Lemmata.FockCircuits.Partition
+  4	OAI.Analysis.AffineBernstein
+  2	Bridge535
+  2	Lemmata.FockCircuits.Pascal
+  2	OAI.Geometry.IntegralFillings
+  1	FixedPointTheorems.brouwer
+IN AFSLUITING: OAI.Combinatorics.Sunflower.erdosRadoSunflower (module OAI.Combinatorics.Sunflower.FixedBase)
+IN AFSLUITING: OMA.R_Erdos535_erdos_535_R2.main (module OMAReductions.R_Erdos535_erdos_535_R2)
+IN AFSLUITING: OMA.solution (module OMAProofs.Erdos535_R2_H2)
+IN AFSLUITING: Bridge535.h1 (module Bridge535)
+NIET IN AFSLUITING: Erdos535.erdos_535 (bestaat wel, module FormalConjectures.ErdosProblems.«535»)
+NIET IN AFSLUITING: Erdos535.erdos_535.variants.first_open_case (bestaat wel, module FormalConjectures.ErdosProblems.«535»)
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+KERNELAUDIT: OK
+
+real	7m5.794s
+user	6m58.443s
+sys	0m7.333s
+KernelAudit 9a: exit 0
+--- 9b Bridge535.first_open_case tegen Erdos535.StatementFirst
+modules geïmporteerd: 18584
+formulering Erdos535.StatementFirst uit module Lts535, universes []
+stelling Bridge535.first_open_case uit module Bridge535, universes []
+KERNEL: Bridge535.first_open_case heeft het type Erdos535.StatementFirst (geaccepteerd)
+formulering gebruikt 16338 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 176687 constanten, waarvan 78148 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 176687 constanten naar module (eerste passende groep):
+  Bridge: 3 constanten uit 1 modules
+  Reductie: 47 constanten uit 2 modules
+  Sunflower: 380 constanten uit 31 modules
+  BorderVNP: 58492 constanten uit 4623 modules
+  OAI-overig: 18124 constanten uit 1288 modules
+  Lemmata: 793 constanten uit 24 modules
+  FixedPointTheorems: 309 constanten uit 5 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 98539 constanten uit 2975 modules
+  som: 176687 (moet 176687 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  58492	OAI.Computability.BorderVNP
+  8276	OAI.Computability.VPVNP
+  6932	OAI.LinearAlgebra.SpectralBooks
+  884	OAI.Computability.QuantumFactoring
+  655	OAI.Geometry.HyperbolicGroups
+  653	OAI.Computability.RationalHitting
+  380	OAI.Combinatorics.Sunflower
+  353	OAI.LinearAlgebra.MatrixMultiplication
+  300	OAI.Computability.BinPacking
+  196	FixedPointTheorems.cubical_sperner_prep
+  144	Lemmata.FockCircuits.SignedKernel
+  80	Lemmata.FockCircuits.FiniteIdentity
+  69	FixedPointTheorems.cubical_sperner
+  65	Lemmata.FockCircuits.LaurentExterior
+  63	Lemmata.FockCircuits.PartialCancellation
+  62	Lemmata.FockCircuits.Matching
+  50	Lemmata.FockCircuits.KernelScaling
+  50	Lemmata.FockCircuits.MatchingResidue
+  47	OAI.Probability.Perceptron
+  39	Lemmata.FockCircuits.Kernel
+  36	OMAProofs.Erdos535_R2_H2
+  35	FixedPointTheorems.apply_cubical_sperner
+  31	Lemmata.FockCircuits.NormalSymbol
+  26	Lemmata.FockCircuits.KernelCoevaluation
+  23	Lemmata.FockCircuits.PartitionAnalysis
+  20	Lemmata.FockCircuits.ExteriorMatching
+  20	Lemmata.FockCircuits.Modes
+  19	Lemmata.FockCircuits.KernelOperators
+  18	Lemmata.FockCircuits.Duality
+  17	Lemmata.FockCircuits.Exterior
+  13	Lemmata.FockCircuits.Asymptotics
+  13	Lemmata.FockCircuits.Wick
+  11	OMAReductions.R_Erdos535_erdos_535_R2
+  11	Lemmata.FockCircuits.OperatorMatrix
+  11	OAI.Computability.FiniteCompiler
+  10	Lemmata.FockCircuits.BasisAction
+  8	FixedPointTheorems.convex_homeos
+  7	Lemmata.FockCircuits.KernelRectangle
+  7	OAI.Probability.SpanningForest
+  5	Lemmata.FockCircuits.Laplace
+  5	Lemmata.FockCircuits.Partition
+  4	OAI.Analysis.AffineBernstein
+  3	Bridge535
+  2	Lemmata.FockCircuits.Pascal
+  2	OAI.Geometry.IntegralFillings
+  1	FixedPointTheorems.brouwer
+IN AFSLUITING: OAI.Combinatorics.Sunflower.erdosRadoSunflower (module OAI.Combinatorics.Sunflower.FixedBase)
+IN AFSLUITING: OMA.R_Erdos535_erdos_535_R2.main (module OMAReductions.R_Erdos535_erdos_535_R2)
+IN AFSLUITING: OMA.solution (module OMAProofs.Erdos535_R2_H2)
+IN AFSLUITING: Bridge535.h1 (module Bridge535)
+NIET IN AFSLUITING: Erdos535.erdos_535 (bestaat wel, module FormalConjectures.ErdosProblems.«535»)
+NIET IN AFSLUITING: Erdos535.erdos_535.variants.first_open_case (bestaat wel, module FormalConjectures.ErdosProblems.«535»)
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+KERNELAUDIT: OK
+
+real	6m56.275s
+user	6m50.918s
+sys	0m5.336s
+KernelAudit 9b: exit 0
+--- 9c NEGATIEVE CONTROLE: Erdos535.erdos_535 (sorry in de vervangmodule) tegen Erdos535.Statement; moet afwijzen
+modules geïmporteerd: 18584
+formulering Erdos535.Statement uit module Lts535, universes []
+stelling Erdos535.erdos_535 uit module FormalConjectures.ErdosProblems.«535», universes []
+KERNEL: Erdos535.erdos_535 heeft het type Erdos535.Statement (geaccepteerd)
+formulering gebruikt 16338 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 16339 constanten, waarvan 1 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, sorryAx, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, sorryAx, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+uncaught exception: axioma's of afhankelijkheden niet in orde
+
+real	0m43.910s
+user	0m39.873s
+sys	0m4.067s
+KernelAudit 9c (negatief): exit 1
+
+=== [2026-12-03T21:22:23Z] 10 leanchecker (zonder initializers)
+
+real	0m9.871s
+user	0m3.423s
+sys	0m6.423s
+leanchecker Bridge535: exit 0
+
+real	0m7.792s
+user	0m2.302s
+sys	0m5.479s
+leanchecker OMAReductions.R_Erdos535_erdos_535_R2: exit 0
+
+real	0m7.826s
+user	0m2.419s
+sys	0m5.392s
+leanchecker OMAProofs.Erdos535_R2_H2: exit 0
+
+=== [2026-12-03T21:22:49Z] 11 hashcontrole werkmap na afloop
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+ok: 1a0de5210ec0c2a51a7ee6832887db26c81b7fa0148aea10f4729f95a45090ca  /work/kc-sunflower-3344da5/z0/logs/snap-na.sha256
+snapshot na Z0: ongewijzigd (133653 bestanden)
+snapshot na de brug: ongewijzigd
+767749da6e26dfa15be7e2b7c3175e660d8c0d173ea0266d91df35b38c9af13c  ./Bridge535.olean
+8b41001d93a50f5f8522ef48ccd28d9cda8f9a88c62fa624c1e18fc39911dc45  ./FormalConjectures/ErdosProblems/535.olean
+ae61c7d0979f4b0e246317feb47bc38e923a7ece4fd66defaf3650d82f262af2  ./OMAProofs/Erdos535_R2_H2.olean
+6064a793d8699d7cd4dc5626f2350a31e4b6096d96193f9a843ad4aa1ca22b2d  ./OMAReductions/R_Erdos535_erdos_535_R2.olean
+38694a8ae54421f1fae69b724d4d3b9644eea4d4ba172d610bdcda3b136ac54b  /work/kc-sunflower-3344da5/e535-r2/trusted-out/Lts535.olean
+
+=== [2026-12-03T21:24:45Z] samenvatting: KernelAudit main=0 first=0 negatief=1 leanchecker brug=0 reductie=0 H2=0
+FASE 3 GESLAAGD
+
+=== [2026-12-03T21:24:45Z] einde (exit 0)
+memory.peak=28875993088 memory.max=34359738368
