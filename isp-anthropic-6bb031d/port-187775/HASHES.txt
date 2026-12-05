@@ -1,0 +1,57 @@
+Invariant subspace problem, track A (the port in Left to Solve PR #187775): hashes of inputs and outputs
+that are not included here. Each value is followed by the log (in logs/) where it appears.
+
+Third-party inputs (not included)
+
+lefttosolve2/open-math-agents PR #187775, head commit 8b9adadede555f962c56922ad62f9d7e17427f0e
+  proofs/InvariantSubspaceProblem.Invariant_subspace_problem.lean (in the checker: IspPort.lean)
+  sha256 d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c   (all six logs; scripts/*/SUMS)
+  used unchanged
+
+google-deepmind/formal-conjectures, commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53 (checker: FC .git/HEAD)
+  FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
+  sha256 d0bd49d69338850165bdc0173f12c702488a7680271148bf8f23d2702c6a2460   (all six logs)
+  list of the FC build directory and all FC sources after tools/check.sh built the module (46,377 files)
+  sha256 a66e54947d9fd0cb914b4773e1d054045a140228f3b9e86953ab9cbc918989c2   (ispA-proef.log, then checked in every later log)
+
+Toolchains and tools (checker, no network)
+  Lean 4.33.1 (commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6), Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+    toolchain list (15,008 files)  575e6f20a490d31da7ba16723abf3dd7207ca114cf4776173f4c921775d3bbce   (= ../../vpvnp-anthropic-487d559/lists/toolchain.sha256)
+    package list (34,770 files)    391506efc697cb23662c70f6a0584cd69a7fe61b8f3a63309d72f2ddb8f3adbf   (= ../../vpvnp-anthropic-487d559/lists/deps.sha256)
+    lean        e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550   (all logs; also the lean that tools/check.sh used)
+    leanchecker 84bc3e7cd6efa5bfecd1e7c37571fed9428fb2b3e16da0ddf62f2163573486d0   (all logs; run in ispA-main3.log)
+  nanoda_bin 0.4.33 (nanoda_lib 7aa17cf)  4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f   (all logs; built as in ../../vpvnp-anthropic-487d559/nanoda/build)
+  lean4export (v4.33.0, built with Lean 4.33.1)  805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5   (all logs)
+  KernelAudit.lean = ../../sunflower-openai-3344da5/lean/run3/KernelAudit.lean, 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49   (all logs)
+  expscan.py, axscan.sh, NanodaCheck.lean and the smoke-test files: list kchk3.sha256
+    b5361875cfcf2880140bf418f6fc902f69f57b5eddba696659b7df101749bb4a   (= ../../vpvnp-anthropic-487d559/nanoda/scripts/main/kchk3.sha256; checked in all logs)
+  trustcheck.py = ../../vpvnp-anthropic-487d559/nanoda/tools/trustcheck.py, 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d   (all logs)
+  SorryDeps.lean (v2, used by rest5)   2dd3b3dbcfa78cf2610b8186ebe6ad99203c3a0470e2d7806f52614ca28939c4   (ispA-rest5.log; lean/SorryDeps.lean)
+  SorryDeps-v1.lean (used by rest4)    9d4b40cb2d349c6333d5752e876adcb4dcd30db27a450c1e4c9e87962e1439c3   (ispA-rest4.log; lean/SorryDeps-v1.lean)
+
+Scripts and input lists
+  proef, main: script e6c6f17fe37c8a5be9cab63bdbfff4f0e0580f9616b2723d780fd1c3db73aaf5 (not preserved), input list scripts/proef/SUMS 8fef741f9176b70e5785fdabd3b95264bd4be2c06fcbd934da1e61a55e27478f
+  main2:       script be39ae654c99986a45627d7d3f0348d177bec77f017e0cddb8fb7d40efdb3056 (not preserved), input list fd012ca9… (not preserved; only this prefix was noted, in the session report)
+  main3:       script 2d185b13025c571ad6b1b6cc6440b918e9f3e6e3f757934eb76694d132fe659e (scripts/main3/ispA.sh), input list c005ca8d650383f7b35ec25513d9a4eafa341f4616250ee08afec04dd68707a5
+  rest4:       script 66af569e1ee7b1c0fc409ae7de45fcb11e9afd69d5deb725eaa19cf6473436db (scripts/rest4/ispA4.sh), input list 0756d52f47a8bcd477361330f598f09a81da73778763d10204c5670ed5306365
+  rest5:       script 8dc6be2534a48a83069ee54015ee89265c1e5de90f86738af228b2a96d5e9099 (scripts/rest5/ispA5.sh), input list 00576933e86189e7435c79e956d08609669c712cbcbb63d913e237d8ad1c6cb3
+  (each script hash is the second line of its log; each list hash is fixed inside the script)
+
+Compiled files (checker, not included)
+  IspPort.olean  04b122c1d09b6aceaa2e8b559d7e24254327f03a28b18f12190dc179575443b8   (the port unchanged, 12,016,592 B; ispA-proef.log, checked in main3, rest4, rest5)
+  IspStmt.olean  7b37bdc4e6b32a847394ecd46136f246a56d37027b96542a7d6245ca5570e763   (ispA-main2.log, ispA-main3.log; fixed in rest4/rest5)
+  IspLink.olean  8d9ad77ccf62ee4d7a16765d651960b9a58dc9081f28c8b78af424b6a747fbb7   (ispA-main2.log, ispA-main3.log; fixed in rest4/rest5)
+  NegIsp.olean   cf0ccbd7d484477c159057ed8bc5543b6ecf65cf146d4afff4670b917b647522   (ispA-main2.log, ispA-main3.log; fixed in rest4/rest5)
+
+Exports (checker, not included)
+  link.ndjson    closure of IspLink.check and IspLink.direct, 393,981,311 B, 56,335 declarations
+                 9581beec1ae66ed75bc350a5a115f2f8485836b5f8fb58452c0a3e8acb0d2a03   (ispA-main3.log)
+  negisp.ndjson  negative control NegIsp.neg (sorry of the formal-conjectures skeleton in the closure), 15,526 declarations
+                 1edd7f6d9918d55ab40c145659de1846ee914125d4f25d148a0e2241b78885aa   (ispA-main3.log)
+  full.ndjson    whole import closure of IspLink, 6,164,479,760 B, 728,885 declarations
+                 a5d9647c85e29d3ce4dda3b2edcf35457eb99698c6c74322b4ad9e1fc9d696dd   (ispA-rest5.log)
+
+nanoda configurations: config/ispA-link-8threads.json (ispA-main3.log), config/ispA-full-8threads.json (ispA-rest5.log),
+each the text the script printed after the run.
+
+Not recorded: the script of proef and main (e6c6f17f…) and of main2 (be39ae65…), both overwritten, and the input list of main2 (see README, Gaps).

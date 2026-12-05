@@ -1,0 +1,321 @@
+verzoek ispA-proef 2026-12-04T20:12:50Z
+Script sha256 e6c6f17fe37c8a5be9cab63bdbfff4f0e0580f9616b2723d780fd1c3db73aaf5
+
+=== [2026-12-04T20:12:50Z] 0 omgeving (proef)
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=18227585024 memory.current=4799995904 oom_kill=0
+glibc: ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+Python 3.11.2
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  266G  85% /scratch
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.2G  98% /checkq
+nanoda-bron: /scratch/kchk-full/bin/nanoda_bin
+nanoda --help: nanoda_bin 0.4.33
+Lean-toolchain FC: leanprover/lean4:v4.33.1
+manifest mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+manifest plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+manifest LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+manifest importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+manifest proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+manifest aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+manifest Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+manifest batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+manifest Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+lean in PATH (gebruikt door tools/check.sh): /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean -> /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean
+eigen toolchain: /checkq/files/vpvnp/lean-4.33.1-linux/bin/lean e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550; leanchecker 84bc3e7cd6efa5bfecd1e7c37571fed9428fb2b3e16da0ddf62f2163573486d0
+
+=== [2026-12-04T20:12:50Z] hashes (voor)
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten in 39 s
+ok: 10 bestanden onder /checkq/files/kchk3 kloppen met kchk3.sha256
+ok: 9 bestanden onder /checkq/files/ispA kloppen met SUMS
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /checkq/files/ispA/IspPort.lean
+ok: d0bd49d69338850165bdc0173f12c702488a7680271148bf8f23d2702c6a2460  /work/open-math-agents/.oma/formal-conjectures/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /checkq/files/vpvnp/own/KernelAudit.lean
+ok: 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  /checkq/files/kchk4/trustcheck.py
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /scratch/ispA/bin/nanoda_bin
+ok: 805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+ok: ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+ok: d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+FC .git/HEAD: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+FC-snapshot: 46361 bestanden, lijst-sha256 407eee825e3844d17ad18ea849769d00899e4918015ebb593359abcaa2e040ae
+
+=== [2026-12-04T20:14:12Z] P1 tools/check.sh op proofs/InvariantSubspaceProblem.Invariant_subspace_problem.lean (ongewijzigd, sha256 d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c)
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /work/open-math-agents/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.lean
+check-sh                 exit 0       78271 ms  VmHWM      3 MB  cgroup-piek  12115 MB (29% van memory.max)
+--- stdout/stderr check.sh
+--- oordeel (verdict, zonder log):
+{'file': 'proofs/InvariantSubspaceProblem.Invariant_subspace_problem.lean', 'type': 'proof', 'problem': 'InvariantSubspaceProblem.Invariant_subspace_problem', 'ok': True, 'kind': 'open', 'polarity': 'disproof', 'theorem': 'OMA.disproof', 'imports': 'FormalConjectures.Wikipedia.InvariantSubspaceProblem', 'errors': [], 'target': 'type_of% @InvariantSubspaceProblem.Invariant_subspace_problem', 'decl': 'InvariantSubspaceProblem.Invariant_subspace_problem', 'verdict': 'accepted', 'reason': 'kernel accepted; axioms within propext, Classical.choice, Quot.sound'}
+--- log (staart):
+l ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:2525:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:2673:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:2791:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:3013:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:3054:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:3173:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:3222:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:3401:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_161574.lean:3616:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMA_AUDIT_46a8dbab56621e01f27b3aa921c39912
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+check.sh: accepted, exit 0
+-rw-r--r-- 1 node node  22218 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ilean
+-rw-r--r-- 1 node node     16 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ilean.hash
+-rw-r--r-- 1 node node   1376 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ir
+-rw-r--r-- 1 node node     16 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ir.hash
+-rw-r--r-- 1 node node    176 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ir.sig
+-rw-r--r-- 1 node node     16 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ir.sig.hash
+-rw-r--r-- 1 node node 129200 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean
+-rw-r--r-- 1 node node     16 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.hash
+-rw-r--r-- 1 node node 187104 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.private
+-rw-r--r-- 1 node node     16 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.private.hash
+-rw-r--r-- 1 node node   4160 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.server
+-rw-r--r-- 1 node node     16 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.server.hash
+-rw-r--r-- 1 node node   3968 Dec  4 20:14 /work/open-math-agents/.oma/formal-conjectures/.lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.trace
+FC-snapshot: 46377 bestanden, lijst-sha256 a66e54947d9fd0cb914b4773e1d054045a140228f3b9e86953ab9cbc918989c2
+FC-vergelijking: gewijzigd 0, verdwenen 0, nieuw 16
+    nieuw: .lake/build/ir/FormalConjectures/Wikipedia/InvariantSubspaceProblem.c
+    nieuw: .lake/build/ir/FormalConjectures/Wikipedia/InvariantSubspaceProblem.c.hash
+    nieuw: .lake/build/ir/FormalConjectures/Wikipedia/InvariantSubspaceProblem.setup.json
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ilean
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ilean.hash
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ir
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ir.hash
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ir.sig
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.ir.sig.hash
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.hash
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.private
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.private.hash
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.server
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.olean.server.hash
+    nieuw: .lake/build/lib/lean/FormalConjectures/Wikipedia/InvariantSubspaceProblem.trace
+
+=== [2026-12-04T20:15:34Z] P2 port ongewijzigd compileren tot module IspPort (lean -o, Lean-standaardopties zoals check.sh voor bewijzen)
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /scratch/ispA/src/IspPort.lean
+lean-IspPort             exit 0       41275 ms  VmHWM   7549 MB  cgroup-piek  12565 MB (30% van memory.max)
+/scratch/ispA/src/IspPort.lean:92:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:274:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:294:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:369:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:503:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:549:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:599:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:649:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:722:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:760:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:789:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:861:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:1019:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:1227:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:1670:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:1806:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:2191:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:2278:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:2439:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/scratch/ispA/src/IspPort.lean:2525:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+IspPort.olean 04b122c1d09b6aceaa2e8b559d7e24254327f03a28b18f12190dc179575443b8
+total 12132
+drwxr-xr-x  2 node node     4096 Dec  4 20:16 .
+drwxr-xr-x 14 node node     4096 Dec  4 20:14 ..
+-rw-r--r--  1 node node   395450 Dec  4 20:16 IspPort.ilean
+-rw-r--r--  1 node node 12016592 Dec  4 20:16 IspPort.olean
+
+=== [2026-12-04T20:16:15Z] P3 rooktest nanoda
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              5 ms  VmHWM      0 MB  cgroup-piek  11376 MB (27%)  ok
+    reden: succesregel, N=1
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      2 MB  cgroup-piek      0 MB (0%)  ok
+    reden: typechecker: src/tc.rs:1006:71:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 173 B, sha256 be28c107e6320442faf20fa0bb22dbe826f54dd6ce0f03740e25a66221c36625)
+    | 
+    | thread 'thread_0' (169393) panicked at src/tc.rs:1006:71:
+    | assertion failed: self.def_eq(u, v)
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: nanoda weigert (exit 2): Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (1 regels, 99 B, sha256 a4d8bad000ea5ed8b5c7573e42e743a56208ff66789c216e28cfaddddd9553ee)
+    | Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: exit 101 zonder herkende typecheckermelding (thread 'main' (169493) panicked at src/parser.rs:869:17:)
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 202 B, sha256 0a198c00d37fbdf84ea61402016457a93eecb1138442713e9f26aa5d92bbe9d9)
+    | 
+    | thread 'main' (169493) panicked at src/parser.rs:869:17:
+    | assertion failed: self.declars.insert(name, definition).is_none()
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+/checkq/files/ispA/ispA.sh: line 79: 169527 Killed                  "$@" > "$out" 2> "$err"
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD              1094 ms  VmHWM    138 MB  cgroup-piek  11507 MB (28%)  ok
+    reden: tijdslimiet bereikt
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD               509 ms  VmHWM      2 MB  cgroup-piek  11425 MB (27%)  ok
+    reden: signaal 9
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (1 regels, 47 B, sha256 9fc0751694a214a2facb9a24a3e1a4c1110478d486444ca380500dced1dd0dc7)
+    | _: line 1: 169647 Killed                  "$@"
+smoke-memory           VERVALLEN: /sys/fs/cgroup alleen-lezen (zie kchk-hoofdstap); geheugen op = SIGKILL -> GEWEIGERD, pad getest met smoke-signal
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                      3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  info
+    reden: succesregel, N=1
+    --- stdout (3 regels, 67 B, sha256 2007fdbe7e47335ccb24aef466493370570c07c7cc4ab87f97d53c0fcf219e8d)
+    | axiom «Quot.sound» : Prop
+    | 
+    | Checked 1 declarations with no errors
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    expscan op spoof94: exit 3, zoals verwacht
+smoke-skip-unused      exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: succesregel met overgeslagen [sorryAx], N=0
+    --- stdout (1 regels, 92 B, sha256 3b2da93054e500e53044df731f434ec321ae40aa0d4888a1f6f1b791047be5aa)
+    | Checked 0 declarations with no errors, skipping exported but unpermitted axioms ["sorryAx"]
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+smoke-skip-used        exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD        22 ms  VmHWM      2 MB  cgroup-piek  11378 MB (27%)  ok
+    reden: typechecker: src/tc.rs:238:17:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 229 B, sha256 f9a9b3b49ee8ca44f66f26a8f1f1fd31f9dd173f7d0cffeee97ccd7035bf159c)
+    | 
+    | thread 'thread_0' (169796) panicked at src/tc.rs:238:17:
+    | infer_const: declaration neg_sorry depends on sorryAx which was not found in the environment
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+smoke-bridge           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD           2261 ms  VmHWM    209 MB  cgroup-piek  11583 MB (28%)  ok
+    reden: succesregel, N=24384
+    telling: nanoda 24384, expscan 24384, proef 24384; expscan exit 0
+
+=== [2026-12-04T20:16:20Z] P3b negatieve controles nanoda
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 4 ms  VmHWM      2 MB  cgroup-piek      0 MB (0%)  ok
+    reden: typechecker: src/tc.rs:535:21:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 152 B, sha256 b3c3cf51f30252d03a0c680fab465e6bf326d528f9aa69fd323c5c4798997dae)
+    | 
+    | thread 'thread_0' (170023) panicked at src/tc.rs:535:21:
+    | infer_proj prop
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+neg-sorry-export       exit 1   AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+    neg_sorry: afgewezen wegens sorryAx
+
+=== [2026-12-04T20:16:20Z] hashes (na)
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten in 18 s
+ok: 10 bestanden onder /checkq/files/kchk3 kloppen met kchk3.sha256
+ok: 9 bestanden onder /checkq/files/ispA kloppen met SUMS
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /checkq/files/ispA/IspPort.lean
+ok: d0bd49d69338850165bdc0173f12c702488a7680271148bf8f23d2702c6a2460  /work/open-math-agents/.oma/formal-conjectures/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /checkq/files/vpvnp/own/KernelAudit.lean
+ok: 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  /checkq/files/kchk4/trustcheck.py
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /scratch/ispA/bin/nanoda_bin
+ok: 805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+ok: ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+ok: d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+FC .git/HEAD: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+ok: 04b122c1d09b6aceaa2e8b559d7e24254327f03a28b18f12190dc179575443b8  /scratch/ispA/olean/IspPort.olean
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /scratch/ispA/src/IspPort.lean
+FC-snapshot: 46377 bestanden, lijst-sha256 a66e54947d9fd0cb914b4773e1d054045a140228f3b9e86953ab9cbc918989c2
+FC-vergelijking: gewijzigd 0, verdwenen 0, nieuw 0
+
+=== [2026-12-04T20:16:53Z] samenvatting proef
+check-sh                 exit 0       78271 ms  VmHWM      3 MB  cgroup-piek  12115 MB (29% van memory.max)
+lean-IspPort             exit 0       41275 ms  VmHWM   7549 MB  cgroup-piek  12565 MB (30% van memory.max)
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              5 ms  VmHWM      0 MB  cgroup-piek  11376 MB (27%)  ok
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      2 MB  cgroup-piek      0 MB (0%)  ok
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD              1094 ms  VmHWM    138 MB  cgroup-piek  11507 MB (28%)  ok
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD               509 ms  VmHWM      2 MB  cgroup-piek  11425 MB (27%)  ok
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                      3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  info
+smoke-skip-unused      exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-skip-used        exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD        22 ms  VmHWM      2 MB  cgroup-piek  11378 MB (27%)  ok
+smoke-bridge           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD           2261 ms  VmHWM    209 MB  cgroup-piek  11583 MB (28%)  ok
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 4 ms  VmHWM      2 MB  cgroup-piek      0 MB (0%)  ok
+neg-sorry-export       exit 1   AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+
+=== [2026-12-04T20:16:53Z] KLAAR proef: alles zoals verwacht
+
+=== [2026-12-04T20:16:53Z] einde proef (exit 0)
+memory.max=42949672960 memory.peak=18227585024 memory.current=12128919552 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  266G  85% /scratch
+41M	/scratch/ispA

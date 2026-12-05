@@ -1,0 +1,605 @@
+proef exit 0
+
+=== [2026-12-05T09:33:13Z] 0 omgeving (main)
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max: 51539607552
+memory.max=51539607552 memory.peak=20295770112 memory.current=16753049600 oom_kill=0
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  260G  86% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.4G  98% /buildq
+bron van /work: /dev/nvme1n1
+vrij op /work: 260 GB (minimum 40)
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-05T09:33:13Z] hashes (voor-main)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 6 .olean-bestanden onder /work/ispB/olean ongewijzigd
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (voor-main): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes voor-main: 31 s)
+
+=== [2026-12-05T09:33:44Z] M1 alle modules van Anthropic compileren, zonder lakefile, in afhankelijkheidsvolgorde
+lean-Minimal.Blocks      exit 0        7506 ms  VmHWM   6965 MB  cgroup-piek  16727 MB (34% van memory.max)
+module Minimal.Blocks         exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Blocks.olean sha256 1e1bf669fc2ce8d0d748c888def8dd710924f6e51b57ba854bcffa8e4c806722
+lean-Minimal.Lemma1      exit 0        4815 ms  VmHWM   6909 MB  cgroup-piek  16671 MB (33% van memory.max)
+module Minimal.Lemma1         exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Lemma1.olean sha256 467272e5a81a7041a3966c7b5739745a4286e66b2e192141c40c66b5f13e2884
+lean-Minimal.Slots       exit 0        6856 ms  VmHWM   6931 MB  cgroup-piek  16703 MB (33% van memory.max)
+module Minimal.Slots          exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Slots.olean sha256 c26197b936190d909c677591377bb0722dc94d801a3b17b54b04b65499a6ab8a
+lean-Minimal.Tower       exit 0       10524 ms  VmHWM   6988 MB  cgroup-piek  16764 MB (34% van memory.max)
+module Minimal.Tower          exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Tower.olean sha256 05f1e8fa94d00a00dceb851335475125614b753d2771090b1036d4ee98842b20
+lean-Minimal.Lemma2Setup exit 0        7538 ms  VmHWM   6943 MB  cgroup-piek  16710 MB (33% van memory.max)
+module Minimal.Lemma2Setup    exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Lemma2Setup.olean sha256 9e7ab6f842981e3624f8a7c4303df78d541a8be86291eaeed169700a76baedce
+lean-Minimal.Lemma2Reach exit 0        5385 ms  VmHWM   6900 MB  cgroup-piek  16675 MB (33% van memory.max)
+module Minimal.Lemma2Reach    exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Lemma2Reach.olean sha256 a4f0fb470eea5d5622371fd1286d84ccd5833f0bc0203d85bbee51f2fa679c36
+lean-Minimal.Lemma2Split exit 0       11852 ms  VmHWM   6990 MB  cgroup-piek  16775 MB (34% van memory.max)
+module Minimal.Lemma2Split    exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Lemma2Split.olean sha256 fc1690b71cf421504fffd8300144d7f488dca0d2277879ba9a930f85efdba785
+lean-Minimal.Lemma2      exit 0        5480 ms  VmHWM   6893 MB  cgroup-piek  16675 MB (33% van memory.max)
+module Minimal.Lemma2         exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Lemma2.olean sha256 b4c65927c3d6e9c2b9d151ada24d54dbc259cba7d4f81534adae801d0f9cf866
+lean-Minimal.Construction exit 0        8032 ms  VmHWM   6935 MB  cgroup-piek  16700 MB (33% van memory.max)
+module Minimal.Construction   exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Construction.olean sha256 bdffcfd2a6889ddb1710b6a2a3699c081e8358a2781d27669a1f7f045b521643
+lean-Minimal.Limit       exit 0       10978 ms  VmHWM   6978 MB  cgroup-piek  16751 MB (34% van memory.max)
+module Minimal.Limit          exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Limit.olean sha256 4bc2b1ebc438a1e6ba5ca69ddaa69f9bf1700a8ea3dc98233af29803dc0f9157
+lean-Minimal.Main        exit 0        5010 ms  VmHWM   6878 MB  cgroup-piek  16651 MB (33% van memory.max)
+module Minimal.Main           exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal/Main.olean sha256 89b65d0e96dc7e522b6d5a9f3060c6b45c1eb007e8f10a0f65e4a54277a9ba15
+lean-Minimal             exit 0        3695 ms  VmHWM   6821 MB  cgroup-piek  16625 MB (33% van memory.max)
+module Minimal                exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Minimal.olean sha256 485668fc0584e27c6850bec994b811ec1c130aaa4989ec0fdcac634ccaeca5e0
+lean-Solution            exit 0        3977 ms  VmHWM   6856 MB  cgroup-piek  16644 MB (33% van memory.max)
+module Solution               exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Solution.olean sha256 a8d35e575726fb2c8d08f99ebdec2fb014ecdd830005144829f3b378f44951a3
+M1 modules van Anthropic: 92 s
+
+=== [2026-12-05T09:35:16Z] M1b scripts/PrintAxioms.lean (Anthropic)
+lean-PrintAxioms         exit 0        3393 ms  VmHWM   6821 MB  cgroup-piek  16626 MB (33% van memory.max)
+'Solution.onL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.not_ISP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.hilbert_space_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms Solution.onL2: [Classical.choice Quot.sound propext ] (universums weggelaten)
+#print axioms Solution.not_ISP: [Classical.choice Quot.sound propext ] (universums weggelaten)
+#print axioms Solution.hilbert_space_form: [Classical.choice Quot.sound propext ] (universums weggelaten)
+vastgelegd: 19 .olean-bestanden, lijst-sha256 b350696a2a5405eb363f158560e28d6f746b418b83eefe97974d4b1934dbdf94
+
+=== [2026-12-05T09:35:20Z] hashes (na-M1-anthropic)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 19 .olean-bestanden onder /work/ispB/olean ongewijzigd
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-M1-anthropic): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-M1-anthropic: 31 s)
+
+=== [2026-12-05T09:35:51Z] M1c eigen koppelmodules
+lean-IspBStmt            exit 0        3719 ms  VmHWM   6809 MB  cgroup-piek  16623 MB (33% van memory.max)
+IspBStmt: errors 0, sorry-waarschuwingen 0, waarschuwingen 0, waarvan stijllinter 0
+lean-IspBLink            exit 0        3906 ms  VmHWM   6862 MB  cgroup-piek  16643 MB (33% van memory.max)
+'IspBLink.onL2' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'IspBLink.notISP' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'IspBLink.hsf' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+IspBLink: errors 0, sorry-waarschuwingen 0, waarschuwingen 0, waarvan stijllinter 0
+#print axioms IspBLink.onL2: [Classical.choice Quot.sound propext ] (universums weggelaten)
+#print axioms IspBLink.notISP: [Classical.choice Quot.sound propext ] (universums weggelaten)
+#print axioms IspBLink.hsf: [Classical.choice Quot.sound propext ] (universums weggelaten)
+lean-NegB                exit 0        3892 ms  VmHWM   6843 MB  cgroup-piek  16634 MB (33% van memory.max)
+NegB: errors 0, sorry-waarschuwingen 0, waarschuwingen 0, waarvan stijllinter 0
+vastgelegd: 22 .olean-bestanden, lijst-sha256 2494d8c3b1bdc926828c85e5fcc30bbe8618deaae5d44dd42e6ff911aa45a4c3
+
+=== [2026-12-05T09:36:03Z] hashes (na-M1)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 22 .olean-bestanden onder /work/ispB/olean ongewijzigd
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-M1): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-M1: 31 s)
+
+=== [2026-12-05T09:36:34Z] M2 leanchecker --fresh Solution (limiet 3 u)
+leanchecker              exit 0     1413708 ms  VmHWM   8383 MB  cgroup-piek  17563 MB (35% van memory.max)
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+
+=== [2026-12-05T10:00:08Z] hashes (na-M2)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 22 .olean-bestanden onder /work/ispB/olean ongewijzigd
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-M2): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-M2: 32 s)
+
+=== [2026-12-05T10:00:40Z] M3 KernelAudit (loadExts := false), niet-vertrouwd: Minimal, Solution
+ka-onL2                  exit 0       37863 ms  VmHWM   8325 MB  cgroup-piek  17544 MB (35% van memory.max)
+modules geïmporteerd: 10757
+formulering Statement.OnL2 uit module Statement, universes []
+stelling Solution.onL2 uit module Solution, universes []
+KERNEL: Solution.onL2 heeft het type Statement.OnL2 (geaccepteerd)
+formulering gebruikt 18320 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 55843 constanten, waarvan 472 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 55843 constanten naar module (eerste passende groep):
+  Minimal: 471 constanten uit 11 modules
+  Solution: 1 constanten uit 1 modules
+  Statement: 5 constanten uit 1 modules
+  Koppeling: 0 constanten uit 0 modules
+  Mathlib: 48250 constanten uit 1729 modules
+  Batteries: 170 constanten uit 10 modules
+  Lean-kern: 6945 constanten uit 136 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 55843 (moet 55843 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  95	Minimal.Tower
+  78	Minimal.Construction
+  66	Minimal.Slots
+  62	Minimal.Blocks
+  49	Minimal.Limit
+  44	Minimal.Lemma2Setup
+  41	Minimal.Lemma2Split
+  29	Minimal.Lemma1
+  3	Minimal.Lemma2
+  3	Minimal.Lemma2Reach
+  1	Solution
+  1	Minimal.Main
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+NIET IN AFSLUITING: Lean.ofReduceBool (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.ofReduceNat (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.trustCompiler (bestaat wel, module Init.Core)
+KERNELAUDIT: OK
+ka-notISP                exit 0       37570 ms  VmHWM   8323 MB  cgroup-piek  17543 MB (35% van memory.max)
+modules geïmporteerd: 10758
+formulering IspB.NotISP uit module IspBStmt, universes []
+stelling Solution.not_ISP uit module Solution, universes []
+KERNEL: Solution.not_ISP heeft het type IspB.NotISP (geaccepteerd)
+formulering gebruikt 13931 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 55845 constanten, waarvan 474 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 55845 constanten naar module (eerste passende groep):
+  Minimal: 473 constanten uit 11 modules
+  Solution: 1 constanten uit 1 modules
+  Statement: 3 constanten uit 1 modules
+  Koppeling: 0 constanten uit 0 modules
+  Mathlib: 48252 constanten uit 1729 modules
+  Batteries: 170 constanten uit 10 modules
+  Lean-kern: 6945 constanten uit 136 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 55845 (moet 55845 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  95	Minimal.Tower
+  78	Minimal.Construction
+  66	Minimal.Slots
+  62	Minimal.Blocks
+  49	Minimal.Limit
+  44	Minimal.Lemma2Setup
+  41	Minimal.Lemma2Split
+  29	Minimal.Lemma1
+  3	Minimal.Lemma2
+  3	Minimal.Lemma2Reach
+  3	Minimal.Main
+  1	Solution
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+NIET IN AFSLUITING: Lean.ofReduceBool (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.ofReduceNat (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.trustCompiler (bestaat wel, module Init.Core)
+KERNELAUDIT: OK
+ka-hsf                   exit 0       37359 ms  VmHWM   8324 MB  cgroup-piek  17544 MB (35% van memory.max)
+modules geïmporteerd: 10757
+formulering Statement.HilbertSpaceForm uit module Statement, universes []
+stelling Solution.hilbert_space_form uit module Solution, universes []
+KERNEL: Solution.hilbert_space_form heeft het type Statement.HilbertSpaceForm (geaccepteerd)
+formulering gebruikt 13930 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 55844 constanten, waarvan 475 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 55844 constanten naar module (eerste passende groep):
+  Minimal: 474 constanten uit 11 modules
+  Solution: 1 constanten uit 1 modules
+  Statement: 1 constanten uit 1 modules
+  Koppeling: 0 constanten uit 0 modules
+  Mathlib: 48252 constanten uit 1729 modules
+  Batteries: 170 constanten uit 10 modules
+  Lean-kern: 6945 constanten uit 136 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 1 constanten uit 1 modules
+  som: 55844 (moet 55844 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  95	Minimal.Tower
+  78	Minimal.Construction
+  66	Minimal.Slots
+  62	Minimal.Blocks
+  49	Minimal.Limit
+  44	Minimal.Lemma2Setup
+  41	Minimal.Lemma2Split
+  29	Minimal.Lemma1
+  4	Minimal.Main
+  3	Minimal.Lemma2
+  3	Minimal.Lemma2Reach
+  1	Solution
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+NIET IN AFSLUITING: Lean.ofReduceBool (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.ofReduceNat (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.trustCompiler (bestaat wel, module Init.Core)
+KERNELAUDIT: OK
+
+=== [2026-12-05T10:02:32Z] M3b TypeEq: letterlijke typen in Solution, gelijk aan Challenge; Challenge niet in de importsluiting
+typeeq-solution          exit 0        5066 ms  VmHWM   8242 MB  cgroup-piek  17520 MB (35% van memory.max)
+modules geïmporteerd: 10757
+TYPE Solution.onL2 thm levelParams=[] :: Statement.OnL2
+TYPE Solution.not_ISP thm levelParams=[] :: Not Statement.ISP
+TYPE Solution.hilbert_space_form thm levelParams=[] :: Statement.HilbertSpaceForm
+TYPE Statement.OnL2 def levelParams=[] :: Prop
+TYPE Statement.ISP def levelParams=[] :: Prop
+TYPE Statement.HilbertSpaceForm def levelParams=[] :: Prop
+IMPORTS Statement := [Init, Init, Mathlib]
+IMPORTS Solution := [Init, Init, Statement, Minimal.Main]
+AANWEZIG Statement ja
+AANWEZIG Challenge nee
+AANWEZIG Minimal.Main ja
+TypeEq: de drie typen in Solution zijn letterlijk die uit Statement en gelijk aan die in Challenge (ook de drie defs); Challenge niet in de importsluiting
+
+=== [2026-12-05T10:02:37Z] hashes (na-M3)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 22 .olean-bestanden onder /work/ispB/olean ongewijzigd
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-M3): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-M3: 31 s)
+
+=== [2026-12-05T10:03:09Z] M4 gerichte export van IspBLink (drie koppelingen), expscan, nanoda (alleen de drie axioma's, hard error)
+export-link              exit 0       19995 ms  VmHWM   6838 MB  cgroup-piek  16811 MB (34% van memory.max)
+link.ndjson: 394375913 B, 7338803 regels, sha256 b55ed4e85ccb93347d0a34d17188142e67d543d29b2f8c5037c76f61afead877
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+
+expscan-link             exit 0        3666 ms  VmHWM    129 MB  cgroup-piek  16060 MB (32% van memory.max)
+bestand: /work/ispB/exp/link.ndjson
+regels: 7338803; namen: 352587; const-expressies: 149555
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "5045d0056413266e57c625dcd7c365b10e377c52", "version": "4.34.1"}}
+records: axiom=3, def=10979, thm=42465, opaque=43, quot=4, inductive=992
+inductive-records bevatten: types=992, ctors=1094, recs=994
+NANODA_VERWACHT 56574
+unieke declaratienamen: 56574; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+declaraties met een punt binnen een naamcomponent (#94-constructie): 0, waarvan axioma's: 0
+vereist Solution.onL2: thm
+vereist Solution.not_ISP: thm
+vereist Solution.hilbert_space_form: thm
+vereist Statement.OnL2: def
+vereist Statement.ISP: def
+vereist Statement.HilbertSpaceForm: def
+vereist IspB.NotISP: def
+link IspBLink.onL2 : Statement.OnL2 := Solution.onL2  -> ok (verwacht Statement.OnL2 := Solution.onL2)
+link IspBLink.notISP : IspB.NotISP := Solution.not_ISP  -> ok (verwacht IspB.NotISP := Solution.not_ISP)
+link IspBLink.hsf : Statement.HilbertSpaceForm := Solution.hilbert_space_form  -> ok (verwacht Statement.HilbertSpaceForm := Solution.hilbert_space_form)
+namespace IspBLink: 3 declaraties (verwacht 3): ['IspBLink.hsf', 'IspBLink.notISP', 'IspBLink.onL2']
+namespace IspB: 1 declaraties (verwacht 1): ['IspB.NotISP']
+UITSLAG: in orde
+naam sorryAx in de gerichte export: 0 keer
+link-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD           8437 ms  VmHWM    529 MB  cgroup-piek  16475 MB (33%)  ok
+    reden: succesregel, N=56574
+    --- stdout (7 regels, 269 B, sha256 a4669e9c50b6d3d6425d35b983b70b9e99095355e15811220b839d9516333ca7)
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | Checked 56574 declarations with no errors
+{ "export_file_path": "/work/ispB/exp/link.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "unpermitted_axiom_hard_error": true, "nat_extension": true, "string_extension": true,
+  "num_threads": 8, "stack_size_bytes": 1073741824, "print_success_message": true,
+  "pp_to_stdout": true, "print_axioms": true }
+telling: nanoda 56574, export 56574
+
+=== [2026-12-05T10:03:43Z] M4b negatieve controle: NegB.neg (sorry uit Challenge in de afsluiting)
+export-negb              exit 0        6563 ms  VmHWM   6601 MB  cgroup-piek  16752 MB (34% van memory.max)
+negb.ndjson: 80205653 B, 1504643 regels, sha256 0fec04a3af790f0b5c59b85a2740d3223b316ca6e67545936507b124021e0185
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+
+naam sorryAx in de export: 1 keer
+NANODA_VERWACHT 18775
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+axioma ('sorryAx',): NIET TOEGESTAAN
+UITSLAG: niet-toegestane axioma's ["('sorryAx',)"]
+neg-negb               exit 1   AFGEWEZEN    verwacht AFGEWEZEN               723 ms  VmHWM     77 MB  cgroup-piek  16098 MB (32%)  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+NegB.neg: AFGEWEZEN wegens sorryAx, zoals verwacht
+
+=== [2026-12-05T10:03:51Z] hashes (na-M4)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 22 .olean-bestanden onder /work/ispB/olean ongewijzigd
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-M4): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-M4: 32 s)
+
+=== [2026-12-05T10:04:23Z] M5a SorryDeps v2 op Solution (constantentabel, zonder initializers)
+sorrydeps-solution       exit 0       67775 ms  VmHWM   9266 MB  cgroup-piek  18452 MB (37% van memory.max)
+modules geïmporteerd: 10757
+VOORTGANG 2559791235 ms: import klaar
+VOORTGANG 2559791811 ms: namen en index klaar: 783715
+VOORTGANG 2559845883 ms: omgekeerde graaf klaar
+constanten in de omgeving: 783715
+VOORTGANG 2559845883 ms: afsluitingen van de wortels
+WORTEL Solution.onL2: afsluiting 55843 constanten
+WORTEL Solution.not_ISP: afsluiting 55845 constanten
+WORTEL Solution.hilbert_space_form: afsluiting 55844 constanten
+VOORTGANG 2559853551 ms: axioma sorryAx
+AFHANKELIJK sorryAx 0
+WORTEL Solution.onL2: afhankelijk van sorryAx in de afsluiting: []
+WORTEL Solution.not_ISP: afhankelijk van sorryAx in de afsluiting: []
+WORTEL Solution.hilbert_space_form: afhankelijk van sorryAx in de afsluiting: []
+VOORTGANG 2559853552 ms: axioma Lean.ofReduceBool
+AFHANKELIJK Lean.ofReduceBool 0
+WORTEL Solution.onL2: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+WORTEL Solution.not_ISP: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+WORTEL Solution.hilbert_space_form: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+VOORTGANG 2559853552 ms: axioma Lean.ofReduceNat
+AFHANKELIJK Lean.ofReduceNat 0
+WORTEL Solution.onL2: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+WORTEL Solution.not_ISP: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+WORTEL Solution.hilbert_space_form: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+VOORTGANG 2559853552 ms: axioma Lean.trustCompiler
+AFHANKELIJK Lean.trustCompiler 4
+WORTEL Solution.onL2: afhankelijk van Lean.trustCompiler in de afsluiting: []
+WORTEL Solution.not_ISP: afhankelijk van Lean.trustCompiler in de afsluiting: []
+WORTEL Solution.hilbert_space_form: afhankelijk van Lean.trustCompiler in de afsluiting: []
+VOORTGANG 2559853666 ms: klaar
+afhankelijk van sorryAx: 0, van Lean.ofReduceBool: 0, van Lean.ofReduceNat: 0; constanten: 783715
+nul: sorryAx wordt NIET toegelaten (overgeslagen; gebruik zou een fout geven)
+
+=== [2026-12-05T10:05:31Z] M5b volledige export van de importsluiting van Solution (lean4export zonder --)
+memory.max=51539607552 memory.peak=20295770112 memory.current=16803356672 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  259G  86% /work
+export-full              exit 0      319768 ms  VmHWM  13616 MB  cgroup-piek  24809 MB (50% van memory.max)
+full.ndjson: 6201847211 B, 110099992 regels, sha256 6ecdc2cd347a6e4d26c009057c0a245ed8d0a1388301237e0342728b587ee540
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+
+expscan-full             exit 3       51661 ms  VmHWM   1320 MB  cgroup-piek  20773 MB (42% van memory.max)
+bestand: /work/ispB/exp/full.ndjson
+regels: 110099992; namen: 4186722; const-expressies: 1406511
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "5045d0056413266e57c625dcd7c365b10e377c52", "version": "4.34.1"}}
+records: axiom=7, def=179270, thm=513917, opaque=2598, quot=4, inductive=6803
+inductive-records bevatten: types=6836, ctors=9566, recs=6948
+NANODA_VERWACHT 719146
+unieke declaratienamen: 719146; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Lean', 'ofReduceBool'): NIET TOEGESTAAN
+axioma ('Lean', 'ofReduceNat'): NIET TOEGESTAAN
+axioma ('Lean', 'trustCompiler'): NIET TOEGESTAAN
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+axioma ('sorryAx',): NIET TOEGESTAAN
+declaraties met een punt binnen een naamcomponent (#94-constructie): 27, waarvan axioma's: 0
+  def ('Batteries', 'Tactic', 'tacticMatch_,,With.')
+  def ('Dioph', 'termD._')
+  def ('Lean', 'termMacro.trace[_]_')
+  def ('LibraryNote', 'no_index_around_OfNat.ofNat')
+  def ('Mathlib', 'Tactic', 'tacticSimp_intro_____..Only_')
+  def ('ProofWidgets', 'Jsx', 'proofWidgetsJsxAttr{..._}')
+  def ('ProofWidgets', 'Jsx', 'proofWidgetsJsxChild{..._}')
+  def ('Rat', 'term_/._')
+  def ('Std', 'term*...*')
+  def ('Std', 'term*...<_')
+  def ('Std', 'term*...=_')
+  def ('Std', 'term*..._')
+  def ('Std', 'term_...*')
+  def ('Std', 'term_...<_')
+  def ('Std', 'term_...=_')
+  def ('Std', 'term_..._')
+  def ('Std', 'term_<...*')
+  def ('Std', 'term_<...<_')
+  def ('Std', 'term_<...=_')
+  def ('Std', 'term_<..._')
+vereist Solution.onL2: thm
+vereist Solution.not_ISP: thm
+vereist Solution.hilbert_space_form: thm
+vereist Statement.OnL2: def
+vereist Statement.ISP: def
+vereist Statement.HilbertSpaceForm: def
+UITSLAG: niet-toegestane axioma's ["('Lean', 'ofReduceBool')", "('Lean', 'ofReduceNat')", "('Lean', 'trustCompiler')", "('sorryAx',)"]
+expscan NIET TOEGESTAAN: [Lean.ofReduceBool Lean.ofReduceNat Lean.trustCompiler sorryAx]
+trustcheck               exit 0       38206 ms  VmHWM   1371 MB  cgroup-piek  20824 MB (42% van memory.max)
+trustcheck: Lean.trustCompiler levelParams=[] isUnsafe=False type=(('True',), [])
+trustcheck: type is True, in orde
+export: 719146 declaraties; constantentabel (SorryDeps): 783715; nanoda moet 719143 melden (3 overgeslagen: Lean.ofReduceBool Lean.ofReduceNat sorryAx)
+
+=== [2026-12-05T10:12:43Z] M5c controle van de configuratie (trustCompiler toegelaten; ofReduce* en sorryAx overgeslagen, geen hard error)
+cfg-reject-type        exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 4 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: typechecker: src/tc.rs:1006:71:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 173 B, sha256 561fc753173f81f659ee99b426f76c4309c292e13f0b93724215496f9857d30d)
+    | 
+    | thread 'thread_0' (405533) panicked at src/tc.rs:1006:71:
+    | assertion failed: self.def_eq(u, v)
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+cfg-skip-used          exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD      1252 ms  VmHWM    120 MB  cgroup-piek  19603 MB (39%)  ok
+    reden: typechecker: src/tc.rs:238:17:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 233 B, sha256 5c86215b8be368ac6611fc30912a858f7382bc301671bf916acbbad78e5b0bcf)
+    | 
+    | thread 'thread_5' (405628) panicked at src/tc.rs:238:17:
+    | infer_const: declaration Solution.onL2 depends on sorryAx which was not found in the environment
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+=== [2026-12-05T10:12:45Z] M5d nanoda op de volledige export
+full-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         195711 ms  VmHWM   6392 MB  cgroup-piek  25855 MB (52%)  ok
+    reden: succesregel met overgeslagen [Lean.ofReduceBool Lean.ofReduceNat sorryAx], N=719143
+    --- stdout (9 regels, 398 B, sha256 596273afb09b5f44ddeb3a150bade2e42a0d0043a0f99ee4187cd72e67f72a65)
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | axiom Lean.trustCompiler : True
+    | 
+    | Checked 719143 declarations with no errors, skipping exported but unpermitted axioms ["Lean.ofReduceNat", "sorryAx", "Lean.ofReduceBool"]
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+oom_kill: 0 -> 0
+{ "export_file_path": "/work/ispB/exp/full.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound", "Lean.trustCompiler"],
+  "unpermitted_axiom_hard_error": false, "nat_extension": true, "string_extension": true,
+  "num_threads": 8, "stack_size_bytes": 1073741824, "print_success_message": true,
+  "pp_to_stdout": true, "print_axioms": true }
+
+=== [2026-12-05T10:16:00Z] hashes (na-M5)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 22 .olean-bestanden onder /work/ispB/olean ongewijzigd
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-M5): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-M5: 34 s)
+
+=== [2026-12-05T10:16:34Z] hashes na afloop (volledig)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 1a0de5210ec0c2a51a7ee6832887db26c81b7fa0148aea10f4729f95a45090ca  /work/kc-sunflower-3344da5/z0/logs/snap-na.sha256
+snapshot na Z0: ongewijzigd (133653 bestanden)
+ok: 2b77251e0e4b3905bfd15d39924d169e7dc735d02ee804f8b479c9b04086e7cb  /work/kc-sunflower-3344da5/e535-r2/na3.sha256
+snapshot e535-r2/na3: ongewijzigd (133646 bestanden)
+ok: 59abc2703eb840469e4ec8b1c211543b54660da26783c4a7c03c297475e38a15  /work/kc-sunflower-3344da5/mo374016-r3-na.sha256
+snapshot mo374016-r3-na: ongewijzigd (133643 bestanden)
+ok: 20c72ef2dd05ffe90f26d115873cf77f69a2352de5c24c2ee4ca8c7b0ee20f13  /work/kc-sunflower-3344da5/n374016/logs/snap-na.sha256
+snapshot n374016/snap-na: ongewijzigd (133676 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+(werkmap_check 181 s)
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (eind): gelijk aan de referentie (pad, soort, grootte, mtime)
+
+=== [2026-12-05T10:19:36Z] samenvatting main
+lean-Minimal.Blocks      exit 0        7506 ms  VmHWM   6965 MB  cgroup-piek  16727 MB (34% van memory.max)
+module Minimal.Blocks         exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Lemma1      exit 0        4815 ms  VmHWM   6909 MB  cgroup-piek  16671 MB (33% van memory.max)
+module Minimal.Lemma1         exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Slots       exit 0        6856 ms  VmHWM   6931 MB  cgroup-piek  16703 MB (33% van memory.max)
+module Minimal.Slots          exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Tower       exit 0       10524 ms  VmHWM   6988 MB  cgroup-piek  16764 MB (34% van memory.max)
+module Minimal.Tower          exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Lemma2Setup exit 0        7538 ms  VmHWM   6943 MB  cgroup-piek  16710 MB (33% van memory.max)
+module Minimal.Lemma2Setup    exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Lemma2Reach exit 0        5385 ms  VmHWM   6900 MB  cgroup-piek  16675 MB (33% van memory.max)
+module Minimal.Lemma2Reach    exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Lemma2Split exit 0       11852 ms  VmHWM   6990 MB  cgroup-piek  16775 MB (34% van memory.max)
+module Minimal.Lemma2Split    exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Lemma2      exit 0        5480 ms  VmHWM   6893 MB  cgroup-piek  16675 MB (33% van memory.max)
+module Minimal.Lemma2         exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Construction exit 0        8032 ms  VmHWM   6935 MB  cgroup-piek  16700 MB (33% van memory.max)
+module Minimal.Construction   exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Limit       exit 0       10978 ms  VmHWM   6978 MB  cgroup-piek  16751 MB (34% van memory.max)
+module Minimal.Limit          exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal.Main        exit 0        5010 ms  VmHWM   6878 MB  cgroup-piek  16651 MB (33% van memory.max)
+module Minimal.Main           exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Minimal             exit 0        3695 ms  VmHWM   6821 MB  cgroup-piek  16625 MB (33% van memory.max)
+module Minimal                exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Solution            exit 0        3977 ms  VmHWM   6856 MB  cgroup-piek  16644 MB (33% van memory.max)
+module Solution               exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-PrintAxioms         exit 0        3393 ms  VmHWM   6821 MB  cgroup-piek  16626 MB (33% van memory.max)
+lean-IspBStmt            exit 0        3719 ms  VmHWM   6809 MB  cgroup-piek  16623 MB (33% van memory.max)
+lean-IspBLink            exit 0        3906 ms  VmHWM   6862 MB  cgroup-piek  16643 MB (33% van memory.max)
+lean-NegB                exit 0        3892 ms  VmHWM   6843 MB  cgroup-piek  16634 MB (33% van memory.max)
+leanchecker              exit 0     1413708 ms  VmHWM   8383 MB  cgroup-piek  17563 MB (35% van memory.max)
+ka-onL2                  exit 0       37863 ms  VmHWM   8325 MB  cgroup-piek  17544 MB (35% van memory.max)
+ka-notISP                exit 0       37570 ms  VmHWM   8323 MB  cgroup-piek  17543 MB (35% van memory.max)
+ka-hsf                   exit 0       37359 ms  VmHWM   8324 MB  cgroup-piek  17544 MB (35% van memory.max)
+typeeq-solution          exit 0        5066 ms  VmHWM   8242 MB  cgroup-piek  17520 MB (35% van memory.max)
+export-link              exit 0       19995 ms  VmHWM   6838 MB  cgroup-piek  16811 MB (34% van memory.max)
+expscan-link             exit 0        3666 ms  VmHWM    129 MB  cgroup-piek  16060 MB (32% van memory.max)
+link-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD           8437 ms  VmHWM    529 MB  cgroup-piek  16475 MB (33%)  ok
+export-negb              exit 0        6563 ms  VmHWM   6601 MB  cgroup-piek  16752 MB (34% van memory.max)
+neg-negb               exit 1   AFGEWEZEN    verwacht AFGEWEZEN               723 ms  VmHWM     77 MB  cgroup-piek  16098 MB (32%)  ok
+sorrydeps-solution       exit 0       67775 ms  VmHWM   9266 MB  cgroup-piek  18452 MB (37% van memory.max)
+export-full              exit 0      319768 ms  VmHWM  13616 MB  cgroup-piek  24809 MB (50% van memory.max)
+expscan-full             exit 3       51661 ms  VmHWM   1320 MB  cgroup-piek  20773 MB (42% van memory.max)
+trustcheck               exit 0       38206 ms  VmHWM   1371 MB  cgroup-piek  20824 MB (42% van memory.max)
+cfg-reject-type        exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 4 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+cfg-skip-used          exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD      1252 ms  VmHWM    120 MB  cgroup-piek  19603 MB (39%)  ok
+full-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         195711 ms  VmHWM   6392 MB  cgroup-piek  25855 MB (52%)  ok
+gericht: 56574 declaraties GEACCEPTEERD; volledig: nanoda 719143; export 719146 - 3 = 719143
+
+=== [2026-12-05T10:19:36Z] KLAAR main: alles zoals verwacht
+
+=== [2026-12-05T10:19:36Z] einde main (exit 0)
+memory.max=51539607552 memory.peak=28057460736 memory.current=28036038656 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  253G  86% /work
+6.7G	/work/ispB

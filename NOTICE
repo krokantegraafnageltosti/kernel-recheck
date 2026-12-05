@@ -1,4 +1,4 @@
-Independent kernel re-check of two claimed Lean proofs
+Independent kernel re-check of three claimed Lean proofs
 
 This repository contains no source code, patches, documents or compiled files of
 the projects it checks. Some of its Lean files and scripts reproduce short formal
@@ -16,9 +16,23 @@ listed in README.md, section "Third-party material".
   field" / Copyright 2026 Anthropic, PBC / This product is licensed under the
   Apache License, Version 2.0 (see LICENSE)."
 
+- anthropics/formal-math, commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b
+  (isp-hilbert-spaces). No text of it is reproduced: the own files refer only
+  to the names of its declarations (Statement.OnL2, Statement.ISP,
+  Statement.HilbertSpaceForm, Solution.*), and isp-anthropic-6bb031d/original/
+  src.sha256 lists the hashes of its files. The logs quote module names, theorem
+  types as printed by Lean, and compiler output.
+  From its NOTICE: "isp-hilbert-spaces: a Lean 4 formalization of "A
+  counterexample to the invariant subspace problem on l^2" / Copyright 2026
+  Anthropic, PBC / This product is licensed under the Apache License, Version
+  2.0 (see LICENSE)."
+
 - google-deepmind/formal-conjectures, commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53
   (FormalConjectures/ErdosProblems/535.lean). Copyright 2026 The Formal
   Conjectures Authors.
+  (FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, in
+  isp-anthropic-6bb031d/port-187775/lean/LtsIsp.lean, NegDim.lean and
+  NegFix.lean). Copyright 2025 The Formal Conjectures Authors.
 
 - lefttosolve2/open-math-agents (Left to Solve, https://lefttosolve.com)
   (statements/wp-sunflower-conjecture.lean @ 0733c3527f3d65c19269f443a0987b6972482c3b;

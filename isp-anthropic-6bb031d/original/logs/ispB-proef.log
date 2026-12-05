@@ -1,0 +1,454 @@
+
+=== [2026-12-05T09:25:32Z] 0 omgeving (proef)
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max: 51539607552
+memory.max=51539607552 memory.peak=15403290624 memory.current=6383058944 oom_kill=0
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  260G  86% /work
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.4G  98% /buildq
+bron van /work: /dev/nvme1n1
+vrij op /work: 260 GB (minimum 40)
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-05T09:25:32Z] P1 hashes vooraf (volledig)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 1a0de5210ec0c2a51a7ee6832887db26c81b7fa0148aea10f4729f95a45090ca  /work/kc-sunflower-3344da5/z0/logs/snap-na.sha256
+snapshot na Z0: ongewijzigd (133653 bestanden)
+ok: 2b77251e0e4b3905bfd15d39924d169e7dc735d02ee804f8b479c9b04086e7cb  /work/kc-sunflower-3344da5/e535-r2/na3.sha256
+snapshot e535-r2/na3: ongewijzigd (133646 bestanden)
+ok: 59abc2703eb840469e4ec8b1c211543b54660da26783c4a7c03c297475e38a15  /work/kc-sunflower-3344da5/mo374016-r3-na.sha256
+snapshot mo374016-r3-na: ongewijzigd (133643 bestanden)
+ok: 20c72ef2dd05ffe90f26d115873cf77f69a2352de5c24c2ee4ca8c7b0ee20f13  /work/kc-sunflower-3344da5/n374016/logs/snap-na.sha256
+snapshot n374016/snap-na: ongewijzigd (133676 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+(werkmap_check 194 s)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib .git/HEAD: d13f23b723b8a846827a245b89c10fc7d3f11612
+--- vertrouwde pakketten (HEAD) tegenover lake-manifest.json van Anthropic:
+  Cli                e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+  LeanSearchClient   ddf04cf3949fa556442341e87d47f9f6e6074707
+  Qq                 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+  aesop              355695d523e41d0554926416cba2a2b3544fbbc9
+  batteries          f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+  importGraph        e928b72544873815af278d38681b31c0293588e3
+  mathlib            d13f23b723b8a846827a245b89c10fc7d3f11612
+  plausible          118aa17ee84656b8bd727fef7c458ee8c833385c
+  proofwidgets       106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+21c447d52987ea343e1189c1463139fa0a7b021685c3bd4468ad65a9b71955bc  own/IspBLink.lean
+4547406a9a1d8d773761b084da39bc20a215248497c4b0ce934cf3a04d205184  own/IspBStmt.lean
+3fa004a721be9d026894d9eb0429c5df5461a97971eeb9a5c028c25ce93cadd7  own/NegB.lean
+f8bb76f18a8299ce5d178202e06a245550508b01ecdb9b88045ded0b8c0f4147  own/NegType.lean
+b08bb620a7f16dbdcf805912ed3d935c0a6953543ba989fadc9773ddb062b641  own/RookAx.lean
+f369a2fefe0bbf64d3f950d93e14e6842095355de420c250e8e786661b0ad4c1  own/RookSorry0.lean
+732152ace28d8f0bf181feb94b1f6ab0560229eb047fb2ff4bcf532cd5e212d5  own/RookSorry1.lean
+ed6114a7dc90e81454b6235a107d2918a146493a67a43823e35b8c67cb4e2cb9  own/RookStyle.lean
+c449288bb54e860308493bbab375e85d40daa98c253a1a64ab5bcd15aa445f6a  own/RookWarn.lean
+2dd3b3dbcfa78cf2610b8186ebe6ad99203c3a0470e2d7806f52614ca28939c4  own/SorryDeps.lean
+5d6b2f06737114998b31345275967b43a550dbf31b3d27e4a086b1b722ff8442  own/TypeEq.lean
+72c2591d51579073a7b1e568ff31bbafadb1370fbe805793bb7299f73c47cfc0  src.sha256
+9ca1079da1eb805f0cdf26d0de3f2320e28e2d1cb2dfaf3afad0178aafbabc7b  src/.gitignore
+33d9e8ed15a5efa325147a9e8e42d66c3a18e37467851bf54d25232b8bcfb4fb  src/Challenge.lean
+0f3e569a794b9c6c07934d9a58c06b04d78c3181ae728afc7fb80446bd601ac4  src/DEVIATIONS.md
+c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4  src/LICENSE
+f548158564ce6cf3af54d6c1b3bd5dda901bb1686811abb3e2239a231422cdff  src/Minimal.lean
+4718d5731c226d5806a270ff4144b1a9ebe526d0b2de45061c8592484444d317  src/Minimal/Blocks.lean
+8f7e024f2d14828fcdc47376ddd6cf3c64888f4f4b8c3e6e7783b13b9556811e  src/Minimal/Construction.lean
+df7ee47daff1a10e6be8b50ec28f06133a464c01ac7097805134e744574034e6  src/Minimal/Lemma1.lean
+505429681056cff84a10e46f0d1c32a1accdcfead535aa8e25c19aa8c0badf20  src/Minimal/Lemma2.lean
+580c5465b2119d84ed516d9ef01ba95f03702dd357487caf2600f8fbec6da701  src/Minimal/Lemma2Reach.lean
+d02925390df4c260f14a912a5a9d8fd309fef71049fcd00cb0895c35e0c8bbba  src/Minimal/Lemma2Setup.lean
+a275b5ce0375ab9aaa823bdf7c69586a3d856381dccc964c356d4dea8ba2001c  src/Minimal/Lemma2Split.lean
+9bd815b04d3e49fd33393657f34992c2ce0f746cc51189437646ba485ee12004  src/Minimal/Limit.lean
+0778f5ff33de41d7c912e32d749d4b3d3caf87695559928d0c4864d25d4e655d  src/Minimal/Main.lean
+d51c5a64c27a928af443dbe4b0b999bf70436046f70275e1f08ebbc22a117a33  src/Minimal/Slots.lean
+4f319a3d7d1c7b02cbd1a97f6f4205a98e07838938ea15b05be18e55defb4600  src/Minimal/Tower.lean
+331d6c7101387041162f4860054790e32d8968c679fbedaaa4e7f655debd68ad  src/NOTICE
+1a16b9dbc77494ffd82272ee3e8b3e42f162a0c86c074621e099fbd103b9cbbd  src/README.md
+b8e734951c9376337f3f45f4f8915156eaaa0abd9423c7206e52a2574f367674  src/Solution.lean
+d605c443484b76988378ffee38e144337673365b63bb1a11206dc29880e6bb11  src/Statement.lean
+369d377bfb592c68c87fdddfa9c09d0da902618c3b048446528774f578ced62b  src/comparator.json
+9cffea8c003e66317e360bd26f2ed0dda226720079bac20469fb4be3255031aa  src/lake-manifest.json
+91b8ffe4317e41e71e5a76b86e00c0efa1f35820a1d8657e320ca6fdc5163dba  src/lakefile.toml
+d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b  src/lean-toolchain
+68309d3639d304c17cf2cd2f089fad299250f39ec47640c0ddeaa39bf6c626c1  src/paper.tex
+77cf66170be616eb667317b0cf35d71652bfd72da070c1730037aa9bf21fcfa3  src/scripts/PrintAxioms.lean
+7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  trustcheck.py
+  manifest mathlib            d13f23b723b8a846827a245b89c10fc7d3f11612  vertrouwd d13f23b723b8a846827a245b89c10fc7d3f11612  ok
+  manifest plausible          118aa17ee84656b8bd727fef7c458ee8c833385c  vertrouwd 118aa17ee84656b8bd727fef7c458ee8c833385c  ok
+  manifest LeanSearchClient   ddf04cf3949fa556442341e87d47f9f6e6074707  vertrouwd ddf04cf3949fa556442341e87d47f9f6e6074707  ok
+  manifest importGraph        e928b72544873815af278d38681b31c0293588e3  vertrouwd e928b72544873815af278d38681b31c0293588e3  ok
+  manifest proofwidgets       106ff4fafc74ef4ac99d81dbf3ab399118f497a5  vertrouwd 106ff4fafc74ef4ac99d81dbf3ab399118f497a5  ok
+  manifest aesop              355695d523e41d0554926416cba2a2b3544fbbc9  vertrouwd 355695d523e41d0554926416cba2a2b3544fbbc9  ok
+  manifest Qq                 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259  vertrouwd 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259  ok
+  manifest batteries          f2effa3d803fda822b1f97b806c47cf2adfbcbc2  vertrouwd f2effa3d803fda822b1f97b806c47cf2adfbcbc2  ok
+  manifest Cli                e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204  vertrouwd e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204  ok
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/ispB/own/KernelAudit.lean
+ok: 2dd3b3dbcfa78cf2610b8186ebe6ad99203c3a0470e2d7806f52614ca28939c4  /work/ispB/own/SorryDeps.lean
+ok: 376ad34e0db81736f25a0fb6eb908625c3142a03cef0aff962e4c0f88d656bd9  /work/ispB/expscan.py
+ok: 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  /work/ispB/trustcheck.py
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+nanoda --help: nanoda_bin 0.4.33
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+bronnen in /work/ispB/src: 26 bestanden kloppen met src.sha256
+tekst 'sorry' in de bronnen: alleen in Challenge.lean (4 regels, waarvan 1 commentaar)
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+
+=== [2026-12-05T09:28:48Z] P2 Statement.lean en Challenge.lean van Anthropic (alleen Mathlib) compileren
+lean-Statement           exit 0        4493 ms  VmHWM   6827 MB  cgroup-piek  18936 MB (38% van memory.max)
+module Statement              exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+    Statement.olean sha256 bc5879673f8e58b61ae17a2dfbe2308254fe833a476a4314c502e514683a2f6a
+lean-Challenge           exit 0        4440 ms  VmHWM   6857 MB  cgroup-piek  18924 MB (38% van memory.max)
+module Challenge              exit 0   errors 0, sorry 3, waarschuwingen 3 (stijl 0, overig 0)
+    Challenge.olean sha256 5187e816418ff11b09a44beb302ce208a99069d88c94f8441da4b24f667524f3
+
+=== [2026-12-05T09:28:57Z] hashes (na-P2)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-P2): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-P2: 31 s)
+
+=== [2026-12-05T09:29:28Z] P3a sorry-telling (beide schrijfwijzen)
+lean-RookSorry1          exit 0         222 ms  VmHWM    490 MB  cgroup-piek  18264 MB (37% van memory.max)
+RookSorry1.lean:2:8: warning: declaration uses `sorry`
+RookSorry1: errors 0, sorry-waarschuwingen 1, waarschuwingen 1, waarvan stijllinter 0
+lean-RookSorry0          exit 0         225 ms  VmHWM    490 MB  cgroup-piek  18255 MB (37% van memory.max)
+RookSorry0: errors 0, sorry-waarschuwingen 0, waarschuwingen 0, waarvan stijllinter 0
+RookSorry1: 0 1 1 0 (verwacht 0 1 1 0); RookSorry0: 0 0 0 0 (verwacht 0 0 0 0)
+RookSorry1: errors 0, sorry-waarschuwingen 1, waarschuwingen 1, waarvan stijllinter 0
+STOP: RookSorry1: sorry
+msgs_ok RookSorry1 zonder toestemming: exit 70 (verwacht 70); oude schrijfwijze: sorry 1 (verwacht 1)
+schrijfwijze 4.34.1 (backticks) in Challenge: /work/ispB/logs/lean-Challenge.out:3
+schrijfwijze 4.34.1 (backticks) in Challenge: /work/ispB/logs/lean-Challenge.err:0
+
+=== [2026-12-05T09:29:29Z] P3b ax_ok (universum-achtervoegsel; geen axioma's; vreemd axioma)
+lean-RookAx              exit 0         232 ms  VmHWM    484 MB  cgroup-piek  18255 MB (37% van memory.max)
+'rookAxDrie' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'rookAxGeen' does not depend on any axioms
+'rookAxBad' depends on axioms: [rookAxVreemd]
+RookAx: errors 0, sorry-waarschuwingen 0, waarschuwingen 0, waarvan stijllinter 0
+'rookAxDrie' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'rookAxGeen' does not depend on any axioms
+'rookAxBad' depends on axioms: [rookAxVreemd]
+#print axioms rookAxDrie: [Classical.choice Quot.sound propext ] (universums weggelaten)
+#print axioms rookAxGeen: geen
+#print axioms rookAxBad: [rookAxVreemd ] (universums weggelaten)
+STOP: #print axioms rookAxBad: rookAxVreemd
+ax_ok: rookAxDrie 0 (verwacht 0), rookAxGeen 0 (verwacht 0), rookAxBad 65 (verwacht 65)
+
+=== [2026-12-05T09:29:29Z] P3c stijlcontrole (alleen stijlwaarschuwingen tellen)
+lean-RookStyle           exit 0        4132 ms  VmHWM   6826 MB  cgroup-piek  18806 MB (38% van memory.max)
+RookStyle.lean:8:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+RookStyle: errors 0, sorry-waarschuwingen 0, waarschuwingen 1, waarvan stijllinter 1
+RookWarn.lean:4:23: warning: `rookOud` has been deprecated: rooktest
+RookWarn: errors 0, sorry-waarschuwingen 0, waarschuwingen 1, waarvan stijllinter 0
+STOP: RookWarn: waarschuwing die niet van een stijllinter komt
+RookStyle: exit 0, telling 0 0 1 1 (verwacht 0 0 n n met n>=1), msgs_ok 0 (verwacht 0); RookWarn: exit 0, msgs_ok 70 (verwacht 70)
+
+=== [2026-12-05T09:29:33Z] P3d TypeEq (letterlijke typen) op Challenge (positief) en NegType (negatief)
+typeeq-challenge         exit 0        5201 ms  VmHWM   8253 MB  cgroup-piek  19293 MB (39% van memory.max)
+modules geïmporteerd: 10746
+TYPE Solution.onL2 thm levelParams=[] :: Statement.OnL2
+TYPE Solution.not_ISP thm levelParams=[] :: Not Statement.ISP
+TYPE Solution.hilbert_space_form thm levelParams=[] :: Statement.HilbertSpaceForm
+TYPE Statement.OnL2 def levelParams=[] :: Prop
+TYPE Statement.ISP def levelParams=[] :: Prop
+TYPE Statement.HilbertSpaceForm def levelParams=[] :: Prop
+IMPORTS Statement := [Init, Init, Mathlib]
+IMPORTS Challenge := [Init, Init, Statement]
+AANWEZIG Statement ja
+AANWEZIG Challenge ja
+AANWEZIG Solution nee
+AANWEZIG Minimal nee
+Challenge: de drie typen zijn letterlijk Statement.OnL2, Not Statement.ISP, Statement.HilbertSpaceForm; Statement importeert alleen Mathlib
+lean-NegType             exit 0        4187 ms  VmHWM   6810 MB  cgroup-piek  17996 MB (36% van memory.max)
+NegType.lean:8:8: warning: declaration uses `sorry`
+NegType.lean:10:8: warning: declaration uses `sorry`
+NegType.lean:12:8: warning: declaration uses `sorry`
+NegType: errors 0, sorry-waarschuwingen 3, waarschuwingen 3, waarvan stijllinter 0
+typeeq-negtype           exit 0        5038 ms  VmHWM   8252 MB  cgroup-piek  19300 MB (39% van memory.max)
+modules geïmporteerd: 10746
+TYPE Solution.onL2 thm levelParams=[] :: Or Statement.OnL2 False
+TYPE Solution.not_ISP thm levelParams=[] :: Statement.ISP -> False
+TYPE Solution.hilbert_space_form thm levelParams=[] :: And Statement.HilbertSpaceForm True
+NegType: typevergelijking keurt af, zoals verwacht
+
+=== [2026-12-05T09:29:48Z] P3e SorryDeps v2 op Challenge (positief: precies de drie challenge-stellingen) en Statement (negatief: geen)
+sorrydeps-challenge      exit 0       61915 ms  VmHWM   9238 MB  cgroup-piek  19355 MB (39% van memory.max)
+modules geïmporteerd: 10746
+VOORTGANG 2557715912 ms: import klaar
+VOORTGANG 2557716537 ms: namen en index klaar: 783125
+VOORTGANG 2557771161 ms: omgekeerde graaf klaar
+constanten in de omgeving: 783125
+VOORTGANG 2557771162 ms: afsluitingen van de wortels
+WORTEL Solution.onL2: afsluiting 18322 constanten
+WORTEL Solution.not_ISP: afsluiting 13932 constanten
+WORTEL Solution.hilbert_space_form: afsluiting 13932 constanten
+VOORTGANG 2557772388 ms: axioma sorryAx
+AFHANKELIJK sorryAx 3
+  DEP sorryAx Solution.hilbert_space_form Challenge thm direct
+  DEP sorryAx Solution.not_ISP Challenge thm direct
+  DEP sorryAx Solution.onL2 Challenge thm direct
+WORTEL Solution.onL2: afhankelijk van sorryAx in de afsluiting: [Solution.onL2]
+WORTEL Solution.not_ISP: afhankelijk van sorryAx in de afsluiting: [Solution.not_ISP]
+WORTEL Solution.hilbert_space_form: afhankelijk van sorryAx in de afsluiting: [Solution.hilbert_space_form]
+VOORTGANG 2557772389 ms: axioma Lean.ofReduceBool
+AFHANKELIJK Lean.ofReduceBool 0
+WORTEL Solution.onL2: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+WORTEL Solution.not_ISP: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+WORTEL Solution.hilbert_space_form: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+VOORTGANG 2557772389 ms: axioma Lean.ofReduceNat
+AFHANKELIJK Lean.ofReduceNat 0
+WORTEL Solution.onL2: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+WORTEL Solution.not_ISP: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+WORTEL Solution.hilbert_space_form: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+VOORTGANG 2557772389 ms: axioma Lean.trustCompiler
+AFHANKELIJK Lean.trustCompiler 4
+WORTEL Solution.onL2: afhankelijk van Lean.trustCompiler in de afsluiting: []
+WORTEL Solution.not_ISP: afhankelijk van Lean.trustCompiler in de afsluiting: []
+WORTEL Solution.hilbert_space_form: afhankelijk van Lean.trustCompiler in de afsluiting: []
+VOORTGANG 2557772493 ms: klaar
+sorryAx-afhankelijk: [Solution.hilbert_space_form|Challenge|thm|direct Solution.not_ISP|Challenge|thm|direct Solution.onL2|Challenge|thm|direct ]
+trustCompiler-gebruikers: Lean.ofReduceBool Lean.ofReduceNat Lean.reduceBool Lean.reduceNat 
+sorrydeps-statement      exit 0       61412 ms  VmHWM   9242 MB  cgroup-piek  18658 MB (37% van memory.max)
+modules geïmporteerd: 10745
+VOORTGANG 2557777870 ms: import klaar
+VOORTGANG 2557778444 ms: namen en index klaar: 783122
+VOORTGANG 2557832598 ms: omgekeerde graaf klaar
+constanten in de omgeving: 783122
+VOORTGANG 2557832599 ms: afsluitingen van de wortels
+WORTEL Statement.OnL2: afsluiting 18320 constanten
+WORTEL Statement.ISP: afsluiting 13930 constanten
+WORTEL Statement.HilbertSpaceForm: afsluiting 13930 constanten
+VOORTGANG 2557833832 ms: axioma sorryAx
+AFHANKELIJK sorryAx 0
+WORTEL Statement.OnL2: afhankelijk van sorryAx in de afsluiting: []
+WORTEL Statement.ISP: afhankelijk van sorryAx in de afsluiting: []
+WORTEL Statement.HilbertSpaceForm: afhankelijk van sorryAx in de afsluiting: []
+VOORTGANG 2557833833 ms: axioma Lean.ofReduceBool
+AFHANKELIJK Lean.ofReduceBool 0
+WORTEL Statement.OnL2: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+WORTEL Statement.ISP: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+WORTEL Statement.HilbertSpaceForm: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+VOORTGANG 2557833833 ms: axioma Lean.ofReduceNat
+AFHANKELIJK Lean.ofReduceNat 0
+WORTEL Statement.OnL2: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+WORTEL Statement.ISP: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+WORTEL Statement.HilbertSpaceForm: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+VOORTGANG 2557833833 ms: axioma Lean.trustCompiler
+AFHANKELIJK Lean.trustCompiler 4
+WORTEL Statement.OnL2: afhankelijk van Lean.trustCompiler in de afsluiting: []
+WORTEL Statement.ISP: afhankelijk van Lean.trustCompiler in de afsluiting: []
+WORTEL Statement.HilbertSpaceForm: afhankelijk van Lean.trustCompiler in de afsluiting: []
+VOORTGANG 2557833940 ms: klaar
+SorryDeps: Challenge precies de drie, Statement nul, zoals verwacht
+
+=== [2026-12-05T09:31:51Z] hashes (na-P3)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-P3): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-P3: 31 s)
+
+=== [2026-12-05T09:32:22Z] P4a rooktest nanoda (indeling als spoor A)
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: succesregel, N=1
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: typechecker: src/tc.rs:1006:71:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 173 B, sha256 7bc56b58d0bf569316c80e8fbe43b86c415376b1a78328132673399ba60cf143)
+    | 
+    | thread 'thread_0' (270918) panicked at src/tc.rs:1006:71:
+    | assertion failed: self.def_eq(u, v)
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN                 2 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: nanoda weigert (exit 2): Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (1 regels, 99 B, sha256 a4d8bad000ea5ed8b5c7573e42e743a56208ff66789c216e28cfaddddd9553ee)
+    | Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: exit 101 zonder herkende typecheckermelding (thread 'main' (271019) panicked at src/parser.rs:869:17:)
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 202 B, sha256 a70db620bf531147773d814af1b2c3684042a7e5ca490c742899a63cd95d36f5)
+    | 
+    | thread 'main' (271019) panicked at src/parser.rs:869:17:
+    | assertion failed: self.declars.insert(name, definition).is_none()
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+/buildq/files/ispB/ispB.sh: line 85: 271053 Killed                  "$@" > "$out" 2> "$err"
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD              1059 ms  VmHWM      2 MB  cgroup-piek  15924 MB (32%)  ok
+    reden: tijdslimiet bereikt
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+/buildq/files/ispB/ispB.sh: line 85: 271151 Killed                  "$@" > "$out" 2> "$err"
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: signaal 9
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+smoke-memory           VERVALLEN: geheugen op = SIGKILL -> GEWEIGERD, pad getest met smoke-signal
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                      3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  info
+    reden: succesregel, N=1
+    --- stdout (3 regels, 67 B, sha256 2007fdbe7e47335ccb24aef466493370570c07c7cc4ab87f97d53c0fcf219e8d)
+    | axiom «Quot.sound» : Prop
+    | 
+    | Checked 1 declarations with no errors
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    expscan op spoof94: exit 3, zoals verwacht
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      2 MB  cgroup-piek      0 MB (0%)  ok
+    reden: typechecker: src/tc.rs:535:21:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 152 B, sha256 2887c9f3119ebeab47bb00e6f5cfc8dc564548a02d22954ab4020ac9a7f11c66)
+    | 
+    | thread 'thread_0' (271224) panicked at src/tc.rs:535:21:
+    | infer_proj prop
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+smoke-skip-unused      exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: succesregel met overgeslagen [sorryAx], N=0
+    --- stdout (1 regels, 92 B, sha256 3b2da93054e500e53044df731f434ec321ae40aa0d4888a1f6f1b791047be5aa)
+    | Checked 0 declarations with no errors, skipping exported but unpermitted axioms ["sorryAx"]
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+
+=== [2026-12-05T09:32:24Z] P4b echte positieve export: de drie formuleringen uit Statement (alleen Mathlib)
+export-stmt              exit 0        6476 ms  VmHWM   6601 MB  cgroup-piek  16731 MB (34% van memory.max)
+stmt.ndjson: 80341858 B, 1507072 regels, sha256 97a3c87e6b5ee843b9cd3450c746f351600b18509fd1f409c5b026a64f013f13
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+
+bestand: /work/ispB/exp/stmt.ndjson
+regels: 1507072; namen: 102714; const-expressies: 34290
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "5045d0056413266e57c625dcd7c365b10e377c52", "version": "4.34.1"}}
+records: axiom=3, def=4565, thm=12403, opaque=16, quot=4, inductive=577
+inductive-records bevatten: types=577, ctors=653, recs=579
+NANODA_VERWACHT 18800
+unieke declaratienamen: 18800; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+declaraties met een punt binnen een naamcomponent (#94-constructie): 0, waarvan axioma's: 0
+vereist Statement.OnL2: def
+vereist Statement.ISP: def
+vereist Statement.HilbertSpaceForm: def
+UITSLAG: in orde
+real-statement         exit 0   GEACCEPTEERD verwacht GEACCEPTEERD           1259 ms  VmHWM    122 MB  cgroup-piek  16121 MB (32%)  ok
+    reden: succesregel, N=18800
+    telling: nanoda 18800 = expscan 18800
+
+=== [2026-12-05T09:32:32Z] P4c echte negatieve export: de drie challenge-stellingen (sorry van Anthropic)
+export-challenge         exit 0        6433 ms  VmHWM   6603 MB  cgroup-piek  16808 MB (34% van memory.max)
+challenge.ndjson: 80348088 B, 1507198 regels, sha256 eafb6301c0aac60ff0f2223592c5fe6c2f4c93b215847c8cf28cd0050a40ccf9
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+
+naam sorryAx in de export: 1 keer
+NANODA_VERWACHT 18804
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+axioma ('sorryAx',): NIET TOEGESTAAN
+UITSLAG: niet-toegestane axioma's ["('sorryAx',)"]
+neg-challenge-hard     exit 1   AFGEWEZEN    verwacht AFGEWEZEN               751 ms  VmHWM     74 MB  cgroup-piek  16028 MB (32%)  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+neg-challenge-skip     exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD      1243 ms  VmHWM    123 MB  cgroup-piek  16077 MB (32%)  ok
+    reden: typechecker: src/tc.rs:238:17:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (10 regels, 560 B, sha256 0e33fb6abe233d05a3cc16eae4175c885db438a04d51c074adfdb031e92c767a)
+    | 
+    | thread 'thread_7' (272572) panicked at src/tc.rs:238:17:
+    | infer_const: declaration Solution.onL2 depends on sorryAx which was not found in the environment
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+    | 
+    | thread 'thread_3' (272568) panicked at src/tc.rs:238:17:
+    | infer_const: declaration Solution.not_ISP depends on sorryAx which was not found in the environment
+    | 
+    | thread 'thread_5' (272570) panicked at src/tc.rs:238:17:
+    | infer_const: declaration Solution.hilbert_space_form depends on sorryAx which was not found in the environment
+vastgelegd: 6 .olean-bestanden, lijst-sha256 bc82314a966b648ec05fd53c3d007ef40f7c8b2aef45f812d92d51d9d2e5544d
+
+=== [2026-12-05T09:32:42Z] hashes (na-P4)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/ispB/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42  /buildq/files/ispB/SUMS
+invoer: 39 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 6 .olean-bestanden onder /work/ispB/olean ongewijzigd
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-P4): gelijk aan de referentie (pad, soort, grootte, mtime)
+(hashes na-P4: 31 s)
+
+=== [2026-12-05T09:33:13Z] samenvatting proef
+lean-Statement           exit 0        4493 ms  VmHWM   6827 MB  cgroup-piek  18936 MB (38% van memory.max)
+module Statement              exit 0   errors 0, sorry 0, waarschuwingen 0 (stijl 0, overig 0)
+lean-Challenge           exit 0        4440 ms  VmHWM   6857 MB  cgroup-piek  18924 MB (38% van memory.max)
+module Challenge              exit 0   errors 0, sorry 3, waarschuwingen 3 (stijl 0, overig 0)
+lean-RookSorry1          exit 0         222 ms  VmHWM    490 MB  cgroup-piek  18264 MB (37% van memory.max)
+lean-RookSorry0          exit 0         225 ms  VmHWM    490 MB  cgroup-piek  18255 MB (37% van memory.max)
+lean-RookAx              exit 0         232 ms  VmHWM    484 MB  cgroup-piek  18255 MB (37% van memory.max)
+lean-RookStyle           exit 0        4132 ms  VmHWM   6826 MB  cgroup-piek  18806 MB (38% van memory.max)
+typeeq-challenge         exit 0        5201 ms  VmHWM   8253 MB  cgroup-piek  19293 MB (39% van memory.max)
+lean-NegType             exit 0        4187 ms  VmHWM   6810 MB  cgroup-piek  17996 MB (36% van memory.max)
+typeeq-negtype           exit 0        5038 ms  VmHWM   8252 MB  cgroup-piek  19300 MB (39% van memory.max)
+sorrydeps-challenge      exit 0       61915 ms  VmHWM   9238 MB  cgroup-piek  19355 MB (39% van memory.max)
+sorrydeps-statement      exit 0       61412 ms  VmHWM   9242 MB  cgroup-piek  18658 MB (37% van memory.max)
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN                 2 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD              1059 ms  VmHWM      2 MB  cgroup-piek  15924 MB (32%)  ok
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                      3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  info
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      2 MB  cgroup-piek      0 MB (0%)  ok
+smoke-skip-unused      exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+export-stmt              exit 0        6476 ms  VmHWM   6601 MB  cgroup-piek  16731 MB (34% van memory.max)
+real-statement         exit 0   GEACCEPTEERD verwacht GEACCEPTEERD           1259 ms  VmHWM    122 MB  cgroup-piek  16121 MB (32%)  ok
+export-challenge         exit 0        6433 ms  VmHWM   6603 MB  cgroup-piek  16808 MB (34% van memory.max)
+neg-challenge-hard     exit 1   AFGEWEZEN    verwacht AFGEWEZEN               751 ms  VmHWM     74 MB  cgroup-piek  16028 MB (32%)  ok
+neg-challenge-skip     exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD      1243 ms  VmHWM    123 MB  cgroup-piek  16077 MB (32%)  ok
+
+=== [2026-12-05T09:33:13Z] PROEF KLAAR: alles zoals verwacht
+
+=== [2026-12-05T09:33:13Z] einde proef (exit 0)
+memory.max=51539607552 memory.peak=20295770112 memory.current=16754630656 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  260G  86% /work
+240M	/work/ispB

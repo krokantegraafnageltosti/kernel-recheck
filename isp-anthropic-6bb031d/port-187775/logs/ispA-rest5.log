@@ -1,0 +1,361 @@
+verzoek ispA-rest5 2026-12-05T08:34:20Z
+Script sha256 8dc6be2534a48a83069ee54015ee89265c1e5de90f86738af228b2a96d5e9099
+
+=== [2026-12-05T08:34:20Z] 0 omgeving (rest)
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=18227585024 memory.current=12598898688 oom_kill=0
+glibc: ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+Python 3.11.2
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  266G  85% /scratch
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.4G  98% /checkq
+nanoda-bron: /scratch/kchk-full/bin/nanoda_bin
+nanoda --help: nanoda_bin 0.4.33
+Lean-toolchain FC: leanprover/lean4:v4.33.1
+manifest mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+manifest plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+manifest LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+manifest importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+manifest proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+manifest aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+manifest Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+manifest batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+manifest Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+lean in PATH (gebruikt door tools/check.sh): /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean -> /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean
+eigen toolchain: /checkq/files/vpvnp/lean-4.33.1-linux/bin/lean e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550; leanchecker 84bc3e7cd6efa5bfecd1e7c37571fed9428fb2b3e16da0ddf62f2163573486d0
+
+=== [2026-12-05T08:34:20Z] hashes (voor)
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten in 18 s
+ok: 10 bestanden onder /checkq/files/kchk3 kloppen met kchk3.sha256
+ok: 12 bestanden onder /checkq/files/ispA kloppen met SUMS
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /checkq/files/ispA/IspPort.lean
+ok: d0bd49d69338850165bdc0173f12c702488a7680271148bf8f23d2702c6a2460  /work/open-math-agents/.oma/formal-conjectures/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /checkq/files/vpvnp/own/KernelAudit.lean
+ok: 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  /checkq/files/kchk4/trustcheck.py
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /scratch/ispA/bin/nanoda_bin
+ok: 805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+ok: ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+ok: d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+FC .git/HEAD: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+ok: 04b122c1d09b6aceaa2e8b559d7e24254327f03a28b18f12190dc179575443b8  /scratch/ispA/olean/IspPort.olean
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /scratch/ispA/src/IspPort.lean
+ok: eigen .olean-bestanden (4) ongewijzigd
+FC-snapshot: 46377 bestanden, lijst-sha256 a66e54947d9fd0cb914b4773e1d054045a140228f3b9e86953ab9cbc918989c2
+FC-vergelijking: gewijzigd 0, verdwenen 0, nieuw 0
+b4dab97bd88e21078f9a9cf36284b1c2aa4f9cb6d28220175a22c6e293302fad  IspStmt.lean
+7670457095bb0e8880a8f6e139c005d2d6d9011fe3d968897ba062a002d628ab  IspLink.lean
+8378014914d93e72709b92bdf694b07616040d0baf596e24d23bba7b8ae3ce8d  NegIsp.lean
+b0abb0ef2dcdb00a6f133e5ad2a346e326b96c638b698b7cc0c5fb290b964008  LtsIsp.lean
+c69ccee2f2c80492d95b4d55b3ae1c6e1e972d4997e42c68493feb43e63ecf95  IspEq.lean
+a27201e33f3dfbcfccb4d9dd1da0f0831497085099735169203f03c94f1c775e  NegDim.lean
+c8e2418a390141efa17c0ed234b2bba97460449e3a267eddcac310d4714b9f18  NegFix.lean
+80bf7bd40aa43bccb656d8315ada1c526cecc89879f6f8bde15067d1c0157981  IspUniv.lean
+
+=== [2026-12-05T08:34:52Z] R0 hashes van de uitvoer van stap 1-4 (vast in dit script, uit ispA-main3.log)
+ok: 04b122c1d09b6aceaa2e8b559d7e24254327f03a28b18f12190dc179575443b8  /scratch/ispA/olean/IspPort.olean
+ok: 7b37bdc4e6b32a847394ecd46136f246a56d37027b96542a7d6245ca5570e763  /scratch/ispA/olean/IspStmt.olean
+ok: 8d9ad77ccf62ee4d7a16765d651960b9a58dc9081f28c8b78af424b6a747fbb7  /scratch/ispA/olean/IspLink.olean
+ok: cf0ccbd7d484477c159057ed8bc5543b6ecf65cf146d4afff4670b917b647522  /scratch/ispA/olean/NegIsp.olean
+ok: 9581beec1ae66ed75bc350a5a115f2f8485836b5f8fb58452c0a3e8acb0d2a03  /scratch/ispA/exp/link.ndjson
+ok: 1edd7f6d9918d55ab40c145659de1846ee914125d4f25d148a0e2241b78885aa  /scratch/ispA/exp/negisp.ndjson
+ok: a66e54947d9fd0cb914b4773e1d054045a140228f3b9e86953ab9cbc918989c2  /scratch/ispA/state/fc-ref.sha256
+2dd3b3dbcfa78cf2610b8186ebe6ad99203c3a0470e2d7806f52614ca28939c4  SorryDeps.lean
+f369a2fefe0bbf64d3f950d93e14e6842095355de420c250e8e786661b0ad4c1  RookSorry0.lean
+732152ace28d8f0bf181feb94b1f6ab0560229eb047fb2ff4bcf532cd5e212d5  RookSorry1.lean
+
+=== [2026-12-05T08:34:54Z] R1 rooktest sorry-telling: RookSorry1 (precies één sorry) en RookSorry0 (geen), plus de oude schrijfwijze
+lean-RookSorry1          exit 0         230 ms  VmHWM    489 MB  cgroup-piek  12082 MB (29% van memory.max)
+RookSorry1.lean:2:8: warning: declaration uses `sorry`
+RookSorry1: exit 0, errors 0, sorry 1, waarschuwingen 1, stijl 0 (verwacht 0, 0, 1, 1, 0)
+lean-RookSorry0          exit 0         226 ms  VmHWM    489 MB  cgroup-piek  12082 MB (29% van memory.max)
+RookSorry0: exit 0, errors 0, sorry 0, waarschuwingen 0, stijl 0 (verwacht 0, 0, 0, 0, 0)
+RookSorry1: errors 0, sorry-waarschuwingen 1, waarschuwingen 1, waarvan stijllinter 0
+STOP: RookSorry1: sorry
+msgs_ok RookSorry1 zonder toestemming: exit 70 (verwacht 70)
+RookSorry1: errors 0, sorry-waarschuwingen 1, waarschuwingen 1, waarvan stijllinter 0
+msgs_ok RookSorry1 sorry-toegestaan: exit 0 (verwacht 0)
+RookSorry0: errors 0, sorry-waarschuwingen 0, waarschuwingen 0, waarvan stijllinter 0
+msgs_ok RookSorry0: exit 0 (verwacht 0)
+oude schrijfwijze 'sorry': sorry 1 (verwacht 1)
+rooktest sorry-telling: zoals verwacht
+
+=== [2026-12-05T08:34:55Z] M6 leesbare formulering: LtsIsp (alleen Mathlib) <-> echte bordstelling
+imports LtsIsp.lean: Mathlib 
+--- tekstvergelijking: regels 31-51 van het echte bestand tegen LtsIsp (variable … sorry)
+diff exit 1
+16a17
+> @[category research open, AMS 47]
+lean-LtsIsp              exit 0        4228 ms  VmHWM   6702 MB  cgroup-piek  12677 MB (30% van memory.max)
+LtsIsp.lean:30:8: warning: declaration uses `sorry`
+LtsIsp: errors 0, sorry-waarschuwingen 1, waarschuwingen 1, waarvan stijllinter 0
+lean-IspEq               exit 0        4250 ms  VmHWM   7028 MB  cgroup-piek  12716 MB (31% van memory.max)
+'IspEq.eq_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms IspEq.eq_main: [Classical.choice Quot.sound propext ] (universums weggelaten)
+IspEq: errors 0, sorry-waarschuwingen 0, waarschuwingen 0, waarvan stijllinter 0
+--- negatieve controle NegDim: >     [CompleteSpace H] (hdim : 3 ≤ Module.rank ℂ H) (T : H →L[ℂ] H) :
+lean-NegDim-LtsIsp       exit 0        4093 ms  VmHWM   6713 MB  cgroup-piek  12679 MB (30% van memory.max)
+lean-NegDim-IspEq        exit 1        4169 ms  VmHWM   7040 MB  cgroup-piek  12711 MB (31% van memory.max)
+/scratch/ispA/neg-NegDim/own/IspEq.lean:19:20: error: Application type mismatch: The argument
+  hdim
+has type
+  3 ≤ Module.rank ℂ H✝
+but is expected to have type
+  2 ≤ Module.rank ℂ H✝
+in the application
+  h hdim
+/scratch/ispA/neg-NegDim/own/IspEq.lean:22:20: error: Application type mismatch: The argument
+  hdim
+has type
+  2 ≤ Module.rank ℂ H✝
+but is expected to have type
+  3 ≤ Module.rank ℂ H✝
+in the application
+  h hdim
+'IspEq.eq_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+NegDim: IspEq faalt, zoals verwacht
+--- negatieve controle NegFix: >   is_fixed : toSubspace.map T.toLinearMap ≥ toSubspace
+lean-NegFix-LtsIsp       exit 0        4121 ms  VmHWM   6705 MB  cgroup-piek  12688 MB (30% van memory.max)
+lean-NegFix-IspEq        exit 1        4309 ms  VmHWM   7040 MB  cgroup-piek  12706 MB (31% van memory.max)
+/scratch/ispA/neg-NegFix/own/IspEq.lean:20:59: error: Application type mismatch: The argument
+  c.is_fixed
+has type
+  Submodule.map (↑T) c.toSubspace ≤ c.toSubspace
+but is expected to have type
+  Submodule.map (↑T) c.toSubspace ≥ c.toSubspace
+in the application
+  { toSubspace := c.toSubspace, ne_bot := ⋯, ne_top := ⋯, is_closed := ⋯, is_fixed := ⋯ }
+/scratch/ispA/neg-NegFix/own/IspEq.lean:23:59: error: Application type mismatch: The argument
+  c.is_fixed
+has type
+  Submodule.map (↑T) c.toSubspace ≥ c.toSubspace
+but is expected to have type
+  Submodule.map (↑T) c.toSubspace ≤ c.toSubspace
+in the application
+  { toSubspace := c.toSubspace, ne_bot := ⋯, ne_top := ⋯, is_closed := ⋯, is_fixed := ⋯ }
+'IspEq.eq_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+NegFix: IspEq faalt, zoals verwacht
+
+=== [2026-12-05T08:35:20Z] hashes (na-M6)
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 10 bestanden onder /checkq/files/kchk3 kloppen met kchk3.sha256
+ok: 12 bestanden onder /checkq/files/ispA kloppen met SUMS
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /checkq/files/ispA/IspPort.lean
+ok: d0bd49d69338850165bdc0173f12c702488a7680271148bf8f23d2702c6a2460  /work/open-math-agents/.oma/formal-conjectures/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /checkq/files/vpvnp/own/KernelAudit.lean
+ok: 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  /checkq/files/kchk4/trustcheck.py
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /scratch/ispA/bin/nanoda_bin
+ok: 805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+ok: ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+ok: d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+FC .git/HEAD: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+ok: 04b122c1d09b6aceaa2e8b559d7e24254327f03a28b18f12190dc179575443b8  /scratch/ispA/olean/IspPort.olean
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /scratch/ispA/src/IspPort.lean
+ok: eigen .olean-bestanden (4) ongewijzigd
+FC-snapshot: 46377 bestanden, lijst-sha256 a66e54947d9fd0cb914b4773e1d054045a140228f3b9e86953ab9cbc918989c2
+FC-vergelijking: gewijzigd 0, verdwenen 0, nieuw 0
+
+=== [2026-12-05T08:35:34Z] M5a SorryDeps: welke constanten hangen af van sorryAx (constantentabel, zonder initializers)?
+sorrydeps                exit 0       70200 ms  VmHWM   9710 MB  cgroup-piek  14972 MB (36% van memory.max)
+modules geïmporteerd: 11298
+VOORTGANG 2554462699 ms: import klaar
+VOORTGANG 2554463311 ms: namen en index klaar: 800314
+VOORTGANG 2554518932 ms: omgekeerde graaf klaar
+constanten in de omgeving: 800314
+VOORTGANG 2554518932 ms: afsluitingen van de wortels
+WORTEL OMA.disproof: afsluiting 55612 constanten
+WORTEL IspLink.check: afsluiting 55615 constanten
+WORTEL IspLink.direct: afsluiting 55613 constanten
+VOORTGANG 2554526784 ms: axioma sorryAx
+AFHANKELIJK sorryAx 3
+  DEP sorryAx InvariantSubspaceProblem.Invariant_subspace_problem FormalConjectures.Wikipedia.InvariantSubspaceProblem thm direct
+  DEP sorryAx InvariantSubspaceProblem.Invariant_subspace_problem_l1 FormalConjectures.Wikipedia.InvariantSubspaceProblem thm direct
+  DEP sorryAx InvariantSubspaceProblem.Invariant_subspace_problem_normal_operator FormalConjectures.Wikipedia.InvariantSubspaceProblem thm direct
+WORTEL OMA.disproof: afhankelijk van sorryAx in de afsluiting: []
+WORTEL IspLink.check: afhankelijk van sorryAx in de afsluiting: []
+WORTEL IspLink.direct: afhankelijk van sorryAx in de afsluiting: []
+VOORTGANG 2554526785 ms: axioma Lean.ofReduceBool
+AFHANKELIJK Lean.ofReduceBool 0
+WORTEL OMA.disproof: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+WORTEL IspLink.check: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+WORTEL IspLink.direct: afhankelijk van Lean.ofReduceBool in de afsluiting: []
+VOORTGANG 2554526785 ms: axioma Lean.ofReduceNat
+AFHANKELIJK Lean.ofReduceNat 0
+WORTEL OMA.disproof: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+WORTEL IspLink.check: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+WORTEL IspLink.direct: afhankelijk van Lean.ofReduceNat in de afsluiting: []
+VOORTGANG 2554526785 ms: axioma Lean.trustCompiler
+AFHANKELIJK Lean.trustCompiler 4
+  DEP Lean.trustCompiler Lean.ofReduceBool Init.Core axiom indirect
+  DEP Lean.trustCompiler Lean.ofReduceNat Init.Core axiom indirect
+  DEP Lean.trustCompiler Lean.reduceBool Init.Core opaque direct
+  DEP Lean.trustCompiler Lean.reduceNat Init.Core opaque direct
+WORTEL OMA.disproof: afhankelijk van Lean.trustCompiler in de afsluiting: []
+WORTEL IspLink.check: afhankelijk van Lean.trustCompiler in de afsluiting: []
+WORTEL IspLink.direct: afhankelijk van Lean.trustCompiler in de afsluiting: []
+VOORTGANG 2554526909 ms: klaar
+afhankelijk van sorryAx: [InvariantSubspaceProblem.Invariant_subspace_problem InvariantSubspaceProblem.Invariant_subspace_problem_l1 InvariantSubspaceProblem.Invariant_subspace_problem_normal_operator]
+verwacht:                [InvariantSubspaceProblem.Invariant_subspace_problem InvariantSubspaceProblem.Invariant_subspace_problem_l1 InvariantSubspaceProblem.Invariant_subspace_problem_normal_operator]
+gebruikers van Lean.ofReduceBool: 0
+gebruikers van Lean.ofReduceNat: 0
+gebruikers van Lean.trustCompiler: 4
+SorryDeps: zoals verwacht (precies de drie skeletstellingen, geen in de afsluiting van OMA.disproof)
+
+=== [2026-12-05T08:36:44Z] M5 volledige export van de importsluiting van IspLink (lean4export zonder --)
+memory.max=42949672960 memory.peak=18227585024 memory.current=12612550656 oom_kill=0
+export-full              exit 0      317278 ms  VmHWM  14829 MB  cgroup-piek  26263 MB (64% van memory.max)
+-rw-r--r-- 1 node node 6164479760 Dec  5 08:42 /scratch/ispA/exp/full.ndjson
+a5d9647c85e29d3ce4dda3b2edcf35457eb99698c6c74322b4ad9e1fc9d696dd  /scratch/ispA/exp/full.ndjson
+regels: 109222540
+expscan-full             exit 3       52700 ms  VmHWM   1312 MB  cgroup-piek  19352 MB (47% van memory.max)
+bestand: /scratch/ispA/exp/full.ndjson
+regels: 109222540; namen: 4268162; const-expressies: 1409562
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6", "version": "4.33.1"}}
+records: axiom=7, def=191488, thm=509205, opaque=3234, quot=4, inductive=7238
+inductive-records bevatten: types=7271, ctors=10277, recs=7399
+NANODA_VERWACHT 728885
+unieke declaratienamen: 728885; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Lean', 'ofReduceBool'): NIET TOEGESTAAN
+axioma ('Lean', 'ofReduceNat'): NIET TOEGESTAAN
+axioma ('Lean', 'trustCompiler'): NIET TOEGESTAAN
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+axioma ('sorryAx',): NIET TOEGESTAAN
+declaraties met een punt binnen een naamcomponent (#94-constructie): 27, waarvan axioma's: 0
+  def ('Batteries', 'Tactic', 'tacticMatch_,,With.')
+  def ('Dioph', 'termD._')
+  def ('Lean', 'termMacro.trace[_]_')
+  def ('LibraryNote', 'no_index_around_OfNat.ofNat')
+  def ('Mathlib', 'Tactic', 'tacticSimp_intro_____..Only_')
+  def ('ProofWidgets', 'Jsx', 'proofWidgetsJsxAttr{..._}')
+  def ('ProofWidgets', 'Jsx', 'proofWidgetsJsxChild{..._}')
+  def ('Rat', 'term_/._')
+  def ('Std', 'term*...*')
+  def ('Std', 'term*...<_')
+  def ('Std', 'term*...=_')
+  def ('Std', 'term*..._')
+  def ('Std', 'term_...*')
+  def ('Std', 'term_...<_')
+  def ('Std', 'term_...=_')
+  def ('Std', 'term_..._')
+  def ('Std', 'term_<...*')
+  def ('Std', 'term_<...<_')
+  def ('Std', 'term_<...=_')
+  def ('Std', 'term_<..._')
+vereist IspLink.check: thm
+vereist IspLink.direct: thm
+vereist OMA.disproof: thm
+vereist IspStmt.Statement: def
+vereist InvariantSubspaceProblem.ClosedInvariantSubspace: inductive
+vereist InvariantSubspaceProblem.Invariant_subspace_problem: thm
+vereist InvariantSubspaceProblem.Invariant_subspace_problem_l1: thm
+vereist InvariantSubspaceProblem.Invariant_subspace_problem_normal_operator: thm
+link IspLink.check : IspStmt.Statement := OMA.disproof  -> ok (verwacht IspStmt.Statement := OMA.disproof)
+namespace IspLink: 2 declaraties (verwacht 2): ['IspLink.check', 'IspLink.direct']
+UITSLAG: niet-toegestane axioma's ["('Lean', 'ofReduceBool')", "('Lean', 'ofReduceNat')", "('Lean', 'trustCompiler')", "('sorryAx',)"]
+expscan NIET TOEGESTAAN: [Lean.ofReduceBool Lean.ofReduceNat Lean.trustCompiler sorryAx]
+trustcheck: Lean.trustCompiler levelParams=[] isUnsafe=False type=(('True',), [])
+trustcheck: type is True, in orde
+export: 728885 declaraties; constantentabel (SorryDeps): 800314; nanoda moet 728883 melden (2 overgeslagen)
+
+=== [2026-12-05T08:43:53Z] M5b controle van de nieuwe configuratie (sorryAx en trustCompiler toegelaten, ofReduce* overgeslagen)
+cfg-reject-type        exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: typechecker: src/tc.rs:1006:71:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 173 B, sha256 303e2dd500db654e5b764fc917f6542f84527ac5c00e74c7578c7cf0b7d40810)
+    | 
+    | thread 'thread_0' (526497) panicked at src/tc.rs:1006:71:
+    | assertion failed: self.def_eq(u, v)
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+cfg-info-negisp        exit 0   GEWEIGERD    verwacht INFO                    960 ms  VmHWM     89 MB  cgroup-piek  18155 MB (44%)  info
+    reden: exit 0 zonder de succesregel (laatste regel: Checked 15526 declarations with no errors)
+    --- stdout (9 regels, 316 B, sha256 2982c791f0b88f46e31ed00aec18e99554ef89f0cbb0a5d4261f84fc3d597906)
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | axiom sorryAx.{u} (α : Sort u) : Bool → α
+    | 
+    | Checked 15526 declarations with no errors
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+
+=== [2026-12-05T08:43:54Z] M5c nanoda op de volledige export
+full-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         193025 ms  VmHWM   7275 MB  cgroup-piek  25329 MB (61%)  ok
+    reden: succesregel met overgeslagen [Lean.ofReduceBool Lean.ofReduceNat], N=728883
+    --- stdout (11 regels, 434 B, sha256 7f35ef73df32907e5076d4804e70d1a00035bde524f84c8ffea2220223088389)
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | axiom sorryAx.{u} (α : Sort u) : Bool → α
+    | 
+    | axiom Lean.trustCompiler : True
+    | 
+    | Checked 728883 declarations with no errors, skipping exported but unpermitted axioms ["Lean.ofReduceBool", "Lean.ofReduceNat"]
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+oom_kill: 0 -> 0
+{ "export_file_path": "/scratch/ispA/exp/full.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound", "Lean.trustCompiler", "sorryAx"],
+  "unpermitted_axiom_hard_error": false, "nat_extension": true, "string_extension": true,
+  "num_threads": 8, "stack_size_bytes": 1073741824, "print_success_message": true,
+  "pp_to_stdout": true, "print_axioms": true }
+
+=== [2026-12-05T08:47:07Z] hashes (na)
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten in 19 s
+ok: 10 bestanden onder /checkq/files/kchk3 kloppen met kchk3.sha256
+ok: 12 bestanden onder /checkq/files/ispA kloppen met SUMS
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /checkq/files/ispA/IspPort.lean
+ok: d0bd49d69338850165bdc0173f12c702488a7680271148bf8f23d2702c6a2460  /work/open-math-agents/.oma/formal-conjectures/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /checkq/files/vpvnp/own/KernelAudit.lean
+ok: 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  /checkq/files/kchk4/trustcheck.py
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /scratch/ispA/bin/nanoda_bin
+ok: 805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+ok: ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+ok: d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+FC .git/HEAD: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+ok: 04b122c1d09b6aceaa2e8b559d7e24254327f03a28b18f12190dc179575443b8  /scratch/ispA/olean/IspPort.olean
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /scratch/ispA/src/IspPort.lean
+ok: eigen .olean-bestanden (4) ongewijzigd
+FC-snapshot: 46377 bestanden, lijst-sha256 a66e54947d9fd0cb914b4773e1d054045a140228f3b9e86953ab9cbc918989c2
+FC-vergelijking: gewijzigd 0, verdwenen 0, nieuw 0
+
+=== [2026-12-05T08:47:40Z] samenvatting rest
+lean-RookSorry1          exit 0         230 ms  VmHWM    489 MB  cgroup-piek  12082 MB (29% van memory.max)
+lean-RookSorry0          exit 0         226 ms  VmHWM    489 MB  cgroup-piek  12082 MB (29% van memory.max)
+lean-LtsIsp              exit 0        4228 ms  VmHWM   6702 MB  cgroup-piek  12677 MB (30% van memory.max)
+lean-IspEq               exit 0        4250 ms  VmHWM   7028 MB  cgroup-piek  12716 MB (31% van memory.max)
+lean-NegDim-LtsIsp       exit 0        4093 ms  VmHWM   6713 MB  cgroup-piek  12679 MB (30% van memory.max)
+lean-NegDim-IspEq        exit 1        4169 ms  VmHWM   7040 MB  cgroup-piek  12711 MB (31% van memory.max)
+lean-NegFix-LtsIsp       exit 0        4121 ms  VmHWM   6705 MB  cgroup-piek  12688 MB (30% van memory.max)
+lean-NegFix-IspEq        exit 1        4309 ms  VmHWM   7040 MB  cgroup-piek  12706 MB (31% van memory.max)
+sorrydeps                exit 0       70200 ms  VmHWM   9710 MB  cgroup-piek  14972 MB (36% van memory.max)
+export-full              exit 0      317278 ms  VmHWM  14829 MB  cgroup-piek  26263 MB (64% van memory.max)
+expscan-full             exit 3       52700 ms  VmHWM   1312 MB  cgroup-piek  19352 MB (47% van memory.max)
+cfg-reject-type        exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+cfg-info-negisp        exit 0   GEWEIGERD    verwacht INFO                    960 ms  VmHWM     89 MB  cgroup-piek  18155 MB (44%)  info
+full-8threads          exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         193025 ms  VmHWM   7275 MB  cgroup-piek  25329 MB (61%)  ok
+telling volledig: nanoda 728883; export 728885 - 2 = 728883
+
+=== [2026-12-05T08:47:40Z] KLAAR rest: alles zoals verwacht
+
+=== [2026-12-05T08:47:40Z] einde rest (exit 0)
+memory.max=42949672960 memory.peak=27539488768 memory.current=18953064448 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  260G  86% /scratch
+6.3G	/scratch/ispA

@@ -1,0 +1,71 @@
+verzoek ispA-main 2026-12-04T20:17:17Z
+Script sha256 e6c6f17fe37c8a5be9cab63bdbfff4f0e0580f9616b2723d780fd1c3db73aaf5
+
+=== [2026-12-04T20:17:17Z] 0 omgeving (main)
+uid=1000(node) gid=1000(node) groups=1000(node)
+Linux 7.2.15-zabbly+ x86_64
+cpu: 16
+memory.max=42949672960 memory.peak=18227585024 memory.current=12127637504 oom_kill=0
+glibc: ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+Python 3.11.2
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/nvme1n1                       1.8T  1.5T  266G  85% /scratch
+/dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.2G  98% /checkq
+nanoda-bron: /scratch/kchk-full/bin/nanoda_bin
+nanoda --help: nanoda_bin 0.4.33
+Lean-toolchain FC: leanprover/lean4:v4.33.1
+manifest mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+manifest plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+manifest LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+manifest importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+manifest proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+manifest aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+manifest Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+manifest batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+manifest Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+lean in PATH (gebruikt door tools/check.sh): /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean -> /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean
+eigen toolchain: /checkq/files/vpvnp/lean-4.33.1-linux/bin/lean e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550; leanchecker 84bc3e7cd6efa5bfecd1e7c37571fed9428fb2b3e16da0ddf62f2163573486d0
+
+=== [2026-12-04T20:17:17Z] hashes (voor)
+ok: 15008 bestanden onder /checkq/files/vpvnp/lean-4.33.1-linux kloppen met toolchain.sha256
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ok: 34770 bestanden onder /work/open-math-agents/.oma/formal-conjectures/.lake/packages kloppen met deps.sha256
+pakketten in 18 s
+ok: 10 bestanden onder /checkq/files/kchk3 kloppen met kchk3.sha256
+ok: 9 bestanden onder /checkq/files/ispA kloppen met SUMS
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /checkq/files/ispA/IspPort.lean
+ok: d0bd49d69338850165bdc0173f12c702488a7680271148bf8f23d2702c6a2460  /work/open-math-agents/.oma/formal-conjectures/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /checkq/files/vpvnp/own/KernelAudit.lean
+ok: 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d  /checkq/files/kchk4/trustcheck.py
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /scratch/ispA/bin/nanoda_bin
+ok: 805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /scratch/kchk-proef/lean4export/.lake/build/bin/lean4export
+ok: ff9767ce20f1472d15d3c0951b293ebf3a6f851b1211d705885ca0bd16594563  /scratch/kchk-proef/exp/bridge.ndjson
+ok: d76f8ac62856da6d7aa27a020f26855e689273dd78579e6538512fe3153b5da3  /scratch/kchk-proef/exp/neg.ndjson
+FC .git/HEAD: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+ok: 04b122c1d09b6aceaa2e8b559d7e24254327f03a28b18f12190dc179575443b8  /scratch/ispA/olean/IspPort.olean
+ok: d9b6de7d5553f21a667ee065ef1d0ac02ad6f4690c1f6661fc5801bff6287e3c  /scratch/ispA/src/IspPort.lean
+FC-snapshot: 46377 bestanden, lijst-sha256 a66e54947d9fd0cb914b4773e1d054045a140228f3b9e86953ab9cbc918989c2
+FC-vergelijking: gewijzigd 0, verdwenen 0, nieuw 0
+95d680afd2ede7d8f73a9b6d3b593f0c28968c5b63da1b2c892bf837647de404  IspStmt.lean
+935b32a82976d7273b8258e520027505d50572debf305cb6536f059da2fbd8c1  IspLink.lean
+1b1f6c3fad6ac129271f7db74f0ced53b84675e8d6c682274989555a323da482  NegIsp.lean
+f3df8743d1176ec8795c09c715de704fb7f3ab1c2ba22a210001cac8495299ff  LtsIsp.lean
+afee9f8b57e40e05a17a0c8479e90f6850a36ce1d4cd238d86238ffc39bf6eac  IspEq.lean
+7a5dc5a42f87becad9279cb55fd191a6c7f9c9c5f58fc9d2c80986ef23e2a299  NegDim.lean
+5e03ca5d7504ef7d9d2e3f473347ba591420fc8cb1e431fec0625e11223b2cba  NegFix.lean
+af5b608a49e4a095a3e6bcc4239e90936ef43715bdd78e5a9b2c7c373e8f86ee  IspUniv.lean
+
+=== [2026-12-04T20:17:49Z] M1 koppelmodule: IspStmt (echt FC-bestand), IspLink (port), NegIsp; universums
+lean-IspStmt             exit 0        4251 ms  VmHWM   7048 MB  cgroup-piek  12253 MB (29% van memory.max)
+IspStmt.lean:12:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+STOP: IspStmt: melding in de uitvoer
+
+=== [2026-12-04T20:17:53Z] einde main (exit 70)
+memory.max=42949672960 memory.peak=18227585024 memory.current=12133195776 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  266G  85% /scratch
+46M	/scratch/ispA

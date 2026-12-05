@@ -1,0 +1,72 @@
+Invariant subspace problem, track B (Anthropic's original, anthropics/formal-math 6bb031d, folder isp-hilbert-spaces):
+hashes of inputs and outputs that are not included here. Each value is followed by the log (in logs/) where it appears.
+
+Third-party inputs (not included)
+
+anthropics/formal-math, commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b, folder isp-hilbert-spaces
+  tree 44ffef49469941ade0c2606751868c3fbeee84c9 (27 files); 26 taken with git archive, paper.pdf left out
+  per-file sha256: src.sha256 (26 lines), sha256 72c2591d51579073a7b1e568ff31bbafadb1370fbe805793bb7299f73c47cfc0   (scripts/SUMS; ispB-proef.log)
+  for example Statement.lean d605c443484b76988378ffee38e144337673365b63bb1a11206dc29880e6bb11,
+              Solution.lean  b8e734951c9376337f3f45f4f8915156eaaa0abd9423c7206e52a2574f367674,
+              Challenge.lean 33d9e8ed15a5efa325147a9e8e42d66c3a18e37467851bf54d25232b8bcfb4fb
+  the nine packages in its lake-manifest.json equal the trusted workspace (mathlib d13f23b, plausible 118aa17, LeanSearchClient ddf04cf,
+  importGraph e928b72, proofwidgets 106ff4f, aesop 355695d, Qq 6a489d9, batteries f2effa3, Cli e92c9f1)   (ispB-proef.log)
+
+Input list of the builder
+  scripts/SUMS (39 files: the 26 sources, the 11 own Lean files, trustcheck.py, src.sha256)
+  sha256 c1843d27076072ac4ac6681a16ce35de8618e91f6261008e48685d7f81a7eb42   (fixed in scripts/ispB.sh; checked in ispB-proef.log and ispB-main.log)
+  The file here was rebuilt from its content as printed in ispB-proef.log (lines 49-87) and has exactly that hash.
+
+Toolchains and tools (builder; run under env -i, nothing fetched)
+  Lean 4.34.1 (commit 5045d0056413266e57c625dcd7c365b10e377c52), Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612,
+  the workspace of ../../sunflower-openai-3344da5 (kernel check runs 2-3)
+    lean        e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550   (both logs)
+    leanchecker ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe   (both logs)
+    toolchain + trusted Mathlib list run3-na.sha256 (133,643 files) 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7   (both logs)
+  nanoda_bin 0.4.33 (nanoda_lib 7aa17cf)  4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f   (both logs)
+  lean4export (v4.34.0, built with Lean 4.34.1)  8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1   (both logs)
+  KernelAudit.lean = ../../sunflower-openai-3344da5/lean/run3/KernelAudit.lean, 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49   (both logs)
+  expscan.py and the smoke-test files: list ../../sunflower-openai-3344da5/nanoda/scripts/z0/z0.sha256,
+    01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee   (both logs); expscan.py 376ad34e0db81736f25a0fb6eb908625c3142a03cef0aff962e4c0f88d656bd9
+  trustcheck.py = ../../vpvnp-anthropic-487d559/nanoda/tools/trustcheck.py, 7d0261f3ee1fe9a760a76c53f1f656d7f9a840fdc6d0cb0cd2d78da73f52c27d   (scripts/SUMS)
+  SorryDeps.lean = ../port-187775/lean/SorryDeps.lean, 2dd3b3dbcfa78cf2610b8186ebe6ad99203c3a0470e2d7806f52614ca28939c4   (scripts/SUMS)
+
+Scripts
+  scripts/ispB.sh      72ab937f78ee5d6fde9c717378900719b0dc1500e01cf218d92513fa4d1f098e   (checked by scripts/req-ispB.sh before the start)
+  scripts/req-ispB.sh  acf9dd4f32c752ff2f1963d1bfad6818dbaaabf150e5b89cc1163d7650e53b9b   (not in a log)
+  One request ran both modes: proef (log ispB-proef.log, exit 0, printed as "proef exit 0" on line 1 of ispB-main.log) and then main (ispB-main.log, ispB-main.exit).
+
+Compiled files of Anthropic's modules (builder, not included)
+  Statement.olean            bc5879673f8e58b61ae17a2dfbe2308254fe833a476a4314c502e514683a2f6a   (ispB-proef.log)
+  Challenge.olean            5187e816418ff11b09a44beb302ce208a99069d88c94f8441da4b24f667524f3   (ispB-proef.log)
+  Minimal/Blocks.olean       1e1bf669fc2ce8d0d748c888def8dd710924f6e51b57ba854bcffa8e4c806722   (ispB-main.log)
+  Minimal/Lemma1.olean       467272e5a81a7041a3966c7b5739745a4286e66b2e192141c40c66b5f13e2884   (ispB-main.log)
+  Minimal/Slots.olean        c26197b936190d909c677591377bb0722dc94d801a3b17b54b04b65499a6ab8a   (ispB-main.log)
+  Minimal/Lemma2Setup.olean  9e7ab6f842981e3624f8a7c4303df78d541a8be86291eaeed169700a76baedce   (ispB-main.log)
+  Minimal/Lemma2Reach.olean  a4f0fb470eea5d5622371fd1286d84ccd5833f0bc0203d85bbee51f2fa679c36   (ispB-main.log)
+  Minimal/Lemma2Split.olean  fc1690b71cf421504fffd8300144d7f488dca0d2277879ba9a930f85efdba785   (ispB-main.log)
+  Minimal/Lemma2.olean       b4c65927c3d6e9c2b9d151ada24d54dbc259cba7d4f81534adae801d0f9cf866   (ispB-main.log)
+  Minimal/Tower.olean        05f1e8fa94d00a00dceb851335475125614b753d2771090b1036d4ee98842b20   (ispB-main.log)
+  Minimal/Construction.olean bdffcfd2a6889ddb1710b6a2a3699c081e8358a2781d27669a1f7f045b521643   (ispB-main.log)
+  Minimal/Limit.olean        4bc2b1ebc438a1e6ba5ca69ddaa69f9bf1700a8ea3dc98233af29803dc0f9157   (ispB-main.log)
+  Minimal/Main.olean         89b65d0e96dc7e522b6d5a9f3060c6b45c1eb007e8f10a0f65e4a54277a9ba15   (ispB-main.log)
+  Minimal.olean              485668fc0584e27c6850bec994b811ec1c130aaa4989ec0fdcac634ccaeca5e0   (ispB-main.log)
+  Solution.olean             a8d35e575726fb2c8d08f99ebdec2fb014ecdd830005144829f3b378f44951a3   (ispB-main.log)
+  All .olean files of the work directory, including the own modules IspBStmt, IspBLink and NegB:
+  list of 22 files, sha256 2494d8c3b1bdc926828c85e5fcc30bbe8618deaae5d44dd42e6ff911aa45a4c3   (ispB-main.log, checked after every step)
+
+Exports (builder, not included)
+  stmt.ndjson       the three statements of Statement.lean (positive test), 80,341,858 B, 18,800 declarations
+                    97a3c87e6b5ee843b9cd3450c746f351600b18509fd1f409c5b026a64f013f13   (ispB-proef.log)
+  challenge.ndjson  the three theorems of Challenge.lean, with sorry (negative test), 80,348,088 B
+                    eafb6301c0aac60ff0f2223592c5fe6c2f4c93b215847c8cf28cd0050a40ccf9   (ispB-proef.log)
+  link.ndjson       closure of the three IspBLink theorems, 394,375,913 B, 56,574 declarations
+                    b55ed4e85ccb93347d0a34d17188142e67d543d29b2f8c5037c76f61afead877   (ispB-main.log)
+  negb.ndjson       negative control NegB.neg (sorry of Challenge.lean in the closure), 80,205,653 B, 18,775 declarations
+                    0fec04a3af790f0b5c59b85a2740d3223b316ca6e67545936507b124021e0185   (ispB-main.log)
+  full.ndjson       whole import closure of Solution, 6,201,847,211 B, 719,146 declarations
+                    6ecdc2cd347a6e4d26c009057c0a245ed8d0a1388301237e0342728b587ee540   (ispB-main.log)
+
+nanoda configurations: config/ispB-link-8threads.json and config/ispB-full-8threads.json, each the text the script printed after the run (ispB-main.log).
+
+Not recorded: the hashes of the own .olean files one by one (only the list hash above).
