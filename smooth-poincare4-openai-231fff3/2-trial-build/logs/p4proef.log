@@ -1,0 +1,91 @@
+
+=== [2026-12-05T12:25:01Z] A omgeving
+Linux 7.2.15-zabbly+ x86_64
+cpu's (nproc): 16
+cpu.max: 1400000 100000
+memory.max: 51539607552
+memory.max=51539607552 memory.peak=28057460736 memory.current=21714341888 oom_kill=0
+df: Filesystem                         Size  Used Avail Use% Mounted on
+df: /dev/nvme1n1                       1.8T  1.5T  265G  85% /work
+df: /dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.1G  98% /buildq
+proxyvariabelen in de bouwer: 5 (alleen aan git in stap B doorgegeven)
+ok: eee04248bebda1b1fe871f0d0b18ab545102c26c04ff876341c77d933737a117  /buildq/files/p4/SUMS
+invoer: 8 bestanden kloppen met SUMS
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+Mathlib .git/HEAD (zonnebloemmap): d13f23b723b8a846827a245b89c10fc7d3f11612
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden, 30 s)
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+
+=== [2026-12-05T12:25:32Z] B gedeeltelijke kloon openai/math @ 231fff3d84657fd4e36282e32c099d048bbe6b68
+git version 2.39.5
+commit opgehaald in 1 s; boom lean/: be69c5d7e6bc6a7222b5b76a9a5352e3625404f3
+boom: 2550 van 2550 paden gevonden, 0 met een andere blob-id
+blobs: 2550 in 6 verzoeken, 3 s
+grootte: 40M	/work/p4/src/math/.git
+grootte: 24M	/work/p4/src/math/lean
+bronnen (na-kloon): 2550 bestanden gelijk aan de blob-id's uit closure.json/boom; uitgecheckt: 2550
+  mathlib            eigen d13f23b723b8a846827a245b89c10fc7d3f11612  OpenAI d13f23b723b8a846827a245b89c10fc7d3f11612
+  plausible          eigen 118aa17ee84656b8bd727fef7c458ee8c833385c  OpenAI 118aa17ee84656b8bd727fef7c458ee8c833385c
+  LeanSearchClient   eigen ddf04cf3949fa556442341e87d47f9f6e6074707  OpenAI ddf04cf3949fa556442341e87d47f9f6e6074707
+  importGraph        eigen e928b72544873815af278d38681b31c0293588e3  OpenAI e928b72544873815af278d38681b31c0293588e3
+  proofwidgets       eigen 106ff4fafc74ef4ac99d81dbf3ab399118f497a5  OpenAI 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+  aesop              eigen 355695d523e41d0554926416cba2a2b3544fbbc9  OpenAI 355695d523e41d0554926416cba2a2b3544fbbc9
+  Qq                 eigen 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259  OpenAI 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+  batteries          eigen f2effa3d803fda822b1f97b806c47cf2adfbcbc2  OpenAI f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+  Cli                eigen e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204  OpenAI e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+ee45fe3b2f1ecf8fbdb0513b00fc6ed9195a612db9327cd76fc9b792de63190f  lean/lakefile.lean
+b0848e3682e0e50761a717d4ea92a40321db8d695a22d3790b3e8b8b13814168  lean/lake-manifest.json
+d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b  lean/lean-toolchain
+bf2f83528425d6c2919d3ac4679e009a8bea0f13a29d701456c86acda8fee922  lean/ComparatorChallenges/SmoothPoincare.json
+4d225bf90f2a537dea6251463f1545e423ca1bb40525828a15451dc45a2a8822  lean/ComparatorChallenges/SmoothPoincare.lean
+d909326c381f58e9dc98af149c671a64337ceb4c81608723654e8d20929b147a  lean/OAI/Geometry/SmoothPoincare.lean
+bron-sha256-lijst: 2547 bestanden, lijst-sha256 6c98e096f0a74d6f5a3da63c7de1e2705aec38b3ae6e898a38fec5dddee4f205
+
+=== [2026-12-05T12:25:42Z] C werkmap /work/p4/proj (eigen lakefile.toml; Mathlib gekopieerd uit de zonnebloemmap)
+96ca075d1370a2e75408ffd7d95c88299f5bc57b2ca38e7e3bcc5365b23f46e1  /work/p4/proj/lakefile.toml
+92ad9883cc8760bef7ea35933fd82fed7266dd3b5bd6caa40cd1ec11d54fb9ae  /work/p4/proj/lake-manifest.json
+name = "p4audit"
+fixedToolchain = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "OAI"
+srcDir = "../src/math/lean"
+[lean_lib.leanOptions]
+autoImplicit = false
+pakketten gekopieerd in 13 s: 7.7G
+  mathlib            manifest d13f23b723b8a846827a245b89c10fc7d3f11612  kopie d13f23b723b8a846827a245b89c10fc7d3f11612  ok
+  plausible          manifest 118aa17ee84656b8bd727fef7c458ee8c833385c  kopie 118aa17ee84656b8bd727fef7c458ee8c833385c  ok
+  LeanSearchClient   manifest ddf04cf3949fa556442341e87d47f9f6e6074707  kopie ddf04cf3949fa556442341e87d47f9f6e6074707  ok
+  importGraph        manifest e928b72544873815af278d38681b31c0293588e3  kopie e928b72544873815af278d38681b31c0293588e3  ok
+  proofwidgets       manifest 106ff4fafc74ef4ac99d81dbf3ab399118f497a5  kopie 106ff4fafc74ef4ac99d81dbf3ab399118f497a5  ok
+  aesop              manifest 355695d523e41d0554926416cba2a2b3544fbbc9  kopie 355695d523e41d0554926416cba2a2b3544fbbc9  ok
+  Qq                 manifest 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259  kopie 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259  ok
+  batteries          manifest f2effa3d803fda822b1f97b806c47cf2adfbcbc2  kopie f2effa3d803fda822b1f97b806c47cf2adfbcbc2  ok
+  Cli                manifest e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204  kopie e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204  ok
+All targets up-to-date (8923 jobs).
+lake build --no-build Mathlib: exit 0 in 6 s
+toolchain + vertrouwde Mathlib (run3-na, 133643 bestanden): ongewijzigd (na-C)
+zonnebloemmap: 183648 items, lijst-sha256 f21efe9f7640963ab443a438b43cd6deb71c9efae651044cba4c73ba0247c5e6
+zonnebloemmap (na-C): gelijk aan de referentie (pad, soort, grootte, mtime)
+
+=== [2026-12-05T12:26:31Z] N negatieve controles: sorry en axiom moeten opvallen in #print axioms en KernelAudit
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/p4/own/KernelAudit.lean
+--- P4NegStmt: exit 1
+P4NegStmt.lean:1:0: error: object file '/work/kc-sunflower-3344da5/trusted/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Basic.olean' of module Mathlib.Logic.Basic does not exist
+STOP: P4NegStmt compileert niet
+
+=== [2026-12-05T12:26:31Z] einde (exit 60)
+memory.max=51539607552 memory.peak=28702789632 memory.current=28436639744 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  257G  86% /work
+7.8G	/work/p4

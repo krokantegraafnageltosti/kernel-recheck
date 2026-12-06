@@ -1,0 +1,4 @@
+LTSUNIV LtsP4R4.eq
+  levelParams = [u]
+  type (pp.universes) = Eq.{1} (PoincareConjecture.SmoothConjectureFor.{u} 4) (LtsP4.SmoothConjectureFor.{u} 4)
+  constanten met universa: Eq.{1}; PoincareConjecture.SmoothConjectureFor.{u}; OfNat.ofNat.{0}; Nat.{}; instOfNatNat.{}; LtsP4.SmoothConjectureFor.{u}

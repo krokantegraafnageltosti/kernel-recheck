@@ -1,0 +1,10 @@
+/scratch/p4r4/src/LtsP4R4N1.lean:7:0: error: Not a definitional equality: the left-hand side
+  PoincareConjecture.SmoothConjectureFor 4
+is not definitionally equal to the right-hand side
+  LtsP4.SmoothConjectureFor 5
+/scratch/p4r4/src/LtsP4R4N1.lean:7:147: error: Type mismatch
+  rfl
+has type
+  ?m.5 = ?m.5
+but is expected to have type
+  PoincareConjecture.SmoothConjectureFor 4 = LtsP4.SmoothConjectureFor 5

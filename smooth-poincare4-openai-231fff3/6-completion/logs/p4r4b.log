@@ -1,0 +1,26 @@
+/buildq/files/p4r4b/p4r4b.sh: OK
+start 2026-12-05T21:07:38Z
+/dev/nvme1n1    1.8T  1.5T  248G  86% /work
+kopie in de bouwer:
+54739180aae669fa36a02f89dd2e1748142bb8bfab8d85ae3743a08605d8bbff  /work/p4/k3/b/own/LtsP4.lean
+/work/p4/k3/b/own/LtsP4.lean: OK
+gevonden:
+/work/p4/k3/exp/chal.ndjson
+/work/p4/k3/exp/linka.ndjson
+/work/p4/k3/exp/thm.ndjson
+/work/p4/k3/r2/exp/opg.ndjson
+/work/p4/k3/r2/tests/ProjFromProp.ndjson
+/work/p4/k3/r2/tests/decline-backref.ndjson
+/work/p4/k3/r2/tests/info-spoof94.ndjson
+/work/p4/k3/r2/tests/neg-axiom.ndjson
+/work/p4/k3/r2/tests/neg-typemismatch.ndjson
+/work/p4/k3/r2/tests/pos-def.ndjson
+/work/p4/k3/r2/tests/smoke-dup.ndjson
+/work/p4/k3/tests/ProjFromProp.ndjson
+/work/p4/k3/tests/decline-backref.ndjson
+/work/p4/k3/tests/info-spoof94.ndjson
+/work/p4/k3/tests/neg-axiom.ndjson
+/work/p4/k3/tests/neg-typemismatch.ndjson
+/work/p4/k3/tests/pos-def.ndjson
+/work/p4/k3/tests/smoke-dup.ndjson
+STOP: set exports wijkt af van de verwachte vier

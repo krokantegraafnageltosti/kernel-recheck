@@ -1,0 +1,70 @@
+7.4G	/work/p4
+7.8G	/work/p4
+4.0K	/work/p4/home
+4.0K	/work/p4/olean
+12K	/work/p4/logs
+32K	/work/p4/own
+63M	/work/p4/state
+64M	/work/p4/src
+7.7G	/work/p4/proj
+7.8G	/work/p4
+24M	/work/p4/src/math/lean
+40M	/work/p4/src/math/.git
+63M	/work/p4/src/math
+7.7G	/work/p4/proj
+7.7G	/work/p4/proj/.lake
+564K	/work/p4/proj/.lake/packages/Cli
+5.4M	/work/p4/proj/.lake/packages/LeanSearchClient
+7.4M	/work/p4/proj/.lake/packages/importGraph
+14M	/work/p4/proj/.lake/packages/plausible
+22M	/work/p4/proj/.lake/packages/Qq
+34M	/work/p4/proj/.lake/packages/proofwidgets
+140M	/work/p4/proj/.lake/packages/aesop
+174M	/work/p4/proj/.lake/packages/batteries
+7.3G	/work/p4/proj/.lake/packages/mathlib
+7.7G	/work/p4/proj/.lake/packages
+Cli	build 	git 396K
+LeanSearchClient	build 5.0M	git 288K
+Qq	build 21M	git 572K
+aesop	build 133M	git 5.3M
+batteries	build 140M	git 32M
+importGraph	build 5.6M	git 1016K
+mathlib	build 6.7G	git 528M
+plausible	build 14M	git 412K
+proofwidgets	build 20M	git 4.2M
+6.1G	/work/p4/proj/.lake/packages/mathlib/.lake/build/lib/lean
+461M	/work/p4/proj/.lake/packages/mathlib/.lake/build/ir
+hardlinks met de zonnebloemmap? linkaantal Mathlib.olean in de kopie: 1
+/work/p4:
+total 36
+drwxr-xr-x 9 node node 4096 Dec  5 12:25 .
+drwxrwxr-x 7 node node 4096 Dec  5 14:52 ..
+drwxr-xr-x 2 node node 4096 Dec  5 12:25 home
+drwxr-xr-x 2 node node 4096 Dec  5 12:26 logs
+drwxr-xr-x 2 node node 4096 Dec  5 12:25 olean
+drwxr-xr-x 2 node node 4096 Dec  5 12:26 own
+drwxr-xr-x 3 node node 4096 Dec  5 12:25 proj
+drwxr-xr-x 3 node node 4096 Dec  5 12:25 src
+drwxr-xr-x 2 node node 4096 Dec  5 12:26 state
+
+/work/p4/logs:
+total 16
+drwxr-xr-x 2 node node 4096 Dec  5 12:26 .
+drwxr-xr-x 9 node node 4096 Dec  5 12:25 ..
+-rw-r--r-- 1 node node  191 Dec  5 12:26 lean-P4NegStmt.out
+-rw-r--r-- 1 node node   36 Dec  5 12:26 nobuild.log
+
+/work/p4/olean:
+total 8
+drwxr-xr-x 2 node node 4096 Dec  5 12:25 .
+drwxr-xr-x 9 node node 4096 Dec  5 12:25 ..
+
+/work/p4/own:
+total 36
+drwxr-xr-x 2 node node 4096 Dec  5 12:26 .
+drwxr-xr-x 9 node node 4096 Dec  5 12:25 ..
+-rw-r--r-- 1 node node 8670 Dec  5 12:26 KernelAudit.lean
+-rw-r--r-- 1 node node  197 Dec  5 12:26 P4NegAxiom.lean
+-rw-r--r-- 1 node node  141 Dec  5 12:26 P4NegSorry.lean
+-rw-r--r-- 1 node node  153 Dec  5 12:26 P4NegStmt.lean
+-rw-r--r-- 1 node node  155 Dec  5 12:26 P4PosOk.lean

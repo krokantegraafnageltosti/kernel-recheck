@@ -1,0 +1,26 @@
+LTSUNIV PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four
+  levelParams = [u_1]
+  type (pp.universes) = PoincareConjecture.SmoothConjectureFor.{u_1} 4
+  constanten met universa: PoincareConjecture.SmoothConjectureFor.{u_1}; OfNat.ofNat.{0}; Nat.{}; instOfNatNat.{}
+LTSUNIV PoincareConjecture.SmoothConjectureFor
+  levelParams = [u]
+  type (pp.universes) = ℕ → Prop
+  constanten met universa: Nat.{}
+LTSUNIV LtsP4.SmoothConjectureFor
+  levelParams = [u]
+  type (pp.universes) = ℕ → Prop
+  constanten met universa: Nat.{}
+/scratch/p4r4/src/LtsP4U.lean:13:0: error: Not a definitional equality: the left-hand side
+  PoincareConjecture.SmoothConjectureFor.{u_1} 4
+is not definitionally equal to the right-hand side
+  LtsP4.SmoothConjectureFor.{u} 4
+/scratch/p4r4/src/LtsP4U.lean:15:2: error: Type mismatch
+  rfl.{?u.5}
+has type
+  Eq.{?u.5} ?m.5 ?m.5
+but is expected to have type
+  Eq.{1} (PoincareConjecture.SmoothConjectureFor.{u_1} 4) (LtsP4.SmoothConjectureFor.{u} 4)
+LTSUNIV LtsP4U.eqDirect
+  levelParams = [u, u_1]
+  type (pp.universes) = Eq.{1} (PoincareConjecture.SmoothConjectureFor.{u_1} 4) (LtsP4.SmoothConjectureFor.{u} 4)
+  constanten met universa: Eq.{1}; PoincareConjecture.SmoothConjectureFor.{u_1}; OfNat.ofNat.{0}; Nat.{}; instOfNatNat.{}; LtsP4.SmoothConjectureFor.{u}

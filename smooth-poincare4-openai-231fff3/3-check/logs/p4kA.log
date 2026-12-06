@@ -1,0 +1,684 @@
+
+=== [2026-12-05T16:09:56Z] 0 omgeving (A)
+Linux 7.2.15-zabbly+ x86_64
+cpu's (nproc): 16, cpu.max: 1400000 100000
+memory.max: 51539607552
+memory.max=51539607552 memory.peak=31935627264 memory.current=29213294592 oom_kill=0
+df: Filesystem                         Size  Used Avail Use% Mounted on
+df: /dev/nvme1n1                       1.8T  1.5T  253G  86% /work
+df: /dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.1G  98% /buildq
+proxyvariabelen in de bouwer: 5 (niet doorgegeven)
+lean/lake/lean4export/nanoda-processen (via /proc): 0
+ok: 9d05789d2c5fba247f2f854c9ba886dd6c3105db98816e9f1663a02009bb74de  /buildq/files/p4k/SUMS
+invoer: 13 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib .git/HEAD (pakketkopie in /work/p4/proj): d13f23b723b8a846827a245b89c10fc7d3f11612
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+ok: 4d225bf90f2a537dea6251463f1545e423ca1bb40525828a15451dc45a2a8822  /work/p4/src/math/lean/ComparatorChallenges/SmoothPoincare.lean
+ok: d909326c381f58e9dc98af149c671a64337ceb4c81608723654e8d20929b147a  /work/p4/src/math/lean/OAI/Geometry/SmoothPoincare.lean
+kloon: HEAD 231fff3d84657fd4e36282e32c099d048bbe6b68
+ok: 376ad34e0db81736f25a0fb6eb908625c3142a03cef0aff962e4c0f88d656bd9  /work/p4/k3/expscan.py
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/p4/k3/bin/nanoda_bin
+nanoda --help: nanoda_bin 0.4.33
+
+=== [2026-12-05T16:09:57Z] 0b lake build --no-build OAI.Geometry.SmoothPoincare.smooth_dimension_four_false-module (eigen lakefile.toml; niets mag opnieuw gebouwd worden)
+All targets up-to-date (6440 jobs).
+lake build --no-build: exit 0 in 2 s
+
+=== [2026-12-05T16:09:59Z] 1 hashes van de build, de pakketten (Mathlib) en de toolchain: BEGIN
+OAI-.olean's (begin): 2545 bestanden, lijst-sha256 dfdd71046072852a6c89615eb126aaa2c63536e1a0dc87a21d9bf8299becdedd
+pakketten (Mathlib + 8), lib-mappen (begin): 115894 bestanden, lijst-sha256 ac03249ad16d996206917e382962a0e61d52a646ee366b60561ffd85df96cd50
+toolchain + vertrouwde Mathlib van de zonnebloemmap (run3-na, 133643 bestanden): ongewijzigd (begin)
+bronnen: 2547 .lean-bestanden, lijst gelijk aan fase 2 (6c98e096f0a74d6f5a3da63c7de1e2705aec38b3ae6e898a38fec5dddee4f205)
+(hashes begin: 51 s)
+run3-na: 115894 bestanden in de lib-mappen van de pakketten; kopie: 115894; gemeenschappelijk 115894, verschillend 0, alleen in run3-na 0, alleen in de kopie 0
+de 2.545 .olean's horen precies bij de 2.545 OAI-bronbestanden
+
+=== [2026-12-05T16:10:51Z] 2a challenge-module ComparatorChallenges.SmoothPoincare (OpenAI, alleen Mathlib) compileren; verwacht 1 sorry
+lean-Challenge           exit 0        4378 ms  VmHWM   6737 MB  cgroup-piek  28586 MB (58% van memory.max)
+ComparatorChallenges/SmoothPoincare.lean:42:8: warning: declaration uses `sorry`
+Challenge: exit 0, errors 0, sorry 1, waarschuwingen 1
+ComparatorChallenges/SmoothPoincare.olean sha256 e87f6f07c9583b6e9721e66689adf56a5b3d21ff568e4db4c3c8f455f6e1c964
+
+=== [2026-12-05T16:10:55Z] 2b #print axioms (eigen module P4Ax, importeert OAI.Geometry.SmoothPoincare)
+lean-P4Ax                exit 0        2568 ms  VmHWM   4926 MB  cgroup-piek  28400 MB (57% van memory.max)
+'OAI.Geometry.SmoothPoincare.smooth_dimension_four_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.Yamabe.exotic_four_sphere_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+P4Ax: errors 0, sorry-waarschuwingen 0, waarschuwingen 0, waarvan stijllinter 0
+#print axioms OAI.Geometry.SmoothPoincare.smooth_dimension_four_false: [Classical.choice Quot.sound propext ] (universums weggelaten)
+#print axioms OAI.Yamabe.exotic_four_sphere_exists: [Classical.choice Quot.sound propext ] (universums weggelaten)
+lean/lake/lean4export/nanoda-processen (via /proc): 0
+
+=== [2026-12-05T16:10:58Z] N rooktest KernelAuditP4 (eigen, nieuw) en TypeEq onder 4.34.1
+toy KToyChal: exit 0 KToyChal.lean:3:8: warning: declaration uses `sorry` 
+toy KToyChalType: exit 0 KToyChalType.lean:3:8: warning: declaration uses `sorry` 
+toy KToyOpq: exit 0 
+toy KToySol: exit 0 
+toy KToySolBad: exit 0 
+toy KToySorry: exit 0 KToySorry.lean:3:8: warning: declaration uses `sorry` 
+toy KToyAx: exit 0 
+toy KToyPartial: exit 0 
+toy KToyML: exit 0 
+kap-pos                  exit 0        2918 ms  VmHWM   2362 MB  cgroup-piek  28882 MB (58% van memory.max)
+modules geïmporteerd: 651
+STELLING Toy.t soort thm module KToySol levelParams=[]
+TYPE-PP Toy.S
+AFSLUITING 36 constanten, waarvan 2 uit de niet-vertrouwde voorvoegsels [KToySol]
+ONTBREKEND []
+AXIOMA'S (eigen berekening): #[]
+AXIOMA'S (.olean-gegevens, #print axioms): #[]
+UNSAFE/PARTIAL []
+OPAQUE-IN-AFSLUITING 2 (per groep: [(overig, 2)])
+OPAQUE _private.KToyOpq.0.po module KToyOpq groep overig
+OPAQUE Toy.o module KToyOpq groep overig
+OPAQUE-BEKEND o: Toy.o module KToyOpq in-afsluiting JA levelParams=[]
+  type: Nat
+OPAQUE-BEKEND po: _private.KToyOpq.0.po module KToyOpq in-afsluiting JA levelParams=[]
+  type: Nat
+TYPE-DIRECT 1 constanten: [Toy.S]
+TYPEAFSLUITING 31 constanten, ontbrekend []; per groep: [(overig, 1), (Lean-kern, 30)]
+TYPEAFSLUITING-AFHANKELIJKHEDEN modules: []
+TYPE-NIET-MATHLIB Toy.S soort def module KToySol groep overig direct-in-type ja
+IMPORTS KToySol := [Init, Init, KToyOpq]
+DEF Toy.S levelParams=[]
+  type: Prop
+UITGEVOUWEN (resterende niet-Mathlib-constanten: []):
+  | ∀ (n : Nat), Eq.{1} (HAdd.hAdd.{0, 0, 0} n 0) n
+UITGEVOUWEN-EXPLICIET (pp.explicit):
+  | ∀ (n : Nat), @Eq.{1} Nat (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))) n
+CHALLENGE-OMGEVING KToyChal: 650 modules
+CHALLENGE levelParams=[]
+LETTERLIJK-TYPE GELIJK (Expr-gelijkheid, universums [] / [])
+CHALLENGE-TYPEAFSLUITING 31 constanten; Lean/Mathlib/afhankelijkheden 30, waarvan niet gelijk of ontbrekend in de oplossing: 0 []
+CHALLENGE-NIET-MATHLIB Toy.S soort def module KToyChal: GELIJK aan de oplossing (type, waarde, universums)
+KERNEL-KOPIE Toy.S: toegevoegd als KernelAuditP4.C.Toy.S
+KERNEL: Toy.t heeft het (hernoemde) type van Toy.t uit KToyChal (geaccepteerd)
+KERNELAUDITP4: OK
+kap-baddef               exit 1        2886 ms  VmHWM   2388 MB  cgroup-piek  28908 MB (58% van memory.max)
+LETTERLIJK-TYPE GELIJK (Expr-gelijkheid, universums [] / [])
+CHALLENGE-NIET-MATHLIB Toy.S soort def module KToyChal: VERSCHILLEND of ontbreekt in de oplossing
+KERNEL-KOPIE Toy.S: toegevoegd als KernelAuditP4.C.Toy.S
+KERNEL WEIGERT: (kernel) declaration type mismatch, 'KernelAuditP4.check' has type
+KERNELAUDITP4: NIET OK
+kap-badtype              exit 1        2878 ms  VmHWM   2391 MB  cgroup-piek  28910 MB (58% van memory.max)
+LETTERLIJK-TYPE VERSCHILLEND (Expr-gelijkheid, universums [] / [])
+KERNEL-KOPIE Toy.S: toegevoegd als KernelAuditP4.C.Toy.S
+KERNEL WEIGERT: (kernel) declaration type mismatch, 'KernelAuditP4.check' has type
+KERNELAUDITP4: NIET OK
+kap-sorry                exit 1        2456 ms  VmHWM   1971 MB  cgroup-piek  28490 MB (57% van memory.max)
+AXIOMA'S (eigen berekening): #[sorryAx]
+AXIOMA'S (.olean-gegevens, #print axioms): #[sorryAx]
+KERNELAUDITP4: NIET OK
+kap-axiom                exit 1        2463 ms  VmHWM   1979 MB  cgroup-piek  28499 MB (57% van memory.max)
+AXIOMA'S (eigen berekening): #[Toy.cheat]
+AXIOMA'S (.olean-gegevens, #print axioms): #[Toy.cheat]
+KERNELAUDITP4: NIET OK
+kap-partial              exit 0        2483 ms  VmHWM   1963 MB  cgroup-piek  28483 MB (57% van memory.max)
+AXIOMA'S (eigen berekening): #[]
+AXIOMA'S (.olean-gegevens, #print axioms): #[]
+UNSAFE/PARTIAL []
+OPAQUE-IN-AFSLUITING 1 (per groep: [(overig, 1)])
+OPAQUE Toy.loop module KToyOpq groep overig
+KERNELAUDITP4: OK
+kap-ml                   exit 0        6617 ms  VmHWM   4443 MB  cgroup-piek  28507 MB (57% van memory.max)
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+AXIOMA'S (.olean-gegevens, #print axioms): #[propext, Classical.choice, Quot.sound]
+TYPE-NIET-MATHLIB Toy.S soort def module KToyML groep overig direct-in-type ja
+UITGEVOUWEN (resterende niet-Mathlib-constanten: []):
+KERNELAUDITP4: OK
+UITGEVOUWEN (resterende niet-Mathlib-constanten: []):
+  | ∀ (x : EuclideanSpace.{0, 0} Real (Fin 2)), GE.ge.{0} (Norm.norm.{0} x) 0
+typeeq-toychal           exit 0        1908 ms  VmHWM   1931 MB  cgroup-piek  26937 MB (54% van memory.max)
+modules geïmporteerd: 650
+TYPE Toy.t thm levelParams=[] :: Toy.S
+TYPE Toy.S def levelParams=[] :: Prop
+typeeq-toychaltype       exit 0        1483 ms  VmHWM   1929 MB  cgroup-piek  26937 MB (54% van memory.max)
+modules geïmporteerd: 650
+TYPE Toy.t thm levelParams=[] :: And Toy.S True
+TYPE Toy.S def levelParams=[] :: Prop
+TypeEq ziet het verschil tussen KToyChal en KToyChalType
+N: alle rooktests zoals verwacht
+lean/lake/lean4export/nanoda-processen (via /proc): 0
+
+=== [2026-12-05T16:11:27Z] 3a KernelAuditP4 op OAI.Geometry.SmoothPoincare.smooth_dimension_four_false, met de comparator-challenge
+kap-thm                  exit 0       76871 ms  VmHWM  13590 MB  cgroup-piek  30149 MB (61% van memory.max)
+modules geïmporteerd: 7980
+STELLING OAI.Geometry.SmoothPoincare.smooth_dimension_four_false soort thm module OAI.Geometry.SmoothPoincare levelParams=[u]
+TYPE-PP Not (OAI.Geometry.SmoothPoincare.SmoothConjectureFor.{u} 4)
+AFSLUITING 132908 constanten, waarvan 54007 uit de niet-vertrouwde voorvoegsels [OAI, ComparatorChallenges]
+ONTBREKEND []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+AXIOMA'S (.olean-gegevens, #print axioms): #[propext, Classical.choice, Quot.sound]
+UNSAFE/PARTIAL []
+OPAQUE-IN-AFSLUITING 67 (per groep: [(Mathlib, 59), (overig, 6), (Lean-kern, 2)])
+OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Dimension.Basic groep Mathlib
+OPAQUE wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Finsupp.LinearCombination groep Mathlib
+OPAQUE wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2 module Mathlib.Topology.Defs.Filter groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2 module Mathlib.Analysis.Complex.Exponential groep Mathlib
+OPAQUE IsUnifLocDoublingMeasure.wrapped._@.Mathlib.MeasureTheory.Covering.DensityTheorem.1554790178._hygCtx._hyg.2 module Mathlib.MeasureTheory.Covering.DensityTheorem groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.1730801410._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.3051830255._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.2399900266._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.MeasureSpaceDef groep Mathlib
+OPAQUE Metric.wrapped._@.Mathlib.Topology.MetricSpace.HausdorffDistance.433595793._hygCtx._hyg.2 module Mathlib.Topology.MetricSpace.HausdorffDistance groep Mathlib
+OPAQUE Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.Orientation groep Mathlib
+OPAQUE PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8 module Mathlib.Topology.MetricSpace.PiNat groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Basic groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Smeval groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2348678026._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Stieltjes groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital.144533954._hygCtx._hyg.8 module Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40 module Mathlib.Analysis.Calculus.FDeriv.Symmetric groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.TangentCone.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Normed.Module.FiniteDimension.3513382408._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Module.FiniteDimension groep Mathlib
+OPAQUE wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Typeclasses.Finite groep Mathlib
+OPAQUE wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25 module Mathlib.Topology.Algebra.InfiniteSum.Defs groep Mathlib
+OPAQUE ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Operator.Banach groep Mathlib
+OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.183366380._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.2426543671._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Pi groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Map groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.2487976536._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Prod groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Polish.Basic groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8 module Mathlib.MeasureTheory.Integral.Bochner.Basic groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Lebesgue.Basic groep Mathlib
+OPAQUE NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8 module Mathlib.Analysis.Normed.Algebra.Exponential groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Eval.Defs groep Mathlib
+OPAQUE MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Bochner.L1 groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar groep Mathlib
+OPAQUE Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Haar.OfBasis groep Mathlib
+OPAQUE OAI.Yamabe.Manifolds.Density.wrapped._@.OAI.Yamabe.Manifolds.Density.Integral.3887147020._hygCtx._hyg.2 module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation groep overig
+OPAQUE _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation groep overig
+OPAQUE OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex groep overig
+OPAQUE-BEKEND representation: OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex in-afsluiting JA levelParams=[u]
+  type: (X : OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.{u}) → OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.CohomologyModel.{u} X
+  waarde: fun X =>   let W := LinearMap.ker.{0, 0, u, u} (OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.d.{u} X);   let N :=     Submodule.comap.{0, 0, u, u} (Submodule.subtype.{0, u} W) (LinearMap.range.{0, 0, u, u} (OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.d.{u} X));   let a := OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation._proof_2✝.{u} X;   let b
+  waarde-dbg-hash: 14950707991613865670 isUnsafe=false
+OPAQUE-BEKEND signTorsor: _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation in-afsluiting JA levelParams=[u_1, u_2]
+  type: {E : Type u_1} →   [inst : NormedAddCommGroup.{u_1} E] →     [inst_1 : NormedSpace.{0, u_1} Real E] →       {F : Type u_2} →         [inst_2 : NormedAddCommGroup.{u_2} F] →           [inst_3 : NormedSpace.{0, u_2} Real F] → ContinuousLinearMap.{0, 0, u_1, u_2} (RingHom.id.{0} Real) E F → (T : Type) × Torsor.{0, 0} (Units.{0} Int) T
+  waarde: fun {E} [NormedAddCommGroup.{u_1} E] [NormedSpace.{0, u_1} Real E] {F} [NormedAddCommGroup.{u_2} F] [NormedSpace.{0, u_2} Real F] _L =>   Sigma.mk.{1, 0} (Units.{0} Int) inferInstance.{1}
+  waarde-dbg-hash: 10086341771760222620 isUnsafe=false
+OPAQUE-BEKEND orient: _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation in-afsluiting JA levelParams=[u_1]
+  type: (V : Type u_1) → [inst : AddCommGroup.{u_1} V] → [Module.{0, u_1} Real V] → (T : Type) × Torsor.{0, 0} (Units.{0} Int) T
+  waarde: fun V [AddCommGroup.{u_1} V] [Module.{0, u_1} Real V] => Sigma.mk.{1, 0} (Units.{0} Int) inferInstance.{1}
+  waarde-dbg-hash: 12701271246072489052 isUnsafe=false
+OPAQUE-BEKEND selectDen: OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+  type: (X : Type u_1) →   {E : Type u_2} →     [inst : TopologicalSpace.{u_1} X] →       [inst_1 : OAI.Yamabe.Manifolds.Space.{u_1} X] →         [inst_2 : NormedAddCommGroup.{u_2} E] →           [inst_3 : NormedSpace.{0, u_2} Real E] →             [inst_4 : OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] →               (n : Nat) →                 Subtype.{max (u_1 + 1) (u_2 + 1)} fun 
+  waarde: fun X {E} [TopologicalSpace.{u_1} X] [OAI.Yamabe.Manifolds.Space.{u_1} X] [NormedAddCommGroup.{u_2} E] [NormedSpace.{0, u_2} Real E]     [OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] n =>   Subtype.mk.{max (u_1 + 1) (u_2 + 1)} (Classical.epsilon.{max (u_1 + 1) (u_2 + 1)} OAI.Yamabe.Manifolds.Density.IsReferenceDensity.{u_1, u_2})     (OAI.Yamabe.Manifolds.Density.selectDen._proof_3✝.{u_1
+  waarde-dbg-hash: 14164827013555024391 isUnsafe=false
+OPAQUE-BEKEND selectVolume: OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+  type: {X : Type u_1} →   {E : Type u_2} →     [inst : TopologicalSpace.{u_1} X] →       [inst_1 : OAI.Yamabe.Manifolds.Space.{u_1} X] →         [inst_2 : NormedAddCommGroup.{u_2} E] →           [inst_3 : NormedSpace.{0, u_2} Real E] →             [inst_4 : OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] →               {n : Nat} →                 [inst_5 : MeasurableSpace.{u_1} X] →
+  waarde: fun {X} {E} [TopologicalSpace.{u_1} X] [OAI.Yamabe.Manifolds.Space.{u_1} X] [NormedAddCommGroup.{u_2} E] [NormedSpace.{0, u_2} Real E]     [OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] {n} [MeasurableSpace.{u_1} X] d =>   Subtype.mk.{u_1 + 1} (Classical.epsilon.{u_1 + 1} (OAI.Yamabe.Manifolds.Density.IsReferenceMeasure.{u_1, u_2} d))     (OAI.Yamabe.Manifolds.Density.selectVolume._proof_3�
+  waarde-dbg-hash: 11193845881108020083 isUnsafe=false
+TYPE-DIRECT 5 constanten: [Not, OAI.Geometry.SmoothPoincare.SmoothConjectureFor, OfNat.ofNat, Nat, instOfNatNat]
+TYPEAFSLUITING 34726 constanten, ontbrekend []; per groep: [(Mathlib, 28142), (overig, 1), (Mathlib-afhankelijkheid, 153), (Lean-kern, 6430)]
+TYPEAFSLUITING-AFHANKELIJKHEDEN modules: [Aesop.BuiltinRules, Batteries.Logic, Batteries.Classes.Order, Batteries.Classes.RatCast, Batteries.Control.AlternativeMonad, Batteries.Tactic.Trans, Batteries.Data.List.Basic, Batteries.Data.List.Lemmas, Batteries.Data.List.Pairwise, Batteries.Data.List.Perm]
+TYPE-NIET-MATHLIB OAI.Geometry.SmoothPoincare.SmoothConjectureFor soort def module OAI.Geometry.SmoothPoincare groep overig direct-in-type ja
+IMPORTS OAI.Geometry.SmoothPoincare := [Init, Init, Mathlib.Geometry.Manifold.PoincareConjecture, OAI.Yamabe.ExoticSphere]
+DEF OAI.Geometry.SmoothPoincare.SmoothConjectureFor levelParams=[u]
+  type: Nat → Prop
+  waarde: fun n =>
+  |   ∀ (M : Type u) [inst : TopologicalSpace.{u} M] [T2Space.{u} M] [inst_2 : ChartedSpace.{0, u} (EuclideanSpace.{0, 0} Real (Fin n)) M]
+  |     [IsManifold.{0, 0, 0, u} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin n))) (WithTop.some.{0} Top.top.{0}) M]
+  |     (a : ContinuousMap.HomotopyEquiv.{u, 0} M (Set.Elem.{0} (Metric.sphere.{0} 0 1))),
+  |     Nonempty.{max 1 (u + 1)}
+  |       (Diffeomorph.{0, 0, 0, 0, 0, u, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin n)))
+  |         (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin n))) M (Set.Elem.{0} (Metric.sphere.{0} 0 1)) (WithTop.some.{0} Top.top.{0}))
+UITGEVOUWEN (resterende niet-Mathlib-constanten: []):
+  | Not
+  |   (∀ (M : Type u) [inst : TopologicalSpace.{u} M] [T2Space.{u} M] [inst_2 : ChartedSpace.{0, u} (EuclideanSpace.{0, 0} Real (Fin 4)) M]
+  |     [IsManifold.{0, 0, 0, u} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) (WithTop.some.{0} Top.top.{0}) M]
+  |     (a : ContinuousMap.HomotopyEquiv.{u, 0} M (Set.Elem.{0} (Metric.sphere.{0} 0 1))),
+  |     Nonempty.{u + 1}
+  |       (Diffeomorph.{0, 0, 0, 0, 0, u, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4)))
+  |         (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) M (Set.Elem.{0} (Metric.sphere.{0} 0 1)) (WithTop.some.{0} Top.top.{0})))
+UITGEVOUWEN-EXPLICIET (pp.explicit):
+  | Not
+  |   (∀ (M : Type u) [inst : TopologicalSpace.{u} M] [@T2Space.{u} M inst]
+  |     [inst_2 :
+  |       @ChartedSpace.{0, u} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |         (@PiLp.topologicalSpace.{0, 0}
+  |           (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |             (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |               (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |               PiLp.innerProductSpace._proof_1))
+  |           (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fun i =>
+  |           @UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+  |         M inst]
+  |     [@IsManifold.{0, 0, 0, u} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)
+  |         (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |         (@PiLp.normedAddCommGroup.{0, 0}
+  |           (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |             (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |               (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |               PiLp.innerProductSpace._proof_1))
+  |           (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |           (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)
+  |         (@PiLp.normedSpace.{0, 0, 0}
+  |           (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |             (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |               (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |               PiLp.innerProductSpace._proof_1))
+  |           Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |           (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  |           (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))
+  |           (fun i =>
+  |             @NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |               (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                 (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+
+=== [2026-12-05T16:12:44Z] 3b KernelAuditP4 op OAI.Yamabe.exotic_four_sphere_exists
+kap-exo                  exit 0       47798 ms  VmHWM   6745 MB  cgroup-piek  25489 MB (51% van memory.max)
+modules geïmporteerd: 7980
+STELLING OAI.Yamabe.exotic_four_sphere_exists soort thm module OAI.Yamabe.ExoticSphere levelParams=[]
+TYPE-PP OAI.Yamabe.ExoticFourSphereExists
+AFSLUITING 132884 constanten, waarvan 53998 uit de niet-vertrouwde voorvoegsels [OAI]
+ONTBREKEND []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+AXIOMA'S (.olean-gegevens, #print axioms): #[propext, Classical.choice, Quot.sound]
+UNSAFE/PARTIAL []
+OPAQUE-IN-AFSLUITING 67 (per groep: [(Mathlib, 59), (overig, 6), (Lean-kern, 2)])
+OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Dimension.Basic groep Mathlib
+OPAQUE wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Finsupp.LinearCombination groep Mathlib
+OPAQUE wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2 module Mathlib.Topology.Defs.Filter groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2 module Mathlib.Analysis.Complex.Exponential groep Mathlib
+OPAQUE IsUnifLocDoublingMeasure.wrapped._@.Mathlib.MeasureTheory.Covering.DensityTheorem.1554790178._hygCtx._hyg.2 module Mathlib.MeasureTheory.Covering.DensityTheorem groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.1730801410._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.3051830255._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.2399900266._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.MeasureSpaceDef groep Mathlib
+OPAQUE Metric.wrapped._@.Mathlib.Topology.MetricSpace.HausdorffDistance.433595793._hygCtx._hyg.2 module Mathlib.Topology.MetricSpace.HausdorffDistance groep Mathlib
+OPAQUE Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.Orientation groep Mathlib
+OPAQUE PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8 module Mathlib.Topology.MetricSpace.PiNat groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Basic groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Smeval groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2348678026._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Stieltjes groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital.144533954._hygCtx._hyg.8 module Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40 module Mathlib.Analysis.Calculus.FDeriv.Symmetric groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.TangentCone.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Normed.Module.FiniteDimension.3513382408._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Module.FiniteDimension groep Mathlib
+OPAQUE wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Typeclasses.Finite groep Mathlib
+OPAQUE wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25 module Mathlib.Topology.Algebra.InfiniteSum.Defs groep Mathlib
+OPAQUE ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Operator.Banach groep Mathlib
+OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.183366380._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.2426543671._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Pi groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Map groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.2487976536._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Prod groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Polish.Basic groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8 module Mathlib.MeasureTheory.Integral.Bochner.Basic groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Lebesgue.Basic groep Mathlib
+OPAQUE NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8 module Mathlib.Analysis.Normed.Algebra.Exponential groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Eval.Defs groep Mathlib
+OPAQUE MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Bochner.L1 groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar groep Mathlib
+OPAQUE Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Haar.OfBasis groep Mathlib
+OPAQUE OAI.Yamabe.Manifolds.Density.wrapped._@.OAI.Yamabe.Manifolds.Density.Integral.3887147020._hygCtx._hyg.2 module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation groep overig
+OPAQUE _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation groep overig
+OPAQUE OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex groep overig
+OPAQUE-BEKEND representation: OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex in-afsluiting JA levelParams=[u]
+  type: (X : OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.{u}) → OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.CohomologyModel.{u} X
+  waarde: fun X =>   let W := LinearMap.ker.{0, 0, u, u} (OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.d.{u} X);   let N :=     Submodule.comap.{0, 0, u, u} (Submodule.subtype.{0, u} W) (LinearMap.range.{0, 0, u, u} (OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.d.{u} X));   let a := OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation._proof_2✝.{u} X;   let b
+  waarde-dbg-hash: 14950707991613865670 isUnsafe=false
+OPAQUE-BEKEND signTorsor: _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation in-afsluiting JA levelParams=[u_1, u_2]
+  type: {E : Type u_1} →   [inst : NormedAddCommGroup.{u_1} E] →     [inst_1 : NormedSpace.{0, u_1} Real E] →       {F : Type u_2} →         [inst_2 : NormedAddCommGroup.{u_2} F] →           [inst_3 : NormedSpace.{0, u_2} Real F] → ContinuousLinearMap.{0, 0, u_1, u_2} (RingHom.id.{0} Real) E F → (T : Type) × Torsor.{0, 0} (Units.{0} Int) T
+  waarde: fun {E} [NormedAddCommGroup.{u_1} E] [NormedSpace.{0, u_1} Real E] {F} [NormedAddCommGroup.{u_2} F] [NormedSpace.{0, u_2} Real F] _L =>   Sigma.mk.{1, 0} (Units.{0} Int) inferInstance.{1}
+  waarde-dbg-hash: 10086341771760222620 isUnsafe=false
+OPAQUE-BEKEND orient: _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation in-afsluiting JA levelParams=[u_1]
+  type: (V : Type u_1) → [inst : AddCommGroup.{u_1} V] → [Module.{0, u_1} Real V] → (T : Type) × Torsor.{0, 0} (Units.{0} Int) T
+  waarde: fun V [AddCommGroup.{u_1} V] [Module.{0, u_1} Real V] => Sigma.mk.{1, 0} (Units.{0} Int) inferInstance.{1}
+  waarde-dbg-hash: 12701271246072489052 isUnsafe=false
+OPAQUE-BEKEND selectDen: OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+  type: (X : Type u_1) →   {E : Type u_2} →     [inst : TopologicalSpace.{u_1} X] →       [inst_1 : OAI.Yamabe.Manifolds.Space.{u_1} X] →         [inst_2 : NormedAddCommGroup.{u_2} E] →           [inst_3 : NormedSpace.{0, u_2} Real E] →             [inst_4 : OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] →               (n : Nat) →                 Subtype.{max (u_1 + 1) (u_2 + 1)} fun 
+  waarde: fun X {E} [TopologicalSpace.{u_1} X] [OAI.Yamabe.Manifolds.Space.{u_1} X] [NormedAddCommGroup.{u_2} E] [NormedSpace.{0, u_2} Real E]     [OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] n =>   Subtype.mk.{max (u_1 + 1) (u_2 + 1)} (Classical.epsilon.{max (u_1 + 1) (u_2 + 1)} OAI.Yamabe.Manifolds.Density.IsReferenceDensity.{u_1, u_2})     (OAI.Yamabe.Manifolds.Density.selectDen._proof_3✝.{u_1
+  waarde-dbg-hash: 14164827013555024391 isUnsafe=false
+OPAQUE-BEKEND selectVolume: OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+  type: {X : Type u_1} →   {E : Type u_2} →     [inst : TopologicalSpace.{u_1} X] →       [inst_1 : OAI.Yamabe.Manifolds.Space.{u_1} X] →         [inst_2 : NormedAddCommGroup.{u_2} E] →           [inst_3 : NormedSpace.{0, u_2} Real E] →             [inst_4 : OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] →               {n : Nat} →                 [inst_5 : MeasurableSpace.{u_1} X] →
+  waarde: fun {X} {E} [TopologicalSpace.{u_1} X] [OAI.Yamabe.Manifolds.Space.{u_1} X] [NormedAddCommGroup.{u_2} E] [NormedSpace.{0, u_2} Real E]     [OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] {n} [MeasurableSpace.{u_1} X] d =>   Subtype.mk.{u_1 + 1} (Classical.epsilon.{u_1 + 1} (OAI.Yamabe.Manifolds.Density.IsReferenceMeasure.{u_1, u_2} d))     (OAI.Yamabe.Manifolds.Density.selectVolume._proof_3�
+  waarde-dbg-hash: 11193845881108020083 isUnsafe=false
+TYPE-DIRECT 1 constanten: [OAI.Yamabe.ExoticFourSphereExists]
+TYPEAFSLUITING 34705 constanten, ontbrekend []; per groep: [(Mathlib, 28118), (overig, 4), (Mathlib-afhankelijkheid, 153), (Lean-kern, 6430)]
+TYPEAFSLUITING-AFHANKELIJKHEDEN modules: [Aesop.BuiltinRules, Batteries.Logic, Batteries.Classes.Order, Batteries.Classes.RatCast, Batteries.Control.AlternativeMonad, Batteries.Tactic.Trans, Batteries.Data.List.Basic, Batteries.Data.List.Lemmas, Batteries.Data.List.Pairwise, Batteries.Data.List.Perm]
+TYPE-NIET-MATHLIB OAI.Yamabe.Coord4 soort def module OAI.Yamabe.FourSphere groep overig direct-in-type nee
+TYPE-NIET-MATHLIB OAI.Yamabe.ExoticFourSphere soort def module OAI.Yamabe.FourSphere groep overig direct-in-type nee
+TYPE-NIET-MATHLIB OAI.Yamabe.ExoticFourSphereExists soort def module OAI.Yamabe.FourSphere groep overig direct-in-type ja
+TYPE-NIET-MATHLIB OAI.Yamabe.Sphere4 soort def module OAI.Yamabe.FourSphere groep overig direct-in-type nee
+IMPORTS OAI.Yamabe.FourSphere := [Init, Init, Mathlib.Geometry.Manifold.Instances.Sphere, Mathlib.Geometry.Manifold.Diffeomorph]
+DEF OAI.Yamabe.Coord4 levelParams=[]
+  type: Type
+  waarde: EuclideanSpace.{0, 0} Real (Fin 4)
+DEF OAI.Yamabe.ExoticFourSphere levelParams=[]
+  type: (X : Type) → [inst : TopologicalSpace.{0} X] → [ChartedSpace.{0, 0} OAI.Yamabe.Coord4 X] → Prop
+  waarde: fun X [TopologicalSpace.{0} X] [ChartedSpace.{0, 0} OAI.Yamabe.Coord4 X] =>
+  |   And (IsManifold.{0, 0, 0, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) (WithTop.some.{0} Top.top.{0}) X)
+  |     (And (Nonempty.{1} (Homeomorph.{0, 0} X OAI.Yamabe.Sphere4))
+  |       (Not
+  |         (Nonempty.{1}
+  |           (Diffeomorph.{0, 0, 0, 0, 0, 0, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4)))
+  |             (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) X OAI.Yamabe.Sphere4 (WithTop.some.{0} Top.top.{0})))))
+DEF OAI.Yamabe.ExoticFourSphereExists levelParams=[]
+  type: Prop
+  waarde: Exists.{2} fun X => Exists.{1} fun x => Exists.{1} fun x_1 => OAI.Yamabe.ExoticFourSphere X
+DEF OAI.Yamabe.Sphere4 levelParams=[]
+  type: Type
+  waarde: Set.Elem.{0} (Metric.sphere.{0} 0 1)
+UITGEVOUWEN (resterende niet-Mathlib-constanten: []):
+  | Exists.{2} fun X =>
+  |   Exists.{1} fun x =>
+  |     Exists.{1} fun x_1 =>
+  |       And (IsManifold.{0, 0, 0, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) (WithTop.some.{0} Top.top.{0}) X)
+  |         (And (Nonempty.{1} (Homeomorph.{0, 0} X (Set.Elem.{0} (Metric.sphere.{0} 0 1))))
+  |           (Not
+  |             (Nonempty.{1}
+  |               (Diffeomorph.{0, 0, 0, 0, 0, 0, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4)))
+  |                 (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) X (Set.Elem.{0} (Metric.sphere.{0} 0 1))
+  |                 (WithTop.some.{0} Top.top.{0})))))
+UITGEVOUWEN-EXPLICIET (pp.explicit):
+  | @Exists.{2} Type fun X =>
+  |   @Exists.{1} (TopologicalSpace.{0} X) fun x =>
+  |     @Exists.{1}
+  |       (@ChartedSpace.{0, 0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |         (@PiLp.topologicalSpace.{0, 0}
+  |           (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |             (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |               (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |               PiLp.innerProductSpace._proof_1))
+  |           (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fun i =>
+  |           @UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+  |         X x)
+  |       fun x_1 =>
+  |       And
+  |         (@IsManifold.{0, 0, 0, 0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)
+  |           (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |           (@PiLp.normedAddCommGroup.{0, 0}
+  |             (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+
+=== [2026-12-05T16:13:32Z] 3c TypeEq: type van OAI.Geometry.SmoothPoincare.smooth_dimension_four_false in de oplossing en in de challenge (aparte processen)
+typeeq-sol               exit 0        4041 ms  VmHWM   6428 MB  cgroup-piek  25410 MB (51% van memory.max)
+modules geïmporteerd: 7980
+TYPE OAI.Geometry.SmoothPoincare.smooth_dimension_four_false thm levelParams=[u] :: Not (OAI.Geometry.SmoothPoincare.SmoothConjectureFor.{u} (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))
+TYPE OAI.Geometry.SmoothPoincare.SmoothConjectureFor def levelParams=[u] :: Nat -> Prop
+TYPE OAI.Yamabe.exotic_four_sphere_exists thm levelParams=[] :: OAI.Yamabe.ExoticFourSphereExists
+TYPE OAI.Yamabe.ExoticFourSphereExists def levelParams=[] :: Prop
+IMPORTS OAI.Geometry.SmoothPoincare := [Init, Init, Mathlib.Geometry.Manifold.PoincareConjecture, OAI.Yamabe.ExoticSphere]
+IMPORTS OAI.Yamabe.FourSphere := [Init, Init, Mathlib.Geometry.Manifold.Instances.Sphere, Mathlib.Geometry.Manifold.Diffeomorph]
+AANWEZIG ComparatorChallenges.SmoothPoincare nee
+typeeq-chal              exit 0        5051 ms  VmHWM   8052 MB  cgroup-piek  25633 MB (52% van memory.max)
+modules geïmporteerd: 10745
+TYPE OAI.Geometry.SmoothPoincare.smooth_dimension_four_false thm levelParams=[u] :: Not (OAI.Geometry.SmoothPoincare.SmoothConjectureFor.{u} (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))
+TYPE OAI.Geometry.SmoothPoincare.SmoothConjectureFor def levelParams=[u] :: Nat -> Prop
+IMPORTS ComparatorChallenges.SmoothPoincare := [Init, Init, Mathlib]
+AANWEZIG OAI.Geometry.SmoothPoincare nee
+
+=== [2026-12-05T16:13:41Z] 3d oordeel stap 3
+ok: TypeEq beide exit 0
+ok: TypeEq: type van OAI.Geometry.SmoothPoincare.smooth_dimension_four_false letterlijk gelijk in oplossing en challenge
+ok: TypeEq: type van SmoothConjectureFor gelijk
+ok: challenge zit niet in de importsluiting van de oplossing
+ok: kap-thm.out: KERNELAUDITP4: OK
+ok: kap-thm.out: geen ontbrekende constanten
+ok: kap-thm.out: niets unsafe/partial
+ok: kap-thm.out: axioma's binnen de drie
+ok: kap-thm.out: sorryAx niet in de afsluiting
+ok: kap-thm.out: Lean.ofReduceBool niet in de afsluiting
+ok: kap-thm.out: Lean.ofReduceNat niet in de afsluiting
+ok: kap-thm.out: Lean.trustCompiler niet in de afsluiting
+ok: kap-thm.out: pretty-printer werkte
+ok: kap-exo.out: KERNELAUDITP4: OK
+ok: kap-exo.out: geen ontbrekende constanten
+ok: kap-exo.out: niets unsafe/partial
+ok: kap-exo.out: axioma's binnen de drie
+ok: kap-exo.out: sorryAx niet in de afsluiting
+ok: kap-exo.out: Lean.ofReduceBool niet in de afsluiting
+ok: kap-exo.out: Lean.ofReduceNat niet in de afsluiting
+ok: kap-exo.out: Lean.trustCompiler niet in de afsluiting
+ok: kap-exo.out: pretty-printer werkte
+ok: KernelAuditP4: type letterlijk gelijk aan de challenge (Expr)
+ok: kernel aanvaardt de stelling bij het challengetype
+ok: Mathlib/Lean-deel van het challengetype gelijk in beide omgevingen
+ok: type van OAI.Geometry.SmoothPoincare.smooth_dimension_four_false: buiten Mathlib/Lean alleen SmoothConjectureFor
+ok: type van OAI.Yamabe.exotic_four_sphere_exists: direct alleen ExoticFourSphereExists
+ok: typeafsluiting van OAI.Yamabe.exotic_four_sphere_exists: alles buiten Mathlib/Lean komt uit OAI.Yamabe.FourSphere
+ok: OAI.Yamabe.FourSphere importeert alleen Init en Mathlib
+kap-thm.out: OPAQUE-IN-AFSLUITING 67 (per groep: [(Mathlib, 59), (overig, 6), (Lean-kern, 2)])
+kap-thm.out: OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+kap-thm.out: OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Dimension.Basic groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Finsupp.LinearCombination groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2 module Mathlib.Topology.Defs.Filter groep Mathlib
+kap-thm.out: OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+kap-thm.out: OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+kap-thm.out: OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+kap-thm.out: OPAQUE Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2 module Mathlib.Analysis.Complex.Exponential groep Mathlib
+kap-thm.out: OPAQUE IsUnifLocDoublingMeasure.wrapped._@.Mathlib.MeasureTheory.Covering.DensityTheorem.1554790178._hygCtx._hyg.2 module Mathlib.MeasureTheory.Covering.DensityTheorem groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.1730801410._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.3051830255._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.2399900266._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.MeasureSpaceDef groep Mathlib
+kap-thm.out: OPAQUE Metric.wrapped._@.Mathlib.Topology.MetricSpace.HausdorffDistance.433595793._hygCtx._hyg.2 module Mathlib.Topology.MetricSpace.HausdorffDistance groep Mathlib
+kap-thm.out: OPAQUE Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.Orientation groep Mathlib
+kap-thm.out: OPAQUE PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8 module Mathlib.Topology.MetricSpace.PiNat groep Mathlib
+kap-thm.out: OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Basic groep Mathlib
+kap-thm.out: OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Smeval groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2348678026._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-thm.out: OPAQUE StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Stieltjes groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital.144533954._hygCtx._hyg.8 module Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40 module Mathlib.Analysis.Calculus.FDeriv.Symmetric groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.TangentCone.Defs groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Analysis.Normed.Module.FiniteDimension.3513382408._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Module.FiniteDimension groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Typeclasses.Finite groep Mathlib
+kap-thm.out: OPAQUE wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25 module Mathlib.Topology.Algebra.InfiniteSum.Defs groep Mathlib
+kap-thm.out: OPAQUE ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Operator.Banach groep Mathlib
+kap-thm.out: OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.183366380._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+kap-thm.out: OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.2426543671._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Pi groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Map groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.2487976536._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Prod groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Polish.Basic groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8 module Mathlib.MeasureTheory.Integral.Bochner.Basic groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Lebesgue.Basic groep Mathlib
+kap-thm.out: OPAQUE NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8 module Mathlib.Analysis.Normed.Algebra.Exponential groep Mathlib
+kap-thm.out: OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Eval.Defs groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Bochner.L1 groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+kap-thm.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar groep Mathlib
+kap-thm.out: OPAQUE Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Haar.OfBasis groep Mathlib
+kap-thm.out: OPAQUE OAI.Yamabe.Manifolds.Density.wrapped._@.OAI.Yamabe.Manifolds.Density.Integral.3887147020._hygCtx._hyg.2 module OAI.Yamabe.Manifolds.Density.Integral groep overig
+kap-thm.out: OPAQUE _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation groep overig
+kap-thm.out: OPAQUE _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation groep overig
+kap-thm.out: OPAQUE OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral groep overig
+kap-thm.out: OPAQUE OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral groep overig
+kap-thm.out: OPAQUE OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex groep overig
+kap-thm.out: OPAQUE-BEKEND representation: OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex in-afsluiting JA levelParams=[u]
+kap-thm.out: OPAQUE-BEKEND signTorsor: _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation in-afsluiting JA levelParams=[u_1, u_2]
+kap-thm.out: OPAQUE-BEKEND orient: _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation in-afsluiting JA levelParams=[u_1]
+kap-thm.out: OPAQUE-BEKEND selectDen: OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+kap-thm.out: OPAQUE-BEKEND selectVolume: OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+kap-exo.out: OPAQUE-IN-AFSLUITING 67 (per groep: [(Mathlib, 59), (overig, 6), (Lean-kern, 2)])
+kap-exo.out: OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+kap-exo.out: OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Dimension.Basic groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Finsupp.LinearCombination groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2 module Mathlib.Topology.Defs.Filter groep Mathlib
+kap-exo.out: OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+kap-exo.out: OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+kap-exo.out: OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+kap-exo.out: OPAQUE Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2 module Mathlib.Analysis.Complex.Exponential groep Mathlib
+kap-exo.out: OPAQUE IsUnifLocDoublingMeasure.wrapped._@.Mathlib.MeasureTheory.Covering.DensityTheorem.1554790178._hygCtx._hyg.2 module Mathlib.MeasureTheory.Covering.DensityTheorem groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.1730801410._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.3051830255._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.2399900266._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.MeasureSpaceDef groep Mathlib
+kap-exo.out: OPAQUE Metric.wrapped._@.Mathlib.Topology.MetricSpace.HausdorffDistance.433595793._hygCtx._hyg.2 module Mathlib.Topology.MetricSpace.HausdorffDistance groep Mathlib
+kap-exo.out: OPAQUE Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.Orientation groep Mathlib
+kap-exo.out: OPAQUE PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8 module Mathlib.Topology.MetricSpace.PiNat groep Mathlib
+kap-exo.out: OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Basic groep Mathlib
+kap-exo.out: OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Smeval groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2348678026._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+kap-exo.out: OPAQUE StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Stieltjes groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital.144533954._hygCtx._hyg.8 module Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40 module Mathlib.Analysis.Calculus.FDeriv.Symmetric groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.TangentCone.Defs groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Analysis.Normed.Module.FiniteDimension.3513382408._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Module.FiniteDimension groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Typeclasses.Finite groep Mathlib
+kap-exo.out: OPAQUE wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25 module Mathlib.Topology.Algebra.InfiniteSum.Defs groep Mathlib
+kap-exo.out: OPAQUE ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Operator.Banach groep Mathlib
+kap-exo.out: OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.183366380._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+kap-exo.out: OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.2426543671._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Pi groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Map groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.2487976536._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Prod groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Polish.Basic groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8 module Mathlib.MeasureTheory.Integral.Bochner.Basic groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Lebesgue.Basic groep Mathlib
+kap-exo.out: OPAQUE NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8 module Mathlib.Analysis.Normed.Algebra.Exponential groep Mathlib
+kap-exo.out: OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Eval.Defs groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Bochner.L1 groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+kap-exo.out: OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar groep Mathlib
+kap-exo.out: OPAQUE Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Haar.OfBasis groep Mathlib
+kap-exo.out: OPAQUE OAI.Yamabe.Manifolds.Density.wrapped._@.OAI.Yamabe.Manifolds.Density.Integral.3887147020._hygCtx._hyg.2 module OAI.Yamabe.Manifolds.Density.Integral groep overig
+kap-exo.out: OPAQUE _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation groep overig
+kap-exo.out: OPAQUE _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation groep overig
+kap-exo.out: OPAQUE OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral groep overig
+kap-exo.out: OPAQUE OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral groep overig
+kap-exo.out: OPAQUE OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex groep overig
+kap-exo.out: OPAQUE-BEKEND representation: OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex in-afsluiting JA levelParams=[u]
+kap-exo.out: OPAQUE-BEKEND signTorsor: _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation in-afsluiting JA levelParams=[u_1, u_2]
+kap-exo.out: OPAQUE-BEKEND orient: _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation in-afsluiting JA levelParams=[u_1]
+kap-exo.out: OPAQUE-BEKEND selectDen: OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+kap-exo.out: OPAQUE-BEKEND selectVolume: OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+lean/lake/lean4export/nanoda-processen (via /proc): 0
+
+=== [2026-12-05T16:13:41Z] hashes na A (tussentijds)
+OAI-.olean's (naA): 2545 bestanden, lijst-sha256 dfdd71046072852a6c89615eb126aaa2c63536e1a0dc87a21d9bf8299becdedd
+pakketten (Mathlib + 8), lib-mappen (naA): 115894 bestanden, lijst-sha256 ac03249ad16d996206917e382962a0e61d52a646ee366b60561ffd85df96cd50
+toolchain + vertrouwde Mathlib van de zonnebloemmap (run3-na, 133643 bestanden): ongewijzigd (naA)
+bronnen: 2547 .lean-bestanden, lijst gelijk aan fase 2 (6c98e096f0a74d6f5a3da63c7de1e2705aec38b3ae6e898a38fec5dddee4f205)
+(hashes naA: 57 s)
+hashes na A: gelijk aan het begin
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 9d05789d2c5fba247f2f854c9ba886dd6c3105db98816e9f1663a02009bb74de  /buildq/files/p4k/SUMS
+invoer: 13 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+
+=== [2026-12-05T16:14:39Z] samenvatting A
+lean-Challenge           exit 0        4378 ms  VmHWM   6737 MB  cgroup-piek  28586 MB (58% van memory.max)
+lean-P4Ax                exit 0        2568 ms  VmHWM   4926 MB  cgroup-piek  28400 MB (57% van memory.max)
+kap-pos                  exit 0        2918 ms  VmHWM   2362 MB  cgroup-piek  28882 MB (58% van memory.max)
+kap-baddef               exit 1        2886 ms  VmHWM   2388 MB  cgroup-piek  28908 MB (58% van memory.max)
+kap-badtype              exit 1        2878 ms  VmHWM   2391 MB  cgroup-piek  28910 MB (58% van memory.max)
+kap-sorry                exit 1        2456 ms  VmHWM   1971 MB  cgroup-piek  28490 MB (57% van memory.max)
+kap-axiom                exit 1        2463 ms  VmHWM   1979 MB  cgroup-piek  28499 MB (57% van memory.max)
+kap-partial              exit 0        2483 ms  VmHWM   1963 MB  cgroup-piek  28483 MB (57% van memory.max)
+kap-ml                   exit 0        6617 ms  VmHWM   4443 MB  cgroup-piek  28507 MB (57% van memory.max)
+typeeq-toychal           exit 0        1908 ms  VmHWM   1931 MB  cgroup-piek  26937 MB (54% van memory.max)
+typeeq-toychaltype       exit 0        1483 ms  VmHWM   1929 MB  cgroup-piek  26937 MB (54% van memory.max)
+kap-thm                  exit 0       76871 ms  VmHWM  13590 MB  cgroup-piek  30149 MB (61% van memory.max)
+kap-exo                  exit 0       47798 ms  VmHWM   6745 MB  cgroup-piek  25489 MB (51% van memory.max)
+typeeq-sol               exit 0        4041 ms  VmHWM   6428 MB  cgroup-piek  25410 MB (51% van memory.max)
+typeeq-chal              exit 0        5051 ms  VmHWM   8052 MB  cgroup-piek  25633 MB (52% van memory.max)
+
+=== [2026-12-05T16:14:39Z] A KLAAR: alles zoals verwacht
+
+=== [2026-12-05T16:14:39Z] einde A (exit 0)
+memory.max=51539607552 memory.peak=31935627264 memory.current=25744723968 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  253G  86% /work
+36M	/work/p4/k3

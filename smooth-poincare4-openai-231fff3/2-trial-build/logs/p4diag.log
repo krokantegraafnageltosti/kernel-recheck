@@ -1,0 +1,88 @@
+== 1 bron en olean in de vertrouwde Mathlib-map
+ls: cannot access '/work/kc-sunflower-3344da5/trusted/.lake/packages/mathlib/Mathlib/Logic/Basic.lean': No such file or directory
+ls: cannot access '/work/kc-sunflower-3344da5/trusted/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Basic.olean': No such file or directory
+drwxr-xr-x 8 node node 4096 Dec  2 08:41 /work/kc-sunflower-3344da5/trusted/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic
+Embedding
+Encodable
+Equiv
+Function
+Godel
+Hydra.ilean
+Hydra.ilean.hash
+Hydra.ir
+Hydra.ir.hash
+Hydra.ir.sig
+Hydra.ir.sig.hash
+Hydra.olean
+Hydra.olean.hash
+Hydra.olean.private
+Hydra.olean.private.hash
+Hydra.olean.server
+Hydra.olean.server.hash
+Hydra.trace
+OpClass.ilean
+OpClass.ilean.hash
+OpClass.ir
+OpClass.ir.hash
+OpClass.ir.sig
+OpClass.ir.sig.hash
+OpClass.olean
+OpClass.olean.hash
+OpClass.olean.private
+OpClass.olean.private.hash
+OpClass.olean.server
+OpClass.olean.server.hash
+Mathlib.olean: -rw------- 1 node node 787496 Dec  2 08:41 /work/kc-sunflower-3344da5/trusted/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean
+aantal .olean onder mathlib/.lake/build/lib/lean: 8548
+aantal .lean onder mathlib/Mathlib: 8529
+== 2 bestaat de module in de git-boom van d13f23b?
+d13f23b723b8a846827a245b89c10fc7d3f11612
+Mathlib/Logic/Embedding
+Mathlib/Logic/Encodable
+Mathlib/Logic/Equiv
+Mathlib/Logic/Function
+Mathlib/Logic/Godel
+Mathlib/Logic/Hydra.lean
+Mathlib/Logic/OpClass.lean
+Mathlib/Logic/Pairwise.lean
+Mathlib/Logic/README.md
+Mathlib/Logic/Relation.lean
+Mathlib/Logic/Relator.lean
+Mathlib/Logic/Small
+== 3 overal in de zonnebloemmap gezocht naar Logic/Basic.*
+== 4 zelfde in de kopie /work/p4/proj
+ls: cannot access '/work/p4/proj/.lake/packages/mathlib/Mathlib/Logic/Basic.lean': No such file or directory
+ls: cannot access '/work/p4/proj/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Basic.olean': No such file or directory
+0
+== 5 Mathlib.lean: importeert die Mathlib.Logic.Basic?
+== 6 zoekpad zoals in p4proef (kale lean, LEAN_PATH, werkmap /work/p4/own)
+  /work/kc-sunflower-3344da5/trusted/.lake/build/lib/lean                                         bestaat
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/Cli/.lake/build/lib/lean                      ONTBREEKT
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/LeanSearchClient/.lake/build/lib/lean         bestaat
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/Qq/.lake/build/lib/lean                       bestaat
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/aesop/.lake/build/lib/lean                    bestaat
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/batteries/.lake/build/lib/lean                bestaat
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/importGraph/.lake/build/lib/lean              bestaat
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/mathlib/.lake/build/lib/lean                  bestaat
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/plausible/.lake/build/lib/lean                bestaat
+  /work/kc-sunflower-3344da5/trusted/.lake/packages/proofwidgets/.lake/build/lib/lean             bestaat
+--- import Mathlib.Logic.Basic: exit 1, 0 s
+D.lean:1:0: error: object file '/work/kc-sunflower-3344da5/trusted/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Basic.olean' of module Mathlib.Logic.Basic does not exist
+
+--- import Mathlib: exit 0, 4 s
+
+--- import Mathlib.Order.Basic: exit 0, 1 s
+
+== 7 lake env in de kopie (eigen lakefile.toml, alleen Mathlib)
+/work/p4/proj/.lake/packages/Cli/.lake/build/lib/lean
+/work/p4/proj/.lake/packages/batteries/.lake/build/lib/lean
+/work/p4/proj/.lake/packages/Qq/.lake/build/lib/lean
+/work/p4/proj/.lake/packages/aesop/.lake/build/lib/lean
+/work/p4/proj/.lake/packages/proofwidgets/.lake/build/lib/lean
+/work/p4/proj/.lake/packages/importGraph/.lake/build/lib/lean
+/work/p4/proj/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/work/p4/proj/.lake/packages/plausible/.lake/build/lib/lean
+/work/p4/proj/.lake/packages/mathlib/.lake/build/lib/lean
+/work/p4/proj/.lake/build/lib/lean
+/work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/lib/lean
+== klaar

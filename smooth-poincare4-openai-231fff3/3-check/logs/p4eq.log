@@ -1,0 +1,19 @@
+
+=== [2026-12-05T16:16:39Z] omgeving
+memory.max=42949672960 memory.peak=27539488768
+lean-toolchain: leanprover/lean4:v4.33.1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+formal-conjectures HEAD (bestand): 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+KernelAudit.lean: OK
+LtsP4.lean: OK
+LtsP4Eq.lean: OK
+LtsP4EqPf.lean: OK
+LtsP4NegFinEq.lean: OK
+LtsP4NegT2Eq.lean: OK
+FormalConjectures/Millennium/Poincare.lean: OK
+
+=== [2026-12-05T16:16:39Z] 1 lake build FormalConjectures.Millennium.Poincare
+build exit 127
+STOP: bouw mislukt

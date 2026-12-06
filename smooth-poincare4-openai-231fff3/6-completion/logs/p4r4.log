@@ -1,0 +1,185 @@
+/checkq/files/p4r4/chk.sh: OK
+
+=== [2026-12-05T21:06:08Z] 0 programma's
+  bash -> /usr/bin/bash
+  lake -> /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake
+  lean -> /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean
+  sha256sum -> /usr/bin/sha256sum
+  cmp -> /usr/bin/cmp
+  timeout -> /usr/bin/timeout
+  date -> /usr/bin/date
+  grep -> /usr/bin/grep
+  sed -> /usr/bin/sed
+  head -> /usr/bin/head
+  tail -> /usr/bin/tail
+  cat -> /usr/bin/cat
+  cp -> /usr/bin/cp
+  mkdir -> /usr/bin/mkdir
+  rm -> /usr/bin/rm
+  wc -> /usr/bin/wc
+  env -> /usr/bin/env
+
+=== [2026-12-05T21:06:08Z] omgeving
+memory.max=42949672960
+/dev/nvme1n1    1.8T  1.5T  248G  86% /scratch
+lean-toolchain: leanprover/lean4:v4.33.1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+formal-conjectures HEAD (bestand): 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+KernelAudit.lean: OK
+LtsP4.lean: OK
+LtsP4Eq.lean: OK
+LtsP4N2.lean: OK
+LtsP4R4.lean: OK
+LtsP4R4N1.lean: OK
+LtsP4R4N2.lean: OK
+LtsP4R4T.lean: OK
+LtsP4R4U.lean: OK
+LtsP4U.lean: OK
+LtsUniv.lean: OK
+FormalConjectures/Millennium/Poincare.lean: OK
+/checkq/files/p4r4/LtsP4.lean: OK
+/scratch/p4r4/src/LtsP4.lean: OK
+
+=== [2026-12-05T21:06:08Z] lake build FormalConjectures.Millennium.Poincare
+Build completed successfully (8987 jobs).
+build exit 0, 2703 ms
+
+=== [2026-12-05T21:06:11Z] hulpbestanden (moeten schoon compileren)
+--- LtsUniv: exit 0, 1346 ms, fouten 0, waarschuwingen 0, meldingen 0
+--- LtsP4: exit 0, 4364 ms, fouten 0, waarschuwingen 0, meldingen 0
+--- LtsP4N2: exit 0, 4324 ms, fouten 0, waarschuwingen 0, meldingen 0
+--- LtsP4Eq: exit 0, 4412 ms, fouten 0, waarschuwingen 0, meldingen 0
+
+=== [2026-12-05T21:06:26Z] stap 1: universa en de mislukte toets uit de herstelronde (verwacht: 2 fouten van de rfl, plus LTSUNIV-regels)
+--- LtsP4U: exit 1, 4408 ms, fouten 2, waarschuwingen 0, meldingen 2
+LTSUNIV PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four
+  levelParams = [u_1]
+  type (pp.universes) = PoincareConjecture.SmoothConjectureFor.{u_1} 4
+  constanten met universa: PoincareConjecture.SmoothConjectureFor.{u_1}; OfNat.ofNat.{0}; Nat.{}; instOfNatNat.{}
+LTSUNIV PoincareConjecture.SmoothConjectureFor
+  levelParams = [u]
+  type (pp.universes) = ℕ → Prop
+  constanten met universa: Nat.{}
+LTSUNIV LtsP4.SmoothConjectureFor
+  levelParams = [u]
+  type (pp.universes) = ℕ → Prop
+  constanten met universa: Nat.{}
+/scratch/p4r4/src/LtsP4U.lean:13:0: error: Not a definitional equality: the left-hand side
+  PoincareConjecture.SmoothConjectureFor.{u_1} 4
+is not definitionally equal to the right-hand side
+  LtsP4.SmoothConjectureFor.{u} 4
+/scratch/p4r4/src/LtsP4U.lean:15:2: error: Type mismatch
+  rfl.{?u.5}
+has type
+  Eq.{?u.5} ?m.5 ?m.5
+but is expected to have type
+  Eq.{1} (PoincareConjecture.SmoothConjectureFor.{u_1} 4) (LtsP4.SmoothConjectureFor.{u} 4)
+LTSUNIV LtsP4U.eqDirect
+  levelParams = [u, u_1]
+  type (pp.universes) = Eq.{1} (PoincareConjecture.SmoothConjectureFor.{u_1} 4) (LtsP4.SmoothConjectureFor.{u} 4)
+  constanten met universa: Eq.{1}; PoincareConjecture.SmoothConjectureFor.{u_1}; OfNat.ofNat.{0}; Nat.{}; instOfNatNat.{}; LtsP4.SmoothConjectureFor.{u}
+
+=== [2026-12-05T21:06:30Z] stap 2: positieve rfl, universum expliciet
+--- LtsP4R4: exit 0, 4628 ms, fouten 0, waarschuwingen 0, meldingen 0
+'LtsP4R4.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>> oordeel LtsP4R4: geen fout
+'LtsP4R4.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- LtsP4R4U: exit 0, 4433 ms, fouten 0, waarschuwingen 0, meldingen 0
+LTSUNIV LtsP4R4.eq
+  levelParams = [u]
+  type (pp.universes) = Eq.{1} (PoincareConjecture.SmoothConjectureFor.{u} 4) (LtsP4.SmoothConjectureFor.{u} 4)
+  constanten met universa: Eq.{1}; PoincareConjecture.SmoothConjectureFor.{u}; OfNat.ofNat.{0}; Nat.{}; instOfNatNat.{}; LtsP4.SmoothConjectureFor.{u}
+
+=== [2026-12-05T21:06:39Z] stap 3: criterium op N1 (moet AFGEWEZEN geven)
+--- LtsP4R4N1: exit 1, 4435 ms, fouten 2, waarschuwingen 0, meldingen 2
+/scratch/p4r4/src/LtsP4R4N1.lean:7:0: error: Not a definitional equality: the left-hand side
+  PoincareConjecture.SmoothConjectureFor 4
+is not definitionally equal to the right-hand side
+  LtsP4.SmoothConjectureFor 5
+/scratch/p4r4/src/LtsP4R4N1.lean:7:147: error: Type mismatch
+  rfl
+has type
+  ?m.5 = ?m.5
+but is expected to have type
+  PoincareConjecture.SmoothConjectureFor 4 = LtsP4.SmoothConjectureFor 5
+>>> oordeel LtsP4R4N1: AFGEWEZEN (rfl): melding op 7:0, theorem-regel 7 (informatief)
+
+=== [2026-12-05T21:06:44Z] stap 2: tegenproef .{u} links, .{v} rechts (moet AFGEWEZEN geven)
+--- LtsP4R4T: exit 1, 4458 ms, fouten 2, waarschuwingen 0, meldingen 2
+/scratch/p4r4/src/LtsP4R4T.lean:7:0: error: Not a definitional equality: the left-hand side
+  PoincareConjecture.SmoothConjectureFor 4
+is not definitionally equal to the right-hand side
+  LtsP4.SmoothConjectureFor 4
+/scratch/p4r4/src/LtsP4R4T.lean:7:146: error: Type mismatch
+  rfl
+has type
+  ?m.5 = ?m.5
+but is expected to have type
+  PoincareConjecture.SmoothConjectureFor 4 = LtsP4.SmoothConjectureFor 4
+>>> oordeel LtsP4R4T: AFGEWEZEN (rfl): melding op 7:0, theorem-regel 7 (informatief)
+
+=== [2026-12-05T21:06:48Z] stap 3: N2 (moet AFGEWEZEN geven)
+--- LtsP4R4N2: exit 1, 4384 ms, fouten 2, waarschuwingen 0, meldingen 2
+/scratch/p4r4/src/LtsP4R4N2.lean:7:0: error: Not a definitional equality: the left-hand side
+  PoincareConjecture.SmoothConjectureFor 4
+is not definitionally equal to the right-hand side
+  LtsP4N2.SmoothConjectureFor 4
+/scratch/p4r4/src/LtsP4R4N2.lean:7:149: error: Type mismatch
+  rfl
+has type
+  ?m.5 = ?m.5
+but is expected to have type
+  PoincareConjecture.SmoothConjectureFor 4 = LtsP4N2.SmoothConjectureFor 4
+>>> oordeel LtsP4R4N2: AFGEWEZEN (rfl): melding op 7:0, theorem-regel 7 (informatief)
+
+=== [2026-12-05T21:06:52Z] KernelAudit 31727c75 (zonder initializers): LtsP4R4.eq heeft het type LtsP4Eq.Stmt
+modules geïmporteerd: 11298
+formulering LtsP4Eq.Stmt uit module LtsP4Eq, universes [v]
+stelling LtsP4R4.eq uit module LtsP4R4, universes [u]
+KERNEL: LtsP4R4.eq heeft het type LtsP4Eq.Stmt (geaccepteerd)
+formulering gebruikt 34411 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 34411 constanten, waarvan 1 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 34411 constanten naar module (eerste passende groep):
+  Kopie: 1 constanten uit 1 modules
+  FormalConjectures: 1 constanten uit 1 modules
+  Mathlib: 27824 constanten uit 1125 modules
+  Lean-kern: 6432 constanten uit 130 modules
+  niet-vertrouwd, geen groep: 1 constanten uit 1 modules
+  vertrouwd (Lean, Mathlib, pakketten): 152 constanten uit 10 modules
+  som: 34411 (moet 34411 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  1	LtsP4R4
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+NIET IN AFSLUITING: Lean.ofReduceBool (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.ofReduceNat (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.trustCompiler (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four (bestaat wel, module FormalConjectures.Millennium.Poincare)
+KERNELAUDIT: OK
+KernelAudit exit 0, 27389 ms
+40f3b2ab7697e4ffd63dbe8e0318b6acc7386a5fbbb106e5482b134be37c81f3  /scratch/p4r4/olean/LtsP4.olean
+71e76eceb4141b8395adbef06a661b3779e4a0178647bb797d68f829061c9c6a  /scratch/p4r4/olean/LtsP4Eq.olean
+abc016c57f66984e0cc8a164b926e599a9cbf84f49013e537c4200f7ee7c71e0  /scratch/p4r4/olean/LtsP4N2.olean
+d6307344f2e48aab9ed932944484c0d66662e98ef5b0e78c1d01fe7ef77e5c1c  /scratch/p4r4/olean/LtsP4R4.olean
+358fa99e312cb92a1d0a798dcb2e66cb614a40b92792a44ec2dafa959e62ffd2  /scratch/p4r4/olean/LtsP4R4U.olean
+09fe86b432b6064e64197c6b54b71d436eb30bd3afd78ba72a73c41865809342  /scratch/p4r4/olean/LtsUniv.olean
+
+=== [2026-12-05T21:07:20Z] KLAAR
+
+=== samenvatting (alleen wat werkelijk gedraaid heeft)
+  bouw              geslaagd (exit 0, 2703 ms)
+  hulp              LtsUniv LtsP4 LtsP4N2 LtsP4Eq schoon
+  stap1             zoals verwacht: rfl faalt (2 fouten), 4 LTSUNIV-regels
+  rfl-positief      GESLAAGD (exit 0, 4628 ms, 0 meldingen buiten #print axioms)
+  crit-op-positief  geen fout
+  crit-op-N1        AFGEWEZEN (rfl): melding op 7:0, theorem-regel 7 (informatief)
+  axioms            'LtsP4R4.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+  tegenproef        AFGEWEZEN (rfl): melding op 7:0, theorem-regel 7 (informatief)
+  N2                AFGEWEZEN (rfl): melding op 7:0, theorem-regel 7 (informatief)
+  KernelAudit       OK (exit 0, 27389 ms)
+memory.peak=27539488768
+einde (exit 0) om 2026-12-05T21:07:20Z

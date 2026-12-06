@@ -1,0 +1,735 @@
+modules geïmporteerd: 7980
+STELLING OAI.Yamabe.exotic_four_sphere_exists soort thm module OAI.Yamabe.ExoticSphere levelParams=[]
+TYPE-DBG OAI.Yamabe.ExoticFourSphereExists
+TYPE-PP OAI.Yamabe.ExoticFourSphereExists
+AFSLUITING 132884 constanten, waarvan 53998 uit de niet-vertrouwde voorvoegsels [OAI]
+ONTBREKEND []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+AXIOMA'S (.olean-gegevens, #print axioms): #[propext, Classical.choice, Quot.sound]
+UNSAFE/PARTIAL []
+OPAQUE-IN-AFSLUITING 67 (per groep: [(Mathlib, 59), (overig, 6), (Lean-kern, 2)])
+OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.1959956828._hygCtx._hyg.8 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+OPAQUE LinearMap.wrapped._@.Mathlib.LinearAlgebra.Determinant.3313153336._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Determinant groep Mathlib
+OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.787831954._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+OPAQUE wrapped._@.Mathlib.Algebra.BigOperators.Finprod.2417567597._hygCtx._hyg.8 module Mathlib.Algebra.BigOperators.Finprod groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.1554134833._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.2921777918._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3022897883._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.InnerProductSpace.PiL2.3752396123._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.PiL2 groep Mathlib
+OPAQUE wrapped._@.Mathlib.LinearAlgebra.Dimension.Basic.3070247278._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Dimension.Basic groep Mathlib
+OPAQUE wrapped._@.Mathlib.LinearAlgebra.Finsupp.LinearCombination.859253174._hygCtx._hyg.2 module Mathlib.LinearAlgebra.Finsupp.LinearCombination groep Mathlib
+OPAQUE wrapped._@.Mathlib.Topology.Defs.Filter.2998874748._hygCtx._hyg.2 module Mathlib.Topology.Defs.Filter groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.126441222._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.1401907169._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Asymptotics.wrapped._@.Mathlib.Analysis.Asymptotics.Defs.2970832229._hygCtx._hyg.2 module Mathlib.Analysis.Asymptotics.Defs groep Mathlib
+OPAQUE Complex.wrapped._@.Mathlib.Analysis.Complex.Exponential.867311647._hygCtx._hyg.2 module Mathlib.Analysis.Complex.Exponential groep Mathlib
+OPAQUE IsUnifLocDoublingMeasure.wrapped._@.Mathlib.MeasureTheory.Covering.DensityTheorem.1554790178._hygCtx._hyg.2 module Mathlib.MeasureTheory.Covering.DensityTheorem groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.1730801410._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.Analysis.FunctionalSpaces.SobolevInequality.3051830255._hygCtx._hyg.2 module Mathlib.Analysis.FunctionalSpaces.SobolevInequality groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Measure.MeasureSpaceDef.2399900266._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.MeasureSpaceDef groep Mathlib
+OPAQUE Metric.wrapped._@.Mathlib.Topology.MetricSpace.HausdorffDistance.433595793._hygCtx._hyg.2 module Mathlib.Topology.MetricSpace.HausdorffDistance groep Mathlib
+OPAQUE Orientation.wrapped._@.Mathlib.Analysis.InnerProductSpace.Orientation.2114562672._hygCtx._hyg.2 module Mathlib.Analysis.InnerProductSpace.Orientation groep Mathlib
+OPAQUE PiNat.wrapped._@.Mathlib.Topology.MetricSpace.PiNat.2189032603._hygCtx._hyg.8 module Mathlib.Topology.MetricSpace.PiNat groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Basic.2141038364._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Basic groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Smeval.3997496041._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Smeval groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.6358291._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.326038627._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.339334276._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1259013419._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.1745762101._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2153608522._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.2348678026._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3158186288._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.3335671075._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE Real.wrapped._@.Mathlib.Basic.Real.Basic.4282658333._hygCtx._hyg.2 module Mathlib.Basic.Real.Basic groep Mathlib
+OPAQUE StieltjesFunction.wrapped._@.Mathlib.MeasureTheory.Measure.Stieltjes.1973370438._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Stieltjes groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital.144533954._hygCtx._hyg.8 module Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.639413672._hygCtx._hyg.8 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Defs.1964793704._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.FDeriv.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.FDeriv.Symmetric.2709261267._hygCtx._hyg.40 module Mathlib.Analysis.Calculus.FDeriv.Symmetric groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Calculus.TangentCone.Defs.1253705803._hygCtx._hyg.2 module Mathlib.Analysis.Calculus.TangentCone.Defs groep Mathlib
+OPAQUE wrapped._@.Mathlib.Analysis.Normed.Module.FiniteDimension.3513382408._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Module.FiniteDimension groep Mathlib
+OPAQUE wrapped._@.Mathlib.MeasureTheory.Measure.Typeclasses.Finite.1878421158._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Typeclasses.Finite groep Mathlib
+OPAQUE wrapped._@.Mathlib.Topology.Algebra.InfiniteSum.Defs.1210274395._hygCtx._hyg.25 module Mathlib.Topology.Algebra.InfiniteSum.Defs groep Mathlib
+OPAQUE ContinuousLinearMap.wrapped._@.Mathlib.Analysis.Normed.Operator.Banach.754268252._hygCtx._hyg.2 module Mathlib.Analysis.Normed.Operator.Banach groep Mathlib
+OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.183366380._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+OPAQUE LinearMap.IsSymmetric.wrapped._@.Mathlib.Analysis.InnerProductSpace.Spectrum.2426543671._hygCtx._hyg.14 module Mathlib.Analysis.InnerProductSpace.Spectrum groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Constructions.Pi.668077722._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Pi groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Map.2681718712._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Map groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Prod.2487976536._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Prod groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Constructions.Polish.Basic.3011411360._hygCtx._hyg.2 module Mathlib.MeasureTheory.Constructions.Polish.Basic groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.Basic.266965040._hygCtx._hyg.8 module Mathlib.MeasureTheory.Integral.Bochner.Basic groep Mathlib
+OPAQUE MeasureTheory.wrapped._@.Mathlib.MeasureTheory.Integral.Lebesgue.Basic.3365958504._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Lebesgue.Basic groep Mathlib
+OPAQUE NormedSpace.wrapped._@.Mathlib.Analysis.Normed.Algebra.Exponential.267156490._hygCtx._hyg.8 module Mathlib.Analysis.Normed.Algebra.Exponential groep Mathlib
+OPAQUE Polynomial.wrapped._@.Mathlib.Algebra.Polynomial.Eval.Defs.2849575019._hygCtx._hyg.2 module Mathlib.Algebra.Polynomial.Eval.Defs groep Mathlib
+OPAQUE MeasureTheory.L1.wrapped._@.Mathlib.MeasureTheory.Integral.Bochner.L1.1479606858._hygCtx._hyg.2 module Mathlib.MeasureTheory.Integral.Bochner.L1 groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3118627775._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue.3676591092._hygCtx._hyg.8 module Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue groep Mathlib
+OPAQUE MeasureTheory.Measure.wrapped._@.Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar.3071773250._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar groep Mathlib
+OPAQUE Module.Basis.wrapped._@.Mathlib.MeasureTheory.Measure.Haar.OfBasis.29914027._hygCtx._hyg.2 module Mathlib.MeasureTheory.Measure.Haar.OfBasis groep Mathlib
+OPAQUE OAI.Yamabe.Manifolds.Density.wrapped._@.OAI.Yamabe.Manifolds.Density.Integral.3887147020._hygCtx._hyg.2 module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation groep overig
+OPAQUE _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation groep overig
+OPAQUE OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral groep overig
+OPAQUE OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex groep overig
+OPAQUE-BEKEND representation: OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation module OAI.Yamabe.Cohomology.CochainComplex in-afsluiting JA levelParams=[u]
+  type: (X : OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.{u}) → OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.CohomologyModel.{u} X
+  waarde: fun X =>   let W := LinearMap.ker.{0, 0, u, u} (OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.d.{u} X);   let N :=     Submodule.comap.{0, 0, u, u} (Submodule.subtype.{0, u} W) (LinearMap.range.{0, 0, u, u} (OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.d.{u} X));   let a := OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation._proof_2✝.{u} X;   let b := OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation._proof_3✝.{u} X;   Classical.choice.{u + 2} (OAI.Yamabe.Cohomology.AlexanderSpanier.RationalComplex.representation._proof_4✝.{u} X)
+  waarde-dbg-hash: 14950707991613865670 isUnsafe=false
+OPAQUE-BEKEND signTorsor: _private.OAI.Yamabe.Fredholm.DeterminantOrientation.0.OAI.Yamabe.Fredholm.signTorsor module OAI.Yamabe.Fredholm.DeterminantOrientation in-afsluiting JA levelParams=[u_1, u_2]
+  type: {E : Type u_1} →   [inst : NormedAddCommGroup.{u_1} E] →     [inst_1 : NormedSpace.{0, u_1} Real E] →       {F : Type u_2} →         [inst_2 : NormedAddCommGroup.{u_2} F] →           [inst_3 : NormedSpace.{0, u_2} Real F] → ContinuousLinearMap.{0, 0, u_1, u_2} (RingHom.id.{0} Real) E F → (T : Type) × Torsor.{0, 0} (Units.{0} Int) T
+  waarde: fun {E} [NormedAddCommGroup.{u_1} E] [NormedSpace.{0, u_1} Real E] {F} [NormedAddCommGroup.{u_2} F] [NormedSpace.{0, u_2} Real F] _L =>   Sigma.mk.{1, 0} (Units.{0} Int) inferInstance.{1}
+  waarde-dbg-hash: 10086341771760222620 isUnsafe=false
+OPAQUE-BEKEND orient: _private.OAI.Yamabe.Fredholm.Orientation.0.OAI.Yamabe.Fredholm.orient module OAI.Yamabe.Fredholm.Orientation in-afsluiting JA levelParams=[u_1]
+  type: (V : Type u_1) → [inst : AddCommGroup.{u_1} V] → [Module.{0, u_1} Real V] → (T : Type) × Torsor.{0, 0} (Units.{0} Int) T
+  waarde: fun V [AddCommGroup.{u_1} V] [Module.{0, u_1} Real V] => Sigma.mk.{1, 0} (Units.{0} Int) inferInstance.{1}
+  waarde-dbg-hash: 12701271246072489052 isUnsafe=false
+OPAQUE-BEKEND selectDen: OAI.Yamabe.Manifolds.Density.selectDen module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+  type: (X : Type u_1) →   {E : Type u_2} →     [inst : TopologicalSpace.{u_1} X] →       [inst_1 : OAI.Yamabe.Manifolds.Space.{u_1} X] →         [inst_2 : NormedAddCommGroup.{u_2} E] →           [inst_3 : NormedSpace.{0, u_2} Real E] →             [inst_4 : OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] →               (n : Nat) →                 Subtype.{max (u_1 + 1) (u_2 + 1)} fun d =>                   (Exists.{max (u_1 + 1) (u_2 + 1)} fun d => OAI.Yamabe.Manifolds.Density.IsReferenceDensity.{u_1, u_2} d) →                     OAI.Yamabe.Manifolds.Density.IsReferenceDensity.{u_1, u_2} d
+  waarde: fun X {E} [TopologicalSpace.{u_1} X] [OAI.Yamabe.Manifolds.Space.{u_1} X] [NormedAddCommGroup.{u_2} E] [NormedSpace.{0, u_2} Real E]     [OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] n =>   Subtype.mk.{max (u_1 + 1) (u_2 + 1)} (Classical.epsilon.{max (u_1 + 1) (u_2 + 1)} OAI.Yamabe.Manifolds.Density.IsReferenceDensity.{u_1, u_2})     (OAI.Yamabe.Manifolds.Density.selectDen._proof_3✝.{u_1, u_2} X n)
+  waarde-dbg-hash: 14164827013555024391 isUnsafe=false
+OPAQUE-BEKEND selectVolume: OAI.Yamabe.Manifolds.Density.selectVolume module OAI.Yamabe.Manifolds.Density.Integral in-afsluiting JA levelParams=[u_1, u_2]
+  type: {X : Type u_1} →   {E : Type u_2} →     [inst : TopologicalSpace.{u_1} X] →       [inst_1 : OAI.Yamabe.Manifolds.Space.{u_1} X] →         [inst_2 : NormedAddCommGroup.{u_2} E] →           [inst_3 : NormedSpace.{0, u_2} Real E] →             [inst_4 : OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] →               {n : Nat} →                 [inst_5 : MeasurableSpace.{u_1} X] →                   (d : OAI.Yamabe.Manifolds.Density.{u_1, u_2, 0} X n Real) →                     Subtype.{u_1 + 1} fun μ =>                       (Exists.{u_1 + 1} fun μ => OAI.Yamabe.Manifolds.Density.IsReferenceMeasure.{u_1, u_2} d μ) →                         OAI.Yamabe.Manifolds.Density.IsReferenceMeasure.{u_1, u_2} d μ
+  waarde: fun {X} {E} [TopologicalSpace.{u_1} X] [OAI.Yamabe.Manifolds.Space.{u_1} X] [NormedAddCommGroup.{u_2} E] [NormedSpace.{0, u_2} Real E]     [OAI.Yamabe.Manifolds.Model.{u_1, u_2} X E] {n} [MeasurableSpace.{u_1} X] d =>   Subtype.mk.{u_1 + 1} (Classical.epsilon.{u_1 + 1} (OAI.Yamabe.Manifolds.Density.IsReferenceMeasure.{u_1, u_2} d))     (OAI.Yamabe.Manifolds.Density.selectVolume._proof_3✝.{u_1, u_2} d)
+  waarde-dbg-hash: 11193845881108020083 isUnsafe=false
+TYPE-DIRECT 1 constanten: [OAI.Yamabe.ExoticFourSphereExists]
+TYPEAFSLUITING 34705 constanten, ontbrekend []; per groep: [(Mathlib, 28118), (overig, 4), (Mathlib-afhankelijkheid, 153), (Lean-kern, 6430)]
+TYPEAFSLUITING-AFHANKELIJKHEDEN modules: [Aesop.BuiltinRules, Batteries.Logic, Batteries.Classes.Order, Batteries.Classes.RatCast, Batteries.Control.AlternativeMonad, Batteries.Tactic.Trans, Batteries.Data.List.Basic, Batteries.Data.List.Lemmas, Batteries.Data.List.Pairwise, Batteries.Data.List.Perm]
+TYPE-NIET-MATHLIB OAI.Yamabe.Coord4 soort def module OAI.Yamabe.FourSphere groep overig direct-in-type nee
+TYPE-NIET-MATHLIB OAI.Yamabe.ExoticFourSphere soort def module OAI.Yamabe.FourSphere groep overig direct-in-type nee
+TYPE-NIET-MATHLIB OAI.Yamabe.ExoticFourSphereExists soort def module OAI.Yamabe.FourSphere groep overig direct-in-type ja
+TYPE-NIET-MATHLIB OAI.Yamabe.Sphere4 soort def module OAI.Yamabe.FourSphere groep overig direct-in-type nee
+IMPORTS OAI.Yamabe.FourSphere := [Init, Init, Mathlib.Geometry.Manifold.Instances.Sphere, Mathlib.Geometry.Manifold.Diffeomorph]
+DEF OAI.Yamabe.Coord4 levelParams=[]
+  type: Type
+  waarde: EuclideanSpace.{0, 0} Real (Fin 4)
+DEF OAI.Yamabe.ExoticFourSphere levelParams=[]
+  type: (X : Type) → [inst : TopologicalSpace.{0} X] → [ChartedSpace.{0, 0} OAI.Yamabe.Coord4 X] → Prop
+  waarde: fun X [TopologicalSpace.{0} X] [ChartedSpace.{0, 0} OAI.Yamabe.Coord4 X] =>
+  |   And (IsManifold.{0, 0, 0, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) (WithTop.some.{0} Top.top.{0}) X)
+  |     (And (Nonempty.{1} (Homeomorph.{0, 0} X OAI.Yamabe.Sphere4))
+  |       (Not
+  |         (Nonempty.{1}
+  |           (Diffeomorph.{0, 0, 0, 0, 0, 0, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4)))
+  |             (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) X OAI.Yamabe.Sphere4 (WithTop.some.{0} Top.top.{0})))))
+DEF OAI.Yamabe.ExoticFourSphereExists levelParams=[]
+  type: Prop
+  waarde: Exists.{2} fun X => Exists.{1} fun x => Exists.{1} fun x_1 => OAI.Yamabe.ExoticFourSphere X
+DEF OAI.Yamabe.Sphere4 levelParams=[]
+  type: Type
+  waarde: Set.Elem.{0} (Metric.sphere.{0} 0 1)
+UITGEVOUWEN (resterende niet-Mathlib-constanten: []):
+  | Exists.{2} fun X =>
+  |   Exists.{1} fun x =>
+  |     Exists.{1} fun x_1 =>
+  |       And (IsManifold.{0, 0, 0, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) (WithTop.some.{0} Top.top.{0}) X)
+  |         (And (Nonempty.{1} (Homeomorph.{0, 0} X (Set.Elem.{0} (Metric.sphere.{0} 0 1))))
+  |           (Not
+  |             (Nonempty.{1}
+  |               (Diffeomorph.{0, 0, 0, 0, 0, 0, 0} (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4)))
+  |                 (modelWithCornersSelf.{0, 0} Real (EuclideanSpace.{0, 0} Real (Fin 4))) X (Set.Elem.{0} (Metric.sphere.{0} 0 1))
+  |                 (WithTop.some.{0} Top.top.{0})))))
+UITGEVOUWEN-EXPLICIET (pp.explicit):
+  | @Exists.{2} Type fun X =>
+  |   @Exists.{1} (TopologicalSpace.{0} X) fun x =>
+  |     @Exists.{1}
+  |       (@ChartedSpace.{0, 0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |         (@PiLp.topologicalSpace.{0, 0}
+  |           (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |             (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |               (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |               PiLp.innerProductSpace._proof_1))
+  |           (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fun i =>
+  |           @UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+  |         X x)
+  |       fun x_1 =>
+  |       And
+  |         (@IsManifold.{0, 0, 0, 0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)
+  |           (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |           (@PiLp.normedAddCommGroup.{0, 0}
+  |             (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |               (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                 (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                 PiLp.innerProductSpace._proof_1))
+  |             (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |             (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)
+  |           (@PiLp.normedSpace.{0, 0, 0}
+  |             (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |               (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                 (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                 PiLp.innerProductSpace._proof_1))
+  |             Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |             (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  |             (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))
+  |             (fun i =>
+  |               @NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                 (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                   (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |             fun i =>
+  |             @InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+  |               (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                 (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                   (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |               (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+  |           (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |           (@UniformSpace.toTopologicalSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |             (@PseudoMetricSpace.toUniformSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |               (@SeminormedAddCommGroup.toPseudoMetricSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                 (@NormedAddCommGroup.toSeminormedAddCommGroup.{0}
+  |                   (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                   (@PiLp.normedAddCommGroup.{0, 0}
+  |                     (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                       (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                         (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                         PiLp.innerProductSpace._proof_1))
+  |                     (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                     (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)))))
+  |           (@modelWithCornersSelf.{0, 0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)
+  |             (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |             (@PiLp.normedAddCommGroup.{0, 0}
+  |               (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                 (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                   (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                   PiLp.innerProductSpace._proof_1))
+  |               (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |               (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)
+  |             (@PiLp.normedSpace.{0, 0, 0}
+  |               (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                 (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                   (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                   PiLp.innerProductSpace._proof_1))
+  |               Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |               (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  |               (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))
+  |               (fun i =>
+  |                 @NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                   (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                     (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |               fun i =>
+  |               @InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+  |                 (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                   (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                     (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                 (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike)))
+  |           (@WithTop.some.{0} ENat (@Top.top.{0} ENat instTopENat)) X x x_1)
+  |         (And
+  |           (Nonempty.{1}
+  |             (@Homeomorph.{0, 0} X
+  |               (@Set.Elem.{0}
+  |                 (EuclideanSpace.{0, 0} Real
+  |                   (Fin
+  |                     (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                       (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                 (@Metric.sphere.{0}
+  |                   (EuclideanSpace.{0, 0} Real
+  |                     (Fin
+  |                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                   (@PiLp.instPseudoMetricSpace.{0, 0}
+  |                     (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                       (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                         (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                         PiLp.innerProductSpace._proof_1))
+  |                     (Fin
+  |                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                     (fun x => Real) fact_one_le_two_ennreal
+  |                     (Fin.fintype
+  |                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                     fun i => Real.pseudoMetricSpace)
+  |                   (@OfNat.ofNat.{0}
+  |                     (EuclideanSpace.{0, 0} Real
+  |                       (Fin
+  |                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                     (nat_lit 0)
+  |                     (@Zero.toOfNat0.{0}
+  |                       (EuclideanSpace.{0, 0} Real
+  |                         (Fin
+  |                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                       (@NegZeroClass.toZero.{0}
+  |                         (EuclideanSpace.{0, 0} Real
+  |                           (Fin
+  |                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                         (@SubNegZeroMonoid.toNegZeroClass.{0}
+  |                           (EuclideanSpace.{0, 0} Real
+  |                             (Fin
+  |                               (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                 (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                           (@SubtractionMonoid.toSubNegZeroMonoid.{0}
+  |                             (EuclideanSpace.{0, 0} Real
+  |                               (Fin
+  |                                 (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                   (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                             (@SubtractionCommMonoid.toSubtractionMonoid.{0}
+  |                               (EuclideanSpace.{0, 0} Real
+  |                                 (Fin
+  |                                   (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                     (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                               (@AddCommGroup.toDivisionAddCommMonoid.{0}
+  |                                 (EuclideanSpace.{0, 0} Real
+  |                                   (Fin
+  |                                     (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                       (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                       (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                 (@WithLp.instAddCommGroup.{0}
+  |                                   (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                                     (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                                       (@AddMonoidWithOne.toNatCast.{0} ENNReal
+  |                                         (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                                       PiLp.innerProductSpace._proof_1))
+  |                                   (Fin
+  |                                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) →
+  |                                     Real)
+  |                                   (@Pi.addCommGroup.{0, 0}
+  |                                     (Fin
+  |                                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                                     (fun x => Real) fun i => Real.instAddCommGroup)))))))))
+  |                   (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+  |               x
+  |               (@instTopologicalSpaceSubtype.{0}
+  |                 (EuclideanSpace.{0, 0} Real
+  |                   (Fin
+  |                     (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                       (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                 (fun x =>
+  |                   @Membership.mem.{0, 0}
+  |                     (EuclideanSpace.{0, 0} Real
+  |                       (Fin
+  |                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                     (Set.{0}
+  |                       (EuclideanSpace.{0, 0} Real
+  |                         (Fin
+  |                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))
+  |                     (@Set.instMembership.{0}
+  |                       (EuclideanSpace.{0, 0} Real
+  |                         (Fin
+  |                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))
+  |                     (@Metric.sphere.{0}
+  |                       (EuclideanSpace.{0, 0} Real
+  |                         (Fin
+  |                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                       (@PiLp.instPseudoMetricSpace.{0, 0}
+  |                         (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                           (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                             (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                             PiLp.innerProductSpace._proof_1))
+  |                         (Fin
+  |                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                         (fun x => Real) fact_one_le_two_ennreal
+  |                         (Fin.fintype
+  |                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                         fun i => Real.pseudoMetricSpace)
+  |                       (@OfNat.ofNat.{0}
+  |                         (EuclideanSpace.{0, 0} Real
+  |                           (Fin
+  |                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                         (nat_lit 0)
+  |                         (@Zero.toOfNat0.{0}
+  |                           (EuclideanSpace.{0, 0} Real
+  |                             (Fin
+  |                               (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                 (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                           (@NegZeroClass.toZero.{0}
+  |                             (EuclideanSpace.{0, 0} Real
+  |                               (Fin
+  |                                 (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                   (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                             (@SubNegZeroMonoid.toNegZeroClass.{0}
+  |                               (EuclideanSpace.{0, 0} Real
+  |                                 (Fin
+  |                                   (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                     (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                               (@SubtractionMonoid.toSubNegZeroMonoid.{0}
+  |                                 (EuclideanSpace.{0, 0} Real
+  |                                   (Fin
+  |                                     (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                       (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                       (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                 (@SubtractionCommMonoid.toSubtractionMonoid.{0}
+  |                                   (EuclideanSpace.{0, 0} Real
+  |                                     (Fin
+  |                                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                   (@AddCommGroup.toDivisionAddCommMonoid.{0}
+  |                                     (EuclideanSpace.{0, 0} Real
+  |                                       (Fin
+  |                                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                           (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                     (@WithLp.instAddCommGroup.{0}
+  |                                       (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                                         (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                                           (@AddMonoidWithOne.toNatCast.{0} ENNReal
+  |                                             (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                                           PiLp.innerProductSpace._proof_1))
+  |                                       (Fin
+  |                                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                             (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) →
+  |                                         Real)
+  |                                       (@Pi.addCommGroup.{0, 0}
+  |                                         (Fin
+  |                                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                             (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                                         (fun x => Real) fun i => Real.instAddCommGroup)))))))))
+  |                       (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+  |                     x)
+  |                 (@PiLp.topologicalSpace.{0, 0}
+  |                   (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                     (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                       (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                       PiLp.innerProductSpace._proof_1))
+  |                   (Fin
+  |                     (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                       (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                   (fun x => Real) fun i => @UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace)))))
+  |           (Not
+  |             (Nonempty.{1}
+  |               (@Diffeomorph.{0, 0, 0, 0, 0, 0, 0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)
+  |                 (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                 (@PiLp.normedAddCommGroup.{0, 0}
+  |                   (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                     (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                       (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                       PiLp.innerProductSpace._proof_1))
+  |                   (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                   (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)
+  |                 (@PiLp.normedSpace.{0, 0, 0}
+  |                   (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                     (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                       (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                       PiLp.innerProductSpace._proof_1))
+  |                   Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                   (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  |                   (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))
+  |                   (fun i =>
+  |                     @NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                       (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                         (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                   fun i =>
+  |                   @InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+  |                     (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                       (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                         (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                     (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+  |                 (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                 (@PiLp.normedAddCommGroup.{0, 0}
+  |                   (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                     (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                       (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                       PiLp.innerProductSpace._proof_1))
+  |                   (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                   (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)
+  |                 (@PiLp.normedSpace.{0, 0, 0}
+  |                   (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                     (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                       (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                       PiLp.innerProductSpace._proof_1))
+  |                   Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                   (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  |                   (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))
+  |                   (fun i =>
+  |                     @NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                       (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                         (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                   fun i =>
+  |                   @InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+  |                     (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                       (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                         (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                     (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))
+  |                 (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                 (@UniformSpace.toTopologicalSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                   (@PseudoMetricSpace.toUniformSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                     (@SeminormedAddCommGroup.toPseudoMetricSpace.{0}
+  |                       (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                       (@NormedAddCommGroup.toSeminormedAddCommGroup.{0}
+  |                         (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                         (@PiLp.normedAddCommGroup.{0, 0}
+  |                           (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                             (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                               (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                               PiLp.innerProductSpace._proof_1))
+  |                           (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                           (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)))))
+  |                 (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                 (@UniformSpace.toTopologicalSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                   (@PseudoMetricSpace.toUniformSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                     (@SeminormedAddCommGroup.toPseudoMetricSpace.{0}
+  |                       (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                       (@NormedAddCommGroup.toSeminormedAddCommGroup.{0}
+  |                         (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                         (@PiLp.normedAddCommGroup.{0, 0}
+  |                           (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                             (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                               (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                               PiLp.innerProductSpace._proof_1))
+  |                           (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                           (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)))))
+  |                 (@modelWithCornersSelf.{0, 0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)
+  |                   (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                   (@PiLp.normedAddCommGroup.{0, 0}
+  |                     (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                       (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                         (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                         PiLp.innerProductSpace._proof_1))
+  |                     (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                     (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)
+  |                   (@PiLp.normedSpace.{0, 0, 0}
+  |                     (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                       (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                         (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                         PiLp.innerProductSpace._proof_1))
+  |                     Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                     (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  |                     (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))
+  |                     (fun i =>
+  |                       @NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                         (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                           (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                     fun i =>
+  |                     @InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+  |                       (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                         (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                           (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                       (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike)))
+  |                 (@modelWithCornersSelf.{0, 0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)
+  |                   (EuclideanSpace.{0, 0} Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  |                   (@PiLp.normedAddCommGroup.{0, 0}
+  |                     (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                       (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                         (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                         PiLp.innerProductSpace._proof_1))
+  |                     (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                     (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) fun i => Real.normedAddCommGroup)
+  |                   (@PiLp.normedSpace.{0, 0, 0}
+  |                     (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                       (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                         (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                         PiLp.innerProductSpace._proof_1))
+  |                     Real (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (fun x => Real) fact_one_le_two_ennreal
+  |                     (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  |                     (@NontriviallyNormedField.toNormedField.{0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField))
+  |                     (fun i =>
+  |                       @NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                         (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                           (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                     fun i =>
+  |                     @InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike
+  |                       (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real
+  |                         (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real
+  |                           (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (@NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing))))
+  |                       (@RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike)))
+  |                 X x x_1
+  |                 (@Set.Elem.{0}
+  |                   (EuclideanSpace.{0, 0} Real
+  |                     (Fin
+  |                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                   (@Metric.sphere.{0}
+  |                     (EuclideanSpace.{0, 0} Real
+  |                       (Fin
+  |                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                     (@PiLp.instPseudoMetricSpace.{0, 0}
+  |                       (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                         (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                           (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                           PiLp.innerProductSpace._proof_1))
+  |                       (Fin
+  |                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                       (fun x => Real) fact_one_le_two_ennreal
+  |                       (Fin.fintype
+  |                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                       fun i => Real.pseudoMetricSpace)
+  |                     (@OfNat.ofNat.{0}
+  |                       (EuclideanSpace.{0, 0} Real
+  |                         (Fin
+  |                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                       (nat_lit 0)
+  |                       (@Zero.toOfNat0.{0}
+  |                         (EuclideanSpace.{0, 0} Real
+  |                           (Fin
+  |                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                         (@NegZeroClass.toZero.{0}
+  |                           (EuclideanSpace.{0, 0} Real
+  |                             (Fin
+  |                               (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                 (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                           (@SubNegZeroMonoid.toNegZeroClass.{0}
+  |                             (EuclideanSpace.{0, 0} Real
+  |                               (Fin
+  |                                 (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                   (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                             (@SubtractionMonoid.toSubNegZeroMonoid.{0}
+  |                               (EuclideanSpace.{0, 0} Real
+  |                                 (Fin
+  |                                   (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                     (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                               (@SubtractionCommMonoid.toSubtractionMonoid.{0}
+  |                                 (EuclideanSpace.{0, 0} Real
+  |                                   (Fin
+  |                                     (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                       (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                       (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                 (@AddCommGroup.toDivisionAddCommMonoid.{0}
+  |                                   (EuclideanSpace.{0, 0} Real
+  |                                     (Fin
+  |                                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                   (@WithLp.instAddCommGroup.{0}
+  |                                     (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                                       (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                                         (@AddMonoidWithOne.toNatCast.{0} ENNReal
+  |                                           (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                                         PiLp.innerProductSpace._proof_1))
+  |                                     (Fin
+  |                                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                           (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) →
+  |                                       Real)
+  |                                     (@Pi.addCommGroup.{0, 0}
+  |                                       (Fin
+  |                                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                           (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                                       (fun x => Real) fun i => Real.instAddCommGroup)))))))))
+  |                     (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+  |                 (@instTopologicalSpaceSubtype.{0}
+  |                   (EuclideanSpace.{0, 0} Real
+  |                     (Fin
+  |                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                   (fun x =>
+  |                     @Membership.mem.{0, 0}
+  |                       (EuclideanSpace.{0, 0} Real
+  |                         (Fin
+  |                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                       (Set.{0}
+  |                         (EuclideanSpace.{0, 0} Real
+  |                           (Fin
+  |                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))
+  |                       (@Set.instMembership.{0}
+  |                         (EuclideanSpace.{0, 0} Real
+  |                           (Fin
+  |                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))
+  |                       (@Metric.sphere.{0}
+  |                         (EuclideanSpace.{0, 0} Real
+  |                           (Fin
+  |                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                         (@PiLp.instPseudoMetricSpace.{0, 0}
+  |                           (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                             (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                               (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                               PiLp.innerProductSpace._proof_1))
+  |                           (Fin
+  |                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                           (fun x => Real) fact_one_le_two_ennreal
+  |                           (Fin.fintype
+  |                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                           fun i => Real.pseudoMetricSpace)
+  |                         (@OfNat.ofNat.{0}
+  |                           (EuclideanSpace.{0, 0} Real
+  |                             (Fin
+  |                               (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                 (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                           (nat_lit 0)
+  |                           (@Zero.toOfNat0.{0}
+  |                             (EuclideanSpace.{0, 0} Real
+  |                               (Fin
+  |                                 (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                   (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                             (@NegZeroClass.toZero.{0}
+  |                               (EuclideanSpace.{0, 0} Real
+  |                                 (Fin
+  |                                   (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                     (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                               (@SubNegZeroMonoid.toNegZeroClass.{0}
+  |                                 (EuclideanSpace.{0, 0} Real
+  |                                   (Fin
+  |                                     (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                       (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                       (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                 (@SubtractionMonoid.toSubNegZeroMonoid.{0}
+  |                                   (EuclideanSpace.{0, 0} Real
+  |                                     (Fin
+  |                                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                   (@SubtractionCommMonoid.toSubtractionMonoid.{0}
+  |                                     (EuclideanSpace.{0, 0} Real
+  |                                       (Fin
+  |                                         (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                           (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                           (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                     (@AddCommGroup.toDivisionAddCommMonoid.{0}
+  |                                       (EuclideanSpace.{0, 0} Real
+  |                                         (Fin
+  |                                           (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                             (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                             (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+  |                                       (@WithLp.instAddCommGroup.{0}
+  |                                         (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                                           (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                                             (@AddMonoidWithOne.toNatCast.{0} ENNReal
+  |                                               (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                                             PiLp.innerProductSpace._proof_1))
+  |                                         (Fin
+  |                                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                               (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) →
+  |                                           Real)
+  |                                         (@Pi.addCommGroup.{0, 0}
+  |                                           (Fin
+  |                                             (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+  |                                               (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                                               (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                                           (fun x => Real) fun i => Real.instAddCommGroup)))))))))
+  |                         (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+  |                       x)
+  |                   (@PiLp.topologicalSpace.{0, 0}
+  |                     (@OfNat.ofNat.{0} ENNReal (nat_lit 2)
+  |                       (@instOfNatAtLeastTwo.{0} ENNReal (nat_lit 2)
+  |                         (@AddMonoidWithOne.toNatCast.{0} ENNReal (@AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne))
+  |                         PiLp.innerProductSpace._proof_1))
+  |                     (Fin
+  |                       (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+  |                         (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+  |                     (fun x => Real) fun i => @UniformSpace.toTopologicalSpace.{0} Real (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace)))
+  |                 (instChartedSpaceEuclideanSpaceRealFinElemHAddNatOfNatSphere (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  |                 (@WithTop.some.{0} ENat (@Top.top.{0} ENat instTopENat))))))
+UITGEVOUWEN-DBG Exists.{2} Type (fun (X : Type) => Exists.{1} (TopologicalSpace.{0} X) (fun (x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.16 : TopologicalSpace.{0} X) => Exists.{1} (ChartedSpace.{0, 0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.topologicalSpace.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => UniformSpace.toTopologicalSpace.{0} Real (PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))) X x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.16) (fun (x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.24 : ChartedSpace.{0, 0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.topologicalSpace.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => UniformSpace.toTopologicalSpace.{0} Real (PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))) X x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.16) => And (IsManifold.{0, 0, 0, 0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)) (PiLp.normedSpace.{0, 0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (NontriviallyNormedField.toNormedField.{0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike (NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (UniformSpace.toTopologicalSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PseudoMetricSpace.toUniformSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (SeminormedAddCommGroup.toPseudoMetricSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (NormedAddCommGroup.toSeminormedAddCommGroup.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)))))) (modelWithCornersSelf.{0, 0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)) (PiLp.normedSpace.{0, 0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (NontriviallyNormedField.toNormedField.{0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike (NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike)))) (WithTop.some.{0} ENat (Top.top.{0} ENat instTopENat)) X x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.16 x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.24) (And (Nonempty.{1} (Homeomorph.{0, 0} X (Set.Elem.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (Metric.sphere.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (PiLp.instPseudoMetricSpace.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) fact_one_le_two_ennreal (Fin.fintype (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real.pseudoMetricSpace)) (OfNat.ofNat.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) 0 (Zero.toOfNat0.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (NegZeroClass.toZero.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubNegZeroMonoid.toNegZeroClass.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubtractionMonoid.toSubNegZeroMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubtractionCommMonoid.toSubtractionMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (AddCommGroup.toDivisionAddCommMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (WithLp.instAddCommGroup.{0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) ((Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) -> Real) (Pi.addCommGroup.{0, 0} (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real.instAddCommGroup)))))))))) (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne)))) x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.16 (instTopologicalSpaceSubtype.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (fun (x : EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) => Membership.mem.{0, 0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (Set.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))))) (Set.instMembership.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))))) (Metric.sphere.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (PiLp.instPseudoMetricSpace.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) fact_one_le_two_ennreal (Fin.fintype (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real.pseudoMetricSpace)) (OfNat.ofNat.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) 0 (Zero.toOfNat0.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (NegZeroClass.toZero.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubNegZeroMonoid.toNegZeroClass.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubtractionMonoid.toSubNegZeroMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubtractionCommMonoid.toSubtractionMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (AddCommGroup.toDivisionAddCommMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (WithLp.instAddCommGroup.{0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) ((Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) -> Real) (Pi.addCommGroup.{0, 0} (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real.instAddCommGroup)))))))))) (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne))) x) (PiLp.topologicalSpace.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => UniformSpace.toTopologicalSpace.{0} Real (PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace)))))) (Not (Nonempty.{1} (Diffeomorph.{0, 0, 0, 0, 0, 0, 0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)) (PiLp.normedSpace.{0, 0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (NontriviallyNormedField.toNormedField.{0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike (NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)) (PiLp.normedSpace.{0, 0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (NontriviallyNormedField.toNormedField.{0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike (NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike))) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (UniformSpace.toTopologicalSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PseudoMetricSpace.toUniformSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (SeminormedAddCommGroup.toPseudoMetricSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (NormedAddCommGroup.toSeminormedAddCommGroup.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)))))) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (UniformSpace.toTopologicalSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PseudoMetricSpace.toUniformSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (SeminormedAddCommGroup.toPseudoMetricSpace.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (NormedAddCommGroup.toSeminormedAddCommGroup.{0} (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)))))) (modelWithCornersSelf.{0, 0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)) (PiLp.normedSpace.{0, 0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (NontriviallyNormedField.toNormedField.{0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike (NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike)))) (modelWithCornersSelf.{0, 0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField) (EuclideanSpace.{0, 0} Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)))) (PiLp.normedAddCommGroup.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real.normedAddCommGroup)) (PiLp.normedSpace.{0, 0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) Real (Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => Real) fact_one_le_two_ennreal (Fin.fintype (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (NontriviallyNormedField.toNormedField.{0} Real (DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (fun (i : Fin (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) => InnerProductSpace.toNormedSpace.{0, 0} Real Real Real.instRCLike (NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Real (NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Real (SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Real (NormedCommRing.toSeminormedCommRing.{0} Real Real.normedCommRing)))) (RCLike.toInnerProductSpaceReal.{0} Real Real.instRCLike)))) X x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.16 x._@.OAI.Yamabe.FourSphere.147287557._hygCtx._hyg.24 (Set.Elem.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (Metric.sphere.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (PiLp.instPseudoMetricSpace.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) fact_one_le_two_ennreal (Fin.fintype (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real.pseudoMetricSpace)) (OfNat.ofNat.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) 0 (Zero.toOfNat0.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (NegZeroClass.toZero.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubNegZeroMonoid.toNegZeroClass.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubtractionMonoid.toSubNegZeroMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubtractionCommMonoid.toSubtractionMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (AddCommGroup.toDivisionAddCommMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (WithLp.instAddCommGroup.{0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) ((Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) -> Real) (Pi.addCommGroup.{0, 0} (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real.instAddCommGroup)))))))))) (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne)))) (instTopologicalSpaceSubtype.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (fun (x : EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) => Membership.mem.{0, 0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (Set.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))))) (Set.instMembership.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))))) (Metric.sphere.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (PiLp.instPseudoMetricSpace.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) fact_one_le_two_ennreal (Fin.fintype (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real.pseudoMetricSpace)) (OfNat.ofNat.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) 0 (Zero.toOfNat0.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (NegZeroClass.toZero.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubNegZeroMonoid.toNegZeroClass.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubtractionMonoid.toSubNegZeroMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (SubtractionCommMonoid.toSubtractionMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (AddCommGroup.toDivisionAddCommMonoid.{0} (EuclideanSpace.{0, 0} Real (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (WithLp.instAddCommGroup.{0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) ((Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) -> Real) (Pi.addCommGroup.{0, 0} (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real.instAddCommGroup)))))))))) (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne))) x) (PiLp.topologicalSpace.{0, 0} (OfNat.ofNat.{0} ENNReal 2 (instOfNatAtLeastTwo.{0} ENNReal 2 (AddMonoidWithOne.toNatCast.{0} ENNReal (AddCommMonoidWithOne.toAddMonoidWithOne.{0} ENNReal ENNReal.instAddCommMonoidWithOne)) PiLp.innerProductSpace._proof_1)) (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (fun (x._@.Mathlib.Analysis.InnerProductSpace.PiL2.209079104._hygCtx._hyg.45 : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => Real) (fun (i : Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) => UniformSpace.toTopologicalSpace.{0} Real (PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace)))) (instChartedSpaceEuclideanSpaceRealFinElemHAddNatOfNatSphere (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4))) (WithTop.some.{0} ENat (Top.top.{0} ENat instTopENat)))))))))
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+NIET IN AFSLUITING: Lean.ofReduceBool (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.ofReduceNat (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.trustCompiler (bestaat wel, module Init.Core)
+KERNELAUDITP4: OK

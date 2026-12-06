@@ -1,0 +1,1 @@
+run(){ echo "######## $*"; PATH=/home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin:/usr/bin:/bin LEAN_PATH=$PWD/ol timeout 300 lean --run ../own/KernelAuditP4.lean "$@" > out.txt 2>&1; rc=$?; grep -v '^  waarde:\|UITGEVOUWEN-DBG\|TYPE-DBG\|CHALLENGE-TYPE-DBG' out.txt | cut -c1-260; echo "exit $rc"; }

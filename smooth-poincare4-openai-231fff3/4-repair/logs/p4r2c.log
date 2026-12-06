@@ -1,0 +1,78 @@
+
+=== [2026-12-05T18:26:21Z] 0 programma's (command -v, in deze container)
+  bash -> /usr/bin/bash
+  lake -> /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lake
+  lean -> /home/node/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean
+  sha256sum -> /usr/bin/sha256sum
+  timeout -> /usr/bin/timeout
+  date -> /usr/bin/date
+  grep -> /usr/bin/grep
+  sed -> /usr/bin/sed
+  head -> /usr/bin/head
+  tail -> /usr/bin/tail
+  cat -> /usr/bin/cat
+  cp -> /usr/bin/cp
+  mkdir -> /usr/bin/mkdir
+  rm -> /usr/bin/rm
+  wc -> /usr/bin/wc
+  cut -> /usr/bin/cut
+  tr -> /usr/bin/tr
+  sort -> /usr/bin/sort
+  env -> /usr/bin/env
+
+=== [2026-12-05T18:26:21Z] omgeving
+memory.max=42949672960 memory.peak=27539488768
+/dev/nvme1n1    1.8T  1.5T  249G  86% /scratch
+lean-toolchain: leanprover/lean4:v4.33.1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+formal-conjectures HEAD (bestand): 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+KernelAudit.lean: OK
+LtsP4.lean: OK
+LtsP4Eq.lean: OK
+LtsP4EqPf.lean: OK
+LtsP4N1.lean: OK
+LtsP4N1Eq.lean: OK
+LtsP4N2.lean: OK
+LtsP4N2Eq.lean: OK
+FormalConjectures/Millennium/Poincare.lean: OK
+/checkq/files/p4r2/LtsP4.lean: OK
+kopie LtsP4.lean: sha256 54739180aae669fa36a02f89dd2e1748142bb8bfab8d85ae3743a08605d8bbff, gelijk aan de in de bouwer gekoppelde kopie (p4kB)
+
+=== [2026-12-05T18:26:21Z] 1 lake build FormalConjectures.Millennium.Poincare
+✔ [8987/8987] Built FormalConjectures.Millennium.Poincare (8.6s)
+Build completed successfully (8987 jobs).
+build exit 0, 14217 ms
+
+=== [2026-12-05T18:26:35Z] 2 positieve brug: kopie, formulering, rfl tegen type_of% van de echte bordstelling (vrij universum)
+--- LtsP4: exit 0, 16347 ms, fouten 0, meldingen 0
+--- LtsP4Eq: exit 0, 5013 ms, fouten 0, meldingen 0
+--- LtsP4EqPf: exit 1, 4912 ms, fouten 2, meldingen 2
+/scratch/p4r2/src/LtsP4EqPf.lean:8:0: error: Not a definitional equality: the left-hand side
+  PoincareConjecture.SmoothConjectureFor 4
+is not definitionally equal to the right-hand side
+  LtsP4.SmoothConjectureFor 4
+/scratch/p4r2/src/LtsP4EqPf.lean:10:2: error: Type mismatch
+  rfl
+has type
+  ?m.5 = ?m.5
+but is expected to have type
+  PoincareConjecture.SmoothConjectureFor 4 = LtsP4.SmoothConjectureFor 4
+'LtsP4EqPf.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LtsP4EqPf.eqDirect' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+STOP: LtsP4EqPf
+
+=== samenvatting (alleen wat werkelijk gedraaid heeft)
+  bouw             geslaagd (exit 0, 14217 ms)
+  LtsP4            compileert (exit 0, 0 meldingen, 16347 ms)
+  LtsP4Eq          compileert (exit 0, 0 meldingen, 5013 ms)
+  rfl-positief     MISLUKT (exit 1, fouten 2)
+  axioms           NIET GEDRAAID
+  N1-formulering   NIET GEDRAAID
+  N2-formulering   NIET GEDRAAID
+  N1-rfl           NIET GEDRAAID
+  N2-rfl           NIET GEDRAAID
+  KernelAudit      NIET GEDRAAID
+memory.peak=27539488768
+einde (exit 42) om 2026-12-05T18:27:01Z

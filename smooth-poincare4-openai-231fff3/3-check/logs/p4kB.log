@@ -1,0 +1,340 @@
+
+=== [2026-12-05T16:16:23Z] 0 omgeving (B)
+Linux 7.2.15-zabbly+ x86_64
+cpu's (nproc): 16, cpu.max: 1400000 100000
+memory.max: 51539607552
+memory.max=51539607552 memory.peak=31935627264 memory.current=25742905344 oom_kill=0
+df: Filesystem                         Size  Used Avail Use% Mounted on
+df: /dev/nvme1n1                       1.8T  1.5T  253G  86% /work
+df: /dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.1G  98% /buildq
+proxyvariabelen in de bouwer: 5 (niet doorgegeven)
+lean/lake/lean4export/nanoda-processen (via /proc): 0
+ok: 9d05789d2c5fba247f2f854c9ba886dd6c3105db98816e9f1663a02009bb74de  /buildq/files/p4k/SUMS
+invoer: 13 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib .git/HEAD (pakketkopie in /work/p4/proj): d13f23b723b8a846827a245b89c10fc7d3f11612
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+ok: 4d225bf90f2a537dea6251463f1545e423ca1bb40525828a15451dc45a2a8822  /work/p4/src/math/lean/ComparatorChallenges/SmoothPoincare.lean
+ok: d909326c381f58e9dc98af149c671a64337ceb4c81608723654e8d20929b147a  /work/p4/src/math/lean/OAI/Geometry/SmoothPoincare.lean
+kloon: HEAD 231fff3d84657fd4e36282e32c099d048bbe6b68
+ok: b82a704a7a9ee921d85c91abacf7ab546fba648e4df483bd1d3a7834bf3725a2  /buildq/files/p4kb/SUMS
+invoer B: 12 bestanden kloppen met SUMS
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/p4/k3/b/own/KernelAudit.lean
+ok: 257f72c72bc3b628063c7c06aa838b7cba9c54400dcf7e67ec19e788f7ff1918  /work/p4/k3/b/own/OpgStmt.lean
+
+=== [2026-12-05T16:16:24Z] B0 hashes vóór B, vergeleken met het begin (A)
+OAI-.olean's (voorB): 2545 bestanden, lijst-sha256 dfdd71046072852a6c89615eb126aaa2c63536e1a0dc87a21d9bf8299becdedd
+pakketten (Mathlib + 8), lib-mappen (voorB): 115894 bestanden, lijst-sha256 ac03249ad16d996206917e382962a0e61d52a646ee366b60561ffd85df96cd50
+toolchain + vertrouwde Mathlib van de zonnebloemmap (run3-na, 133643 bestanden): ongewijzigd (voorB)
+bronnen: 2547 .lean-bestanden, lijst gelijk aan fase 2 (6c98e096f0a74d6f5a3da63c7de1e2705aec38b3ae6e898a38fec5dddee4f205)
+(hashes voorB: 51 s)
+gelijk aan het begin
+
+=== [2026-12-05T16:17:15Z] 4 leanchecker --fresh OAI.Geometry.SmoothPoincare (achtergrond, grens 4 u)
+leanchecker gestart (subshell pid 480795) om 16:17:15
+
+=== [2026-12-05T16:17:15Z] 5a rooktest nanoda 0.4.33 (binary 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/p4/k3/bin/nanoda_bin
+b-smoke-accept         exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: succesregel, N=1
+b-smoke-reject-type    exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: typechecker: src/tc.rs:1006:71:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 173 B, sha256 12f16e0a9347efc107db0faa536147be84a08ea86d8cb19bd7e39e7254b4975f)
+    | 
+    | thread 'thread_0' (480843) panicked at src/tc.rs:1006:71:
+    | assertion failed: self.def_eq(u, v)
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+b-smoke-unpermitted    exit 1   AFGEWEZEN    verwacht AFGEWEZEN                 2 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+b-smoke-decline        exit 2   GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: nanoda weigert (exit 2): Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (1 regels, 99 B, sha256 a4d8bad000ea5ed8b5c7573e42e743a56208ff66789c216e28cfaddddd9553ee)
+    | Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+b-smoke-dup-panic      exit 101 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: exit 101 zonder herkende typecheckermelding (thread 'main' (480949) panicked at src/parser.rs:869:17:)
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 202 B, sha256 f381b67b6380e30229c0f1553f66a67bb0aaf11db21bbd86d1b8b94f6fdd9b6c)
+    | 
+    | thread 'main' (480949) panicked at src/parser.rs:869:17:
+    | assertion failed: self.declars.insert(name, definition).is_none()
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+/buildq/files/p4k/funcs.sh: line 19: 480989 Killed                  "$@" > "$out" 2> "$err"
+b-smoke-timeout        exit 124 GEWEIGERD    verwacht GEWEIGERD              1066 ms  VmHWM      2 MB  cgroup-piek  24616 MB (50%)  ok
+    reden: tijdslimiet bereikt
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+/buildq/files/p4k/funcs.sh: line 19: 481168 Killed                  "$@" > "$out" 2> "$err"
+b-smoke-signal         exit 137 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+    reden: signaal 9
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+b-info-spoof94         exit 0   GEACCEPTEERD verwacht INFO                      3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  info
+    reden: succesregel, N=1
+    --- stdout (3 regels, 67 B, sha256 2007fdbe7e47335ccb24aef466493370570c07c7cc4ab87f97d53c0fcf219e8d)
+    | axiom «Quot.sound» : Prop
+    | 
+    | Checked 1 declarations with no errors
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    expscan op spoof94: exit 3, zoals verwacht
+b-neg-projfromprop     exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      2 MB  cgroup-piek      0 MB (0%)  ok
+    reden: typechecker: src/tc.rs:535:21:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 152 B, sha256 1d8a258700a887989a8c497c930f478df095a5d547c8fb88ff6cbeaf67b04eb2)
+    | 
+    | thread 'thread_0' (481241) panicked at src/tc.rs:535:21:
+    | infer_proj prop
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+=== [2026-12-05T16:17:16Z] 5b negatieve controle met echte export: de challenge-stelling (sorry van OpenAI)
+export-chal              exit 0       11362 ms  VmHWM   6591 MB  cgroup-piek  25814 MB (52% van memory.max)
+chal.ndjson: 203338631 B, 3775665 regels, sha256 34d39d2859e8f2e20517cc5e5773339115de756fd27f0f9d8e1f30462a154eec
+naam sorryAx in de export: 1 keer
+NANODA_VERWACHT 35317
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+axioma ('sorryAx',): NIET TOEGESTAAN
+UITSLAG: niet-toegestane axioma's ["('sorryAx',)"]
+b-neg-chal-hard        exit 1   AFGEWEZEN    verwacht AFGEWEZEN              1969 ms  VmHWM    190 MB  cgroup-piek  25201 MB (51%)  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (3 regels, 92 B, sha256 427b4c8bff774e9479c0e0cdd9538902b7052fca07856d1473420cedfd546438)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+b-neg-chal-skip        exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD      3934 ms  VmHWM    285 MB  cgroup-piek  25307 MB (51%)  ok
+    reden: typechecker: src/tc.rs:238:17:
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (4 regels, 275 B, sha256 999dc0c3608b008cc613c4255d755a70981063e1de935d9a08efe4bb2948ec43)
+    | 
+    | thread 'thread_5' (483623) panicked at src/tc.rs:238:17:
+    | infer_const: declaration OAI.Geometry.SmoothPoincare.smooth_dimension_four_false depends on sorryAx which was not found in the environment
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+=== [2026-12-05T16:17:36Z] 5c nanoda gericht op OAI.Geometry.SmoothPoincare.smooth_dimension_four_false (alleen propext, Classical.choice, Quot.sound; hard error; grens 4 u)
+export-thm               exit 0       82083 ms  VmHWM   6468 MB  cgroup-piek  28082 MB (57% van memory.max)
+thm.ndjson: 1673931835 B, 30640772 regels, sha256 14982b941f1fd1dc97880ff74e5420acca35f452f1f92323193b9e766fe941ee
+naam sorryAx in de export thm: 0 keer
+expscan-thm              exit 0       13340 ms  VmHWM    282 MB  cgroup-piek  26270 MB (53% van memory.max)
+bestand: /work/p4/k3/exp/thm.ndjson
+regels: 30640772; namen: 945998; const-expressies: 325282
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "5045d0056413266e57c625dcd7c365b10e377c52", "version": "4.34.1"}}
+records: axiom=3, def=22986, thm=104511, opaque=67, quot=4, inductive=2331
+inductive-records bevatten: types=2331, ctors=2563, recs=2333
+NANODA_VERWACHT 134798
+unieke declaratienamen: 134798; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+declaraties met een punt binnen een naamcomponent (#94-constructie): 0, waarvan axioma's: 0
+vereist OAI.Geometry.SmoothPoincare.smooth_dimension_four_false: thm
+vereist OAI.Geometry.SmoothPoincare.SmoothConjectureFor: def
+vereist OAI.Yamabe.exotic_four_sphere_exists: thm
+UITSLAG: in orde
+nanoda-thm             exit 0   GEACCEPTEERD verwacht GEACCEPTEERD          64962 ms  VmHWM   2418 MB  cgroup-piek  28381 MB (57%)  ok
+    reden: succesregel, N=134798
+{ "export_file_path": "/work/p4/k3/exp/thm.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "unpermitted_axiom_hard_error": true, "nat_extension": true, "string_extension": true,
+  "num_threads": 8, "stack_size_bytes": 1073741824, "print_success_message": true,
+  "pp_to_stdout": true, "print_axioms": true }
+    --- stdout (7 regels, 270 B, sha256 1160fea5245d3910cc2a654a33a401baef9e3cdfdfb5676ab117d9120f36a47e)
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | Checked 134798 declarations with no errors
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+telling thm: nanoda 134798, export 134798; uitkomst GEACCEPTEERD (succesregel, N=134798)
+
+=== [2026-12-05T16:20:23Z] 6a brug a, bouwerkant: kopie (alleen Mathlib) -> smooth_dimension_four_false
+lean-LtsP4               exit 0        3861 ms  VmHWM   6730 MB  cgroup-piek  26687 MB (54% van memory.max)
+module LtsP4: exit 0, errors 0, sorry 0, waarschuwingen 0 (stijl 0)
+lean-LtsP4Stmt           exit 0        3366 ms  VmHWM   6710 MB  cgroup-piek  26643 MB (54% van memory.max)
+module LtsP4Stmt: exit 0, errors 0, sorry 0, waarschuwingen 0 (stijl 0)
+lean-LtsP4Link           exit 0        4686 ms  VmHWM   7806 MB  cgroup-piek  27123 MB (55% van memory.max)
+'LtsP4Link.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LtsP4Link.linkDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+module LtsP4Link: exit 0, errors 0, sorry 0, waarschuwingen 0 (stijl 0)
+#print axioms LtsP4Link.link: [Classical.choice Quot.sound propext ]
+#print axioms LtsP4Link.linkDirect: [Classical.choice Quot.sound propext ]
+lean-LtsP4NegT2          exit 1        4941 ms  VmHWM   7776 MB  cgroup-piek  27437 MB (55% van memory.max)
+LtsP4NegT2.lean:27:2: error: Type mismatch
+  OAI.Geometry.SmoothPoincare.smooth_dimension_four_false
+has type
+  ¬OAI.Geometry.SmoothPoincare.SmoothConjectureFor 4
+but is expected to have type
+  ¬SmoothConjectureFor 4
+module LtsP4NegT2: exit 1, errors 1, sorry 0, waarschuwingen 0 (stijl 0)
+LtsP4NegT2: AFGEWEZEN zoals verwacht (/work/p4/k3/logs/lean-LtsP4NegT2.out:LtsP4NegT2.lean:27:2: error: Type mismatch)
+lean-LtsP4NegFin         exit 1        4291 ms  VmHWM   7800 MB  cgroup-piek  26894 MB (54% van memory.max)
+LtsP4NegFin.lean:21:48: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  ChartedSpace (ℝ^n) ↑(Metric.sphere 0 1)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+LtsP4NegFin.lean:27:2: error: Type mismatch
+  OAI.Geometry.SmoothPoincare.smooth_dimension_four_false
+has type
+  ¬OAI.Geometry.SmoothPoincare.SmoothConjectureFor 4
+but is expected to have type
+  ¬SmoothConjectureFor 4
+module LtsP4NegFin: exit 1, errors 2, sorry 0, waarschuwingen 0 (stijl 0)
+LtsP4NegFin: AFGEWEZEN zoals verwacht (/work/p4/k3/logs/lean-LtsP4NegFin.out:LtsP4NegFin.lean:21:48: error(lean.synthInstanceFailed): failed to synthesize instance of type class)
+ka-linka                 exit 0       99963 ms  VmHWM   9496 MB  cgroup-piek  28316 MB (57% van memory.max)
+modules geïmporteerd: 13292
+formulering LtsP4Stmt.NotSC4 uit module LtsP4Stmt, universes [v]
+stelling LtsP4Link.link uit module LtsP4Link, universes [u]
+KERNEL: LtsP4Link.link heeft het type LtsP4Stmt.NotSC4 (geaccepteerd)
+formulering gebruikt 34727 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 132911 constanten, waarvan 54007 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 132911 constanten naar module (eerste passende groep):
+  Brug: 1 constanten uit 1 modules
+  Formulering: 1 constanten uit 1 modules
+  OAI: 54006 constanten uit 2518 modules
+  Mathlib: 71148 constanten uit 2192 modules
+  Lean-kern: 7579 constanten uit 139 modules
+  niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+  vertrouwd (Lean, Mathlib, pakketten): 176 constanten uit 13 modules
+  som: 132911 (moet 132911 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+NIET IN AFSLUITING: Lean.ofReduceBool (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.ofReduceNat (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.trustCompiler (bestaat wel, module Init.Core)
+KERNELAUDIT: OK
+KernelAudit linka: OK
+export-linka             exit 0       84822 ms  VmHWM   9206 MB  cgroup-piek  29438 MB (59% van memory.max)
+linka.ndjson: 1673932762 B, 30640787 regels, sha256 63181ebae7a7abc2309a0886ececebf15157cf6f94fa7290085c43cff4b8032e
+naam sorryAx in de export linka: 0 keer
+expscan-linka            exit 0       13261 ms  VmHWM    282 MB  cgroup-piek  27733 MB (56% van memory.max)
+bestand: /work/p4/k3/exp/linka.ndjson
+regels: 30640787; namen: 946005; const-expressies: 325285
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "5045d0056413266e57c625dcd7c365b10e377c52", "version": "4.34.1"}}
+records: axiom=3, def=22988, thm=104512, opaque=67, quot=4, inductive=2331
+inductive-records bevatten: types=2331, ctors=2563, recs=2333
+NANODA_VERWACHT 134801
+unieke declaratienamen: 134801; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+declaraties met een punt binnen een naamcomponent (#94-constructie): 0, waarvan axioma's: 0
+vereist LtsP4Link.link: thm
+vereist LtsP4.SmoothConjectureFor: def
+vereist LtsP4Stmt.NotSC4: def
+vereist OAI.Geometry.SmoothPoincare.smooth_dimension_four_false: thm
+UITSLAG: in orde
+nanoda-linka           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD          66006 ms  VmHWM   2428 MB  cgroup-piek  29994 MB (61%)  ok
+    reden: succesregel, N=134801
+{ "export_file_path": "/work/p4/k3/exp/linka.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "unpermitted_axiom_hard_error": true, "nat_extension": true, "string_extension": true,
+  "num_threads": 8, "stack_size_bytes": 1073741824, "print_success_message": true,
+  "pp_to_stdout": true, "print_axioms": true }
+    --- stdout (7 regels, 270 B, sha256 cdb647ae1666d09141001b46524e688ae3c3e45a08959841d96d08929289b37f)
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | Checked 134801 declarations with no errors
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+telling linka: nanoda 134801, export 134801; uitkomst GEACCEPTEERD (succesregel, N=134801)
+
+=== [2026-12-05T16:25:14Z] 6b brug b, opg: echte formulering (sha256 257f72c72bc3b628063c7c06aa838b7cba9c54400dcf7e67ec19e788f7ff1918) onder d13f23b, bewijs uit exotic_four_sphere_exists
+lean-OpgStmt             exit 0        3907 ms  VmHWM   6743 MB  cgroup-piek  28113 MB (57% van memory.max)
+OpgStmt.lean:50:8: warning: declaration uses `sorry`
+module OpgStmt: exit 0, errors 0, sorry 1, waarschuwingen 1 (stijl 0)
+lean-OpgStmtNegD         exit 1        3732 ms  VmHWM   6726 MB  cgroup-piek  28100 MB (57% van memory.max)
+OpgStmtNegD.lean:54:16: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  ChartedSpace (EuclideanSpace ℝ (Fin 4)) ↑(sphere 0 1)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+module OpgStmtNegD: exit 1, errors 1, sorry 0, waarschuwingen 0 (stijl 0)
+AFWIJKING: OpgStmtNegD compileert niet met precies 1 sorry
+  rest: pid 480800: /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker --fresh OAI.Geometry.SmoothPoincare 
+lean/lake/lean4export/nanoda-processen (via /proc): 1
+
+=== [2026-12-05T16:25:22Z] 7 leanchecker afwachten (gestart 487 s geleden)
+leanchecker               exit 0      924388 ms  VmHWM   5532 MB  cgroup-piek  29993 MB (61% van memory.max)
+    --- stdout (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+    --- stderr (0 regels, 0 B, sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+leanchecker: GEACCEPTEERD (exit 0, geen uitvoer)
+
+=== [2026-12-05T16:32:39Z] 1' hashes EIND, vergeleken met het begin
+lean/lake/lean4export/nanoda-processen (via /proc): 0
+OAI-.olean's (eind): 2545 bestanden, lijst-sha256 dfdd71046072852a6c89615eb126aaa2c63536e1a0dc87a21d9bf8299becdedd
+pakketten (Mathlib + 8), lib-mappen (eind): 115894 bestanden, lijst-sha256 ac03249ad16d996206917e382962a0e61d52a646ee366b60561ffd85df96cd50
+toolchain + vertrouwde Mathlib van de zonnebloemmap (run3-na, 133643 bestanden): ongewijzigd (eind)
+bronnen: 2547 .lean-bestanden, lijst gelijk aan fase 2 (6c98e096f0a74d6f5a3da63c7de1e2705aec38b3ae6e898a38fec5dddee4f205)
+(hashes eind: 52 s)
+OAI-.olean's: eind = begin (2.545)
+pakketten (lib): eind = begin
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 9d05789d2c5fba247f2f854c9ba886dd6c3105db98816e9f1663a02009bb74de  /buildq/files/p4k/SUMS
+invoer: 13 bestanden kloppen met SUMS
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+d1764c626d9910b96bfd7e1a5ee051f7de906bb3ea15d721f65b6d1892c02e4f  /work/p4/k3/b/olean/LtsP4.olean
+77d101d8e89883d1efd09e1293c9264942e0f8fe95d81d42b9a8f386db4fcc79  /work/p4/k3/b/olean/LtsP4Link.olean
+9d06922724b33c6b549846974b0bd5f2c8780bfa3c4504f110c92a3085413208  /work/p4/k3/b/olean/LtsP4Stmt.olean
+f235346e4b137ecb9d438f2df12128ecd7d4bbeec4e038bdde54b74eda2e2aa9  /work/p4/k3/b/olean/OpgStmt.olean
+
+=== [2026-12-05T16:33:31Z] samenvatting B
+b-smoke-accept         exit 0   GEACCEPTEERD verwacht GEACCEPTEERD              3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+b-smoke-reject-type    exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+b-smoke-unpermitted    exit 1   AFGEWEZEN    verwacht AFGEWEZEN                 2 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+b-smoke-decline        exit 2   GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+b-smoke-dup-panic      exit 101 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+b-smoke-timeout        exit 124 GEWEIGERD    verwacht GEWEIGERD              1066 ms  VmHWM      2 MB  cgroup-piek  24616 MB (50%)  ok
+b-smoke-signal         exit 137 GEWEIGERD    verwacht GEWEIGERD                 3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  ok
+b-info-spoof94         exit 0   GEACCEPTEERD verwacht INFO                      3 ms  VmHWM      0 MB  cgroup-piek      0 MB (0%)  info
+b-neg-projfromprop     exit 101 AFGEWEZEN    verwacht AFGEWEZEN                 3 ms  VmHWM      2 MB  cgroup-piek      0 MB (0%)  ok
+export-chal              exit 0       11362 ms  VmHWM   6591 MB  cgroup-piek  25814 MB (52% van memory.max)
+b-neg-chal-hard        exit 1   AFGEWEZEN    verwacht AFGEWEZEN              1969 ms  VmHWM    190 MB  cgroup-piek  25201 MB (51%)  ok
+b-neg-chal-skip        exit 101 AFGEWEZEN    verwacht NIET-GEACCEPTEERD      3934 ms  VmHWM    285 MB  cgroup-piek  25307 MB (51%)  ok
+export-thm               exit 0       82083 ms  VmHWM   6468 MB  cgroup-piek  28082 MB (57% van memory.max)
+expscan-thm              exit 0       13340 ms  VmHWM    282 MB  cgroup-piek  26270 MB (53% van memory.max)
+nanoda-thm             exit 0   GEACCEPTEERD verwacht GEACCEPTEERD          64962 ms  VmHWM   2418 MB  cgroup-piek  28381 MB (57%)  ok
+lean-LtsP4               exit 0        3861 ms  VmHWM   6730 MB  cgroup-piek  26687 MB (54% van memory.max)
+lean-LtsP4Stmt           exit 0        3366 ms  VmHWM   6710 MB  cgroup-piek  26643 MB (54% van memory.max)
+lean-LtsP4Link           exit 0        4686 ms  VmHWM   7806 MB  cgroup-piek  27123 MB (55% van memory.max)
+lean-LtsP4NegT2          exit 1        4941 ms  VmHWM   7776 MB  cgroup-piek  27437 MB (55% van memory.max)
+lean-LtsP4NegFin         exit 1        4291 ms  VmHWM   7800 MB  cgroup-piek  26894 MB (54% van memory.max)
+ka-linka                 exit 0       99963 ms  VmHWM   9496 MB  cgroup-piek  28316 MB (57% van memory.max)
+export-linka             exit 0       84822 ms  VmHWM   9206 MB  cgroup-piek  29438 MB (59% van memory.max)
+expscan-linka            exit 0       13261 ms  VmHWM    282 MB  cgroup-piek  27733 MB (56% van memory.max)
+nanoda-linka           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD          66006 ms  VmHWM   2428 MB  cgroup-piek  29994 MB (61%)  ok
+lean-OpgStmt             exit 0        3907 ms  VmHWM   6743 MB  cgroup-piek  28113 MB (57% van memory.max)
+lean-OpgStmtNegD         exit 1        3732 ms  VmHWM   6726 MB  cgroup-piek  28100 MB (57% van memory.max)
+stap 5 (nanoda gericht): status 0; GEACCEPTEERD N=134798 export=134798
+stap 6a (brug a, bouwerkant): status 0; nanoda GEACCEPTEERD N=134801 export=134801
+stap 6b (brug b, opg): status 1; nanoda geen uitkomst; bewijs compileert
+stap 4 (leanchecker): GEACCEPTEERD (exit 0, geen uitvoer)
+AFWIJKING: OpgStmtNegD compileert niet met precies 1 sorry
+STOP: B met 1 afwijking(en)
+
+=== [2026-12-05T16:33:31Z] einde B (exit 77)
+memory.max=51539607552 memory.peak=31935627264 memory.current=28369080320 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  249G  86% /work
+3.4G	/work/p4/k3

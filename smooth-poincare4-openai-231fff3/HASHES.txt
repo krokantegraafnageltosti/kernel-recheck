@@ -1,0 +1,92 @@
+Hashes for smooth-poincare4-openai-231fff3 (SHA-256 unless stated; git ids are SHA-1).
+Each value is taken from the log named in brackets; "local" means measured on the
+preparing host on the file as read, not inside the checker or builder.
+
+== Third-party inputs (not included) ==
+
+openai/math                     commit 231fff3d84657fd4e36282e32c099d048bbe6b68
+  tree lean/ (git)              be69c5d7e6bc6a7222b5b76a9a5352e3625404f3            [p4proef2.log]
+  blob ids of the 2,550 files   inputs/paths.tsv (2,545 OAI modules + lakefile.lean, lake-manifest.json,
+                                lean-toolchain, ComparatorChallenges/SmoothPoincare.{lean,json})
+  sha256 list of the 2,547 .lean files in the sparse checkout
+                                6c98e096f0a74d6f5a3da63c7de1e2705aec38b3ae6e898a38fec5dddee4f205  [p4proef2.log, p4kA.log, p4kB.log, p4r2.log]
+  lean/OAI/Geometry/SmoothPoincare.lean
+                                d909326c381f58e9dc98af149c671a64337ceb4c81608723654e8d20929b147a  [p4kA.log]
+  lean/ComparatorChallenges/SmoothPoincare.lean
+                                4d225bf90f2a537dea6251463f1545e423ca1bb40525828a15451dc45a2a8822  [p4kA.log]
+  lean/ComparatorChallenges/SmoothPoincare.json
+                                bf2f83528425d6c2919d3ac4679e009a8bea0f13a29d701456c86acda8fee922  [p4proef2.log]
+  lean/OAI/Yamabe/FourSphere.lean
+                                d96c74d7fa6eeeeedc76a894c37a7c466f350995e4c9149f7a85e7ed17c5b20a  [p4r2.log]
+  lean/docs/381.md              9eb15c9142145f468c8cb1c55a0bc488ce0315aac3bacda8e0bc0d06045350f9  [local]
+
+google-deepmind/formal-conjectures  commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+  FormalConjectures/Millennium/Poincare.lean
+                                19215b7eb592990765a114d2f5622434dc4a656e379aed31f2b785c57b2e337d  [p4eq.log, p4r2c.log, p4r3.log, p4r4.log]
+
+lefttosolve2/open-math-agents   commit 8afb54f7fbd1707e55a938c10322e1ec0c97665f (main when read)
+  statements/opg-smooth-4-dimensional-poincare-conjecture.lean
+                                257f72c72bc3b628063c7c06aa838b7cba9c54400dcf7e67ec19e788f7ff1918  [p4kB.log, p4r2.log; same file at that commit, local]
+  own variants of that file (not included; the change is described in README.md):
+    OpgStmtNegD.lean            a0dfeef8a52812cb5f56a48d505b05f785bf5c42f744c1ce74d6a6bfa89c6635  [3-check/p4kB/SUMS]
+    OpgStmtNegH.lean            c43f436dc66b79920dd966e72997825d18fe4722afdcc32e1ea2db97351183d6  [3-check/p4kB/SUMS]
+    OpgN1.lean                  2c4d40058bac778be697c24344cfc4dcc9c01ed2323c85f78c55ce7e33a41d00  [4-repair/p4r2/SUMS]
+    OpgN2.lean                  f879a23dbe97d70862d642fbf426a5ea71c8149286324862d981a8d548c111c6  [4-repair/p4r2/SUMS]
+
+Fork thomas-gif44/open-math-agents, commit 85038bbad8de21475621eaeb4a69a0dbaa2190e2, the two files
+linked from lefttosolve2/open-math-agents issue #195313 (read only; never compiled or run):
+  research/smooth-poincare-four/TargetComparison.lean
+                                297c7d4257bb2ec11763557fbdf0c9fe23bf39b76c3e227da95da4eaef6764d8  [local]
+  research/smooth-poincare-four/PublishedDisproof.lean
+                                1eec2f1df05130751837772a195d2d4938c9e74c4b8bdf54c2244281cc7fc3a9  [local]
+
+== Toolchain and Mathlib ==
+
+Lean 4.34.1 (builder), commit 5045d00…
+  lean                          e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  [p4kA.log]
+  leanchecker                   ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  [p4kA.log]
+  lake                          6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  [p4kA.log]
+  toolchain + trusted Mathlib list run3-na.sha256 (133,643 files)
+                                8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  [p4kA.log]
+Mathlib (builder)               d13f23b723b8a846827a245b89c10fc7d3f11612
+  lib directories of the 9 packages, 115,894 files, list hash
+                                ac03249ad16d996206917e382962a0e61d52a646ee366b60561ffd85df96cd50  [p4kA.log, p4kB.log, p4r2.log; list not included, 17 MB]
+Lean 4.33.1 (checker)           commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6       [p4r2c.log, p4r4.log]
+Mathlib (checker)               0df444a360eaa60ab8c11dca51a86af692955474               [p4r4.log]
+
+== Compiled files of OpenAI's code (not included) ==
+
+2,545 OAI .olean files, list hash (begin of p4kA = end of p4kB = before and after p4r2)
+                                dfdd71046072852a6c89615eb126aaa2c63536e1a0dc87a21d9bf8299becdedd  [p4kA.log, p4kB.log, p4r2.log]
+  the list itself               inputs/oai-oleans.sha256 (= /buildq/out/p4k-oai-oleans-begin.sha256; the end list has the same hash)
+ComparatorChallenges/SmoothPoincare.olean
+                                e87f6f07c9583b6e9721e66689adf56a5b3d21ff568e4db4c3c8f455f6e1c964  [p4kA.log]
+
+== Exports (lean4export, format 3.1.0; deleted after the check, see 6-completion) ==
+
+thm.ndjson    smooth_dimension_four_false     1,673,931,835 B  14982b941f1fd1dc97880ff74e5420acca35f452f1f92323193b9e766fe941ee  [p4kB.log, p4k3rm.log]
+linka.ndjson  LtsP4Link.link (bridge a)       1,673,932,762 B  63181ebae7a7abc2309a0886ececebf15157cf6f94fa7290085c43cff4b8032e  [p4kB.log, p4k3rm.log]
+chal.ndjson   OpenAI's challenge (with sorry)   203,338,631 B  34d39d2859e8f2e20517cc5e5773339115de756fd27f0f9d8e1f30462a154eec  [p4kB.log, p4k3rm.log]
+opg.ndjson    LtsOpgLink.disproof (bridge b)  1,674,122,672 B  3a48a375b82734fc9b84990e2426537ef10db322af3b09c79066874527d8e69a  [p4r2.log, p4k3rm.log]
+
+== Tools ==
+
+nanoda_bin 0.4.33               4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  [p4kA.log, p4kB.log; build: ../sunflower-openai-3344da5/nanoda/]
+lean4export (v4.34.0)           8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  [p4kA.log]
+expscan.py                      376ad34e0db81736f25a0fb6eb908625c3142a03cef0aff962e4c0f88d656bd9  [p4kA.log; ../sunflower-openai-3344da5/nanoda/tools/]
+z0.sha256 (smoke-test list)     01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  [p4kA.log; ../sunflower-openai-3344da5/nanoda/scripts/z0/]
+KernelAudit.lean                31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  [../sunflower-openai-3344da5/lean/run3/]
+TypeEq.lean                     5d6b2f06737114998b31345275967b43a550dbf31b3d27e4a086b1b722ff8442  [../isp-anthropic-6bb031d/original/lean/]
+KernelAuditP4.lean (new)        8f77a5f6bf18342da91bf181ce1a5ad8b36cf984571b4d45b26ffbff5c38d76c  [3-check/p4kA/SUMS]
+LtsDiag.lean (new)              9daff5c9…  [5-diagnosis/p4r3/SUMS]
+LtsUniv.lean (new)              6f6602b9…  [6-completion/p4r4/SUMS]
+
+== Own scripts changed for publication (see README.md, "Gaps") ==
+
+                                 hash as run (in the logs / request)                              hash in this folder
+3-check/p4kA/p4k.sh              16d4a25fb9dcd80c8e212f76d5cc2419e9a73f1a925e5fc73fbb3a7c61cc12d0  6b1d9c7c02fba9e0b2a3312b98d041675cb437df757af000fbb6d23fc4ee9576
+3-check/p4kB/p4kb.sh             2ac6798424fe99ebf6e9ec22cd31955addd5bf654f422a89eda93fa42cf3db8d  f6241893aec4c7a2cc95154813fe6a66346885ba677c4ba80d9593644ca920f2
+4-repair/p4r2/p4r2.sh            64de199ff2337de73d1b55eef8bfcfcd1b3cadb6777e219af186943d68e589cf  7bd0d48c962536668cc941c36e3d2c2127afd06fadc42091fe035a442e2ab1b9
+2-trial-build/p4proef2/p4proef2.sh  5fadf02691db03fc9c85296f5c5200cf18d0db5a2a33cc91ff2f483adbd4fbc6  eaf276892fd3dcdf27ba5e12342d4dc029d2a36c082ed69102c22216637770c3
+6-completion/p4r4b/p4r4b.sh      76c6fa36abe4177b41710c7a82d1532282861f378d8d4f57806d91ba31d132a3  0b4738c4baf252223f485ee99b0707715dca47d45d728ad8a9c32901facb0941
+6-completion/p4k3rm/p4k3rm.sh    e39ad1a0b6b66bfdb643ff88318b12de144fcf84a897377335054f7dace996c3  f9ef942bb285b843655573860696db58f4d545afc991041217a46d2d26074d70

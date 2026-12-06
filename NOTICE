@@ -1,4 +1,4 @@
-Independent kernel re-check of three claimed Lean proofs
+Independent kernel re-check of claimed Lean proofs
 
 This repository contains no source code, patches, documents or compiled files of
 the projects it checks. Some of its Lean files and scripts reproduce short formal
@@ -9,6 +9,17 @@ listed in README.md, section "Third-party material".
 - openai/math, commit 3344da59991ed94f9ba711217b29c1d760badfa6
   (lean/ComparatorChallenges/Sunflower.lean; lean/ComparatorChallenges/VPVNP.lean
   through the Left to Solve statement below). Copyright OpenAI.
+
+- openai/math, commit 231fff3d84657fd4e36282e32c099d048bbe6b68
+  (lean/OAI/Geometry/SmoothPoincare.lean: the ULift chart construction and
+  the outline of the final proof, adapted in smooth-poincare4-openai-231fff3/,
+  files LtsOpgLink.lean, LtsOpgLinkNegD.lean, LtsOpgLinkNegH.lean,
+  LtsOpgTacN1.lean and LtsOpgTacN2.lean). The header of that file reads
+  "Copyright 2026 The Formal Conjectures Authors" and "This file was
+  modified"; it also contains the definition block that the LtsP4 files
+  reproduce from formal-conjectures (below). No other text of openai/math is
+  reproduced; smooth-poincare4-openai-231fff3/inputs/paths.tsv lists the git
+  blob ids of the files that were used.
 
 - anthropics/formal-math, commit 487d55985d80f85f6b749248c513ec43eae38336
   (vp-vnp/Statement.lean, vp-vnp/Solution.lean).
@@ -33,6 +44,12 @@ listed in README.md, section "Third-party material".
   (FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, in
   isp-anthropic-6bb031d/port-187775/lean/LtsIsp.lean, NegDim.lean and
   NegFix.lean). Copyright 2025 The Formal Conjectures Authors.
+  (FormalConjectures/Millennium/Poincare.lean: the definition
+  SmoothConjectureFor and the macro for the sphere, in
+  smooth-poincare4-openai-231fff3/, LtsP4.lean and the other files listed in
+  README.md). Copyright 2026 The Formal Conjectures Authors. That file
+  states that its formalisations are based on those written by Junyan Xu in
+  Mathlib.
 
 - lefttosolve2/open-math-agents (Left to Solve, https://lefttosolve.com)
   (statements/wp-sunflower-conjecture.lean @ 0733c3527f3d65c19269f443a0987b6972482c3b;

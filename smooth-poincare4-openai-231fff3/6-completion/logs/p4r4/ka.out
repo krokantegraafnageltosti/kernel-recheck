@@ -1,0 +1,26 @@
+modules geïmporteerd: 11298
+formulering LtsP4Eq.Stmt uit module LtsP4Eq, universes [v]
+stelling LtsP4R4.eq uit module LtsP4R4, universes [u]
+KERNEL: LtsP4R4.eq heeft het type LtsP4Eq.Stmt (geaccepteerd)
+formulering gebruikt 34411 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 34411 constanten, waarvan 1 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+unsafe/partial in afhankelijkheden: []
+UITSPLITSING van 34411 constanten naar module (eerste passende groep):
+  Kopie: 1 constanten uit 1 modules
+  FormalConjectures: 1 constanten uit 1 modules
+  Mathlib: 27824 constanten uit 1125 modules
+  Lean-kern: 6432 constanten uit 130 modules
+  niet-vertrouwd, geen groep: 1 constanten uit 1 modules
+  vertrouwd (Lean, Mathlib, pakketten): 152 constanten uit 10 modules
+  som: 34411 (moet 34411 zijn)
+PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+  1	LtsP4R4
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+NIET IN AFSLUITING: Lean.ofReduceBool (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.ofReduceNat (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: Lean.trustCompiler (bestaat wel, module Init.Core)
+NIET IN AFSLUITING: PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four (bestaat wel, module FormalConjectures.Millennium.Poincare)
+KERNELAUDIT: OK

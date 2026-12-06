@@ -1,0 +1,226 @@
+
+=== [2026-12-05T14:53:44Z] 0 oude /work/p4
+oud: 4.0K	/work/p4/home
+oud: 4.0K	/work/p4/olean
+oud: 12K	/work/p4/logs
+oud: 32K	/work/p4/own
+oud: 63M	/work/p4/state
+oud: 64M	/work/p4/src
+oud: 7.7G	/work/p4/proj
+oud: 7.8G	/work/p4
+oude /work/p4 verwijderd in 3 s
+
+=== [2026-12-05T14:53:47Z] A omgeving
+Linux 7.2.15-zabbly+ x86_64
+cpu's (nproc): 16
+cpu.max: 1400000 100000
+memory.max: 51539607552
+memory.max=51539607552 memory.peak=28702789632 memory.current=14670614528 oom_kill=0
+df: Filesystem                         Size  Used Avail Use% Mounted on
+df: /dev/nvme1n1                       1.8T  1.5T  265G  85% /work
+df: /dev/mapper/ubuntu--vg-ubuntu--lv  231G  214G  5.1G  98% /buildq
+proxyvariabelen in de bouwer: 5 (alleen aan git in stap B doorgegeven)
+ok: 6425eb4878835cff6127d263fb544ed51cf7a461edec4a86f0049eed8c2a03a2  /buildq/files/p4b/SUMS
+invoer: 8 bestanden kloppen met SUMS
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+Mathlib .git/HEAD (zonnebloemmap): d13f23b723b8a846827a245b89c10fc7d3f11612
+toolchain + vertrouwde Mathlib (run3-na): ongewijzigd (133643 bestanden, 30 s)
+zonnebloemmap: 183648 items, lijst-sha256 221d9b3f2997f7c09cc2740305b668795992823eea284bc5589f297c1528cf3f
+
+=== [2026-12-05T14:54:18Z] B gedeeltelijke kloon openai/math @ 231fff3d84657fd4e36282e32c099d048bbe6b68
+git version 2.39.5
+commit opgehaald in 0 s; boom lean/: be69c5d7e6bc6a7222b5b76a9a5352e3625404f3
+boom: 2550 van 2550 paden gevonden, 0 met een andere blob-id
+blobs: 2550 in 6 verzoeken, 3 s
+grootte: 40M	/work/p4/src/math/.git
+grootte: 24M	/work/p4/src/math/lean
+bronnen (na-kloon): 2550 bestanden gelijk aan de blob-id's uit closure.json/boom; uitgecheckt: 2550
+  mathlib            eigen d13f23b723b8a846827a245b89c10fc7d3f11612  OpenAI d13f23b723b8a846827a245b89c10fc7d3f11612
+  plausible          eigen 118aa17ee84656b8bd727fef7c458ee8c833385c  OpenAI 118aa17ee84656b8bd727fef7c458ee8c833385c
+  LeanSearchClient   eigen ddf04cf3949fa556442341e87d47f9f6e6074707  OpenAI ddf04cf3949fa556442341e87d47f9f6e6074707
+  importGraph        eigen e928b72544873815af278d38681b31c0293588e3  OpenAI e928b72544873815af278d38681b31c0293588e3
+  proofwidgets       eigen 106ff4fafc74ef4ac99d81dbf3ab399118f497a5  OpenAI 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+  aesop              eigen 355695d523e41d0554926416cba2a2b3544fbbc9  OpenAI 355695d523e41d0554926416cba2a2b3544fbbc9
+  Qq                 eigen 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259  OpenAI 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+  batteries          eigen f2effa3d803fda822b1f97b806c47cf2adfbcbc2  OpenAI f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+  Cli                eigen e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204  OpenAI e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+ee45fe3b2f1ecf8fbdb0513b00fc6ed9195a612db9327cd76fc9b792de63190f  lean/lakefile.lean
+b0848e3682e0e50761a717d4ea92a40321db8d695a22d3790b3e8b8b13814168  lean/lake-manifest.json
+d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b  lean/lean-toolchain
+bf2f83528425d6c2919d3ac4679e009a8bea0f13a29d701456c86acda8fee922  lean/ComparatorChallenges/SmoothPoincare.json
+4d225bf90f2a537dea6251463f1545e423ca1bb40525828a15451dc45a2a8822  lean/ComparatorChallenges/SmoothPoincare.lean
+d909326c381f58e9dc98af149c671a64337ceb4c81608723654e8d20929b147a  lean/OAI/Geometry/SmoothPoincare.lean
+bron-sha256-lijst: 2547 bestanden, lijst-sha256 6c98e096f0a74d6f5a3da63c7de1e2705aec38b3ae6e898a38fec5dddee4f205
+
+=== [2026-12-05T14:54:27Z] C werkmap /work/p4/proj (eigen lakefile.toml; Mathlib gekopieerd uit de zonnebloemmap)
+96ca075d1370a2e75408ffd7d95c88299f5bc57b2ca38e7e3bcc5365b23f46e1  /work/p4/proj/lakefile.toml
+92ad9883cc8760bef7ea35933fd82fed7266dd3b5bd6caa40cd1ec11d54fb9ae  /work/p4/proj/lake-manifest.json
+name = "p4audit"
+fixedToolchain = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "OAI"
+srcDir = "../src/math/lean"
+[lean_lib.leanOptions]
+autoImplicit = false
+pakketten gekopieerd in 13 s: 7.7G
+  mathlib            manifest d13f23b723b8a846827a245b89c10fc7d3f11612  kopie d13f23b723b8a846827a245b89c10fc7d3f11612  ok
+  plausible          manifest 118aa17ee84656b8bd727fef7c458ee8c833385c  kopie 118aa17ee84656b8bd727fef7c458ee8c833385c  ok
+  LeanSearchClient   manifest ddf04cf3949fa556442341e87d47f9f6e6074707  kopie ddf04cf3949fa556442341e87d47f9f6e6074707  ok
+  importGraph        manifest e928b72544873815af278d38681b31c0293588e3  kopie e928b72544873815af278d38681b31c0293588e3  ok
+  proofwidgets       manifest 106ff4fafc74ef4ac99d81dbf3ab399118f497a5  kopie 106ff4fafc74ef4ac99d81dbf3ab399118f497a5  ok
+  aesop              manifest 355695d523e41d0554926416cba2a2b3544fbbc9  kopie 355695d523e41d0554926416cba2a2b3544fbbc9  ok
+  Qq                 manifest 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259  kopie 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259  ok
+  batteries          manifest f2effa3d803fda822b1f97b806c47cf2adfbcbc2  kopie f2effa3d803fda822b1f97b806c47cf2adfbcbc2  ok
+  Cli                manifest e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204  kopie e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204  ok
+All targets up-to-date (8923 jobs).
+lake build --no-build Mathlib: exit 0 in 5 s
+toolchain + vertrouwde Mathlib (run3-na, 133643 bestanden): ongewijzigd (na-C)
+zonnebloemmap: 183648 items, lijst-sha256 221d9b3f2997f7c09cc2740305b668795992823eea284bc5589f297c1528cf3f
+zonnebloemmap (na-C): gelijk aan de referentie (pad, soort, grootte, mtime)
+
+=== [2026-12-05T14:55:16Z] N negatieve controles: sorry en axiom moeten opvallen in #print axioms en KernelAudit
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/p4/own/KernelAudit.lean
+--- P4NegStmt: exit 0
+--- P4PosOk: exit 0
+'P4PosOk.thm' does not depend on any axioms
+--- P4NegSorry: exit 0
+P4NegSorry.lean:4:8: warning: declaration uses `sorry`
+'P4NegSorry.thm' depends on axioms: [sorryAx]
+--- P4NegAxiom: exit 0
+'P4NegAxiom.thm' depends on axioms: [P4NegAxiom.cheat]
+--- KernelAudit pos: exit 0
+modules geïmporteerd: 10746
+formulering P4Neg.Stmt uit module P4NegStmt, universes []
+stelling P4PosOk.thm uit module P4PosOk, universes []
+KERNEL: P4PosOk.thm heeft het type P4Neg.Stmt (geaccepteerd)
+formulering gebruikt 31 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 33 constanten, waarvan 1 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[]
+axioma's volgens .olean-gegevens (#print axioms): #[]
+unsafe/partial in afhankelijkheden: []
+NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+KERNELAUDIT: OK
+--- KernelAudit sorry: exit 1
+modules geïmporteerd: 10746
+formulering P4Neg.Stmt uit module P4NegStmt, universes []
+stelling P4NegSorry.thm uit module P4NegSorry, universes []
+KERNEL: P4NegSorry.thm heeft het type P4Neg.Stmt (geaccepteerd)
+formulering gebruikt 31 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 325 constanten, waarvan 1 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[sorryAx]
+axioma's volgens .olean-gegevens (#print axioms): #[sorryAx]
+unsafe/partial in afhankelijkheden: []
+uncaught exception: axioma's of afhankelijkheden niet in orde
+--- KernelAudit axiom: exit 1
+modules geïmporteerd: 10746
+formulering P4Neg.Stmt uit module P4NegStmt, universes []
+stelling P4NegAxiom.thm uit module P4NegAxiom, universes []
+KERNEL: P4NegAxiom.thm heeft het type P4Neg.Stmt (geaccepteerd)
+formulering gebruikt 31 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+stelling gebruikt 33 constanten, waarvan 2 uit niet-vertrouwde modules
+ontbrekende constanten: []
+AXIOMA'S (eigen berekening): #[P4NegAxiom.cheat]
+axioma's volgens .olean-gegevens (#print axioms): #[P4NegAxiom.cheat]
+unsafe/partial in afhankelijkheden: []
+uncaught exception: axioma's of afhankelijkheden niet in orde
+N: positief GEACCEPTEERD; sorry en axiom AFGEWEZEN in #print axioms en KernelAudit, zoals verwacht
+toolchain + vertrouwde Mathlib (run3-na, 133643 bestanden): ongewijzigd (na-N)
+zonnebloemmap: 183648 items, lijst-sha256 221d9b3f2997f7c09cc2740305b668795992823eea284bc5589f297c1528cf3f
+zonnebloemmap (na-N): gelijk aan de referentie (pad, soort, grootte, mtime)
+
+=== [2026-12-05T14:56:17Z] D lake build OAI.Geometry.SmoothPoincare (LEAN_NUM_THREADS=8, env -i, grens 2700 s)
+lake help: geen optie voor jobs
+memory.max=51539607552 memory.peak=28702789632 memory.current=24519745536 oom_kill=0
+lake build: exit 0 na 882 s (14 min)
+memory.max=51539607552 memory.peak=31935627264 memory.current=29174304768 oom_kill=0
+/buildq/files/p4b/p4proef2.sh: line 247: pgrep: command not found
+restprocessen lean/lake na de stop: 0
+✔ [6427/6440] Built OAI.Yamabe.Localization.SmoothEstimates (2.1s)
+✔ [6428/6440] Built OAI.Yamabe.Localization.EquationNaturality (2.6s)
+✔ [6429/6440] Built OAI.Yamabe.Localization.SignOrbit (2.0s)
+✔ [6430/6440] Built OAI.Yamabe.Localization.MaximumBounds (1.6s)
+✔ [6431/6440] Built OAI.Yamabe.Localization.ExteriorLocalization (1.4s)
+✔ [6432/6440] Built OAI.Yamabe.Localization.SplicedInequalities (2.2s)
+✔ [6433/6440] Built OAI.Yamabe.Localization.SurgeryEquations (2.6s)
+✔ [6434/6440] Built OAI.Yamabe.Localization.CoreCurvature (2.6s)
+✔ [6435/6440] Built OAI.Yamabe.Localization.EnergyEstimate (1.8s)
+✔ [6436/6440] Built OAI.Yamabe.Localization.CoreHolonomy (2.2s)
+✔ [6437/6440] Built OAI.Yamabe.Localization.ClosedLocalization (1.9s)
+✔ [6438/6440] Built OAI.Yamabe.Localization.CountTransfer (2.2s)
+✔ [6439/6440] Built OAI.Yamabe.ExoticSphere (1.4s)
+✔ [6440/6440] Built OAI.Geometry.SmoothPoincare (3.3s)
+Build completed successfully (6440 jobs).
+Built: 2545 (waarvan OAI.*: 2545), Replayed: 0, mislukt (✖): 0, laatst gemelde totaal: ?
+waarschuwingen: 0, waarvan sorry: 0; errors: 0
+zwaarste modules (wandklok volgens lake):
+      28.0 s  OAI.Yamabe.MomentMap.StabilizerDiagonal  VmHWM ? MB
+      17.0 s  OAI.Yamabe.Fredholm.IteratedAugmentation  VmHWM ? MB
+      15.0 s  OAI.Yamabe.TorusCap.CollarGauge.GaugeParallelIdentities  VmHWM ? MB
+      15.0 s  OAI.Yamabe.MomentMap.StabilizerDimension  VmHWM ? MB
+      14.0 s  OAI.Yamabe.TorusCap.EulerComparisonPair  VmHWM ? MB
+      14.0 s  OAI.Yamabe.Monopole.EquationAlgebra  VmHWM ? MB
+      14.0 s  OAI.Yamabe.Manifolds.Bundle.TensorConnection  VmHWM ? MB
+      13.0 s  OAI.Yamabe.Uhlenbeck.BlockDirac  VmHWM ? MB
+      13.0 s  OAI.Yamabe.Manifolds.Alternating.Wedge  VmHWM ? MB
+      12.0 s  OAI.Yamabe.Manifolds.Bundle.CovariantExterior  VmHWM ? MB
+      12.0 s  OAI.Yamabe.Degree.SliceOrientation  VmHWM ? MB
+      12.0 s  OAI.DifferentialTopology.MorseLemma  VmHWM ? MB
+      11.0 s  OAI.Yamabe.Monopole.NormalTubeModel  VmHWM ? MB
+      11.0 s  OAI.Yamabe.Manifolds.Bundle.Bundle  VmHWM ? MB
+      11.0 s  OAI.Yamabe.Manifolds.Bundle.AlternatingBundle  VmHWM ? MB
+hoogste VmHWM per lean-proces (sampler, 0,5 s):
+    5005 MB  SmoothPoincare.lean
+    1851 MB  StabilizerDiagonal.lean
+    1834 MB  SmoothSphere.lean
+    1803 MB  EulerCharacteristic.lean
+    1798 MB  FillingConnected.lean
+    1772 MB  DoubledSublevels.lean
+    1743 MB  NeighborhoodLaw.lean
+    1720 MB  CollarCollapse.lean
+    1715 MB  Double.lean
+    1708 MB  CountTransfer.lean
+onderbroken bij de stop (gezien door de sampler, niet als Built gemeld): []
+som van de wandklok per module (lake): 6763 s; modules klaar: 2545
+cgroup memory.peak (levensduur container; begin bouw 26.73 GB, eind 29.74 GB)
+cgroup memory.current max tijdens de bouw (incl. page cache): 29.69 GB
+som VmRSS lean-processen max: 11.62 GB (t=673.0 s)
+max gelijktijdige lean-processen (sampler): 8
+schijf: 4.2G	/work/p4/proj/.lake/build
+schijf: 7.7G	/work/p4/proj/.lake/packages
+schijf: 150M	/work/p4
+OAI-.olean-bestanden: 2545
+schijf-detail: 1.4G	/work/p4/proj/.lake/build/lib/lean
+schijf-detail: 2.9G	/work/p4/proj/.lake/build/ir
+schijf-detail: 4.2G	total
+/dev/nvme1n1    1.8T  1.5T  253G  86% /work
+kopieën: p4proef2-permod.tsv bb734deafe0f0a41fd948ece6a6c8fb20f992e8231aba9946c02bfc4bd2cc1fd, p4proef2-build.log 87e865c5814b47ad309cd6e492ecef83ebb621a666d79c8c979d2a86a1fec8d4, p4proef2-mem.tsv 7fcd426be4a56a8c05f42745f1ef8b61136344cac0dbd201daaad14e28739e5e
+
+=== [2026-12-05T15:11:05Z] E hashes na de bouw
+toolchain + vertrouwde Mathlib (run3-na, 133643 bestanden): ongewijzigd (na-D)
+zonnebloemmap: 183648 items, lijst-sha256 221d9b3f2997f7c09cc2740305b668795992823eea284bc5589f297c1528cf3f
+zonnebloemmap (na-D): gelijk aan de referentie (pad, soort, grootte, mtime)
+bron-sha256-lijst: ongewijzigd
+invoer: ongewijzigd
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lake
+
+=== [2026-12-05T15:11:36Z] KLAAR: bouw binnen de tijdgrens voltooid
+
+=== [2026-12-05T15:11:36Z] einde (exit 0)
+memory.max=51539607552 memory.peak=31935627264 memory.current=29260623872 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  253G  86% /work
+12G	/work/p4
