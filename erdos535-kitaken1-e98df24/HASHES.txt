@@ -89,11 +89,16 @@ checker/kkeq/NegEqPow.lean      42e236ebea07aff8baf2e7863a4335e6daf8d112ef51e267
 checker/kkeq/NegEqNoPos.lean    98f5ad6fa244ae95b3659b7b701ef1b8e2138c355470ddaeea9f003d37d6abf8  [same]
 checker/kkeq/NegEqNoCoprime.lean a00ee9eeea408522ebfb9cfecb86f5b3dc9379c548d632188f11d64a7938a362  [same]
 checker/kkeq/kkeq.sha256        4a4659055b12552d0deed1491451b2ba685fa10c553ddf7942fd75b4396972bf  [local; kkeq.log checks its lines, not its own hash]
+checker/kkf4/LosF4.lean         aa3101b033f60f8606de2b8af569abced99f562d3583a401cc3c45148325aea4  [kkf4.log "OK" against kkf4.sha256, before and after]
+checker/kkf4/EqKK535.lean       489e8ce264c0d9dbf7c15c81e3cb2a7314345a92296e4ed0b2aaa9af159da9a3  [same; same file as checker/kkeq/EqKK535.lean]
+checker/kkf4/NegEqF4.lean       2122ef7d2665b11789a0e1af0435ab067798c0838a84e9905371ab2967ab1f7e  [same]
+checker/kkf4/kkf4.sha256        dd23c2787edac02fbd7a54f06a316192b83d93554782b133d9373fbb0021c4e0  [local; kkf4.log checks its lines, not its own hash]
 
 Diffs and excerpts (made on the preparing host, not in a container):
 checker/kkeq/diff-Pow.txt       b6c2f4efba32d8b9f246c30f178ddc2d4820d633e1264afa9a58ca23e780ae62  [local]
 checker/kkeq/diff-NoPos.txt     4975073a0b1c6c93a2848320e2aebf7d41fd0f2fd8220de9feda5e3b7cbde8bf  [local]
 checker/kkeq/diff-NoCoprime.txt 88d49cb26515af721dd7cb182f19e999cef72552c7ddabc33b4df6b72d4af7de  [local]
+checker/kkf4/diff-F4.txt        b09617988f21c626f952592ff0da49b35047ec43f726e9177aa4a781a60675ac  [local]
 local/lts-uitsnede.txt          23d7b829bf63335efd8dae6300a803c0bd2541f0b64a0e8c33c189cba4d92746  [local]
 local/diff.txt                  39b74e3fc326b13b9fec98df7e1ea4886eec8e8e47cc3d00aa639a87e181c0a2  [local]
 
@@ -102,6 +107,7 @@ builder/kkh/req-kkA2.sh         ddfeb666fd073f28b701ee0e22a3829d1de08297040a2568
 builder/kkh/req-kkB.sh          25dccd5bf963142dd84b073bd49279b984f67cedffa61a82d3f454ba175ce481  [local]
 builder/kkh/req-kkB2.sh         e968432bf51bf526864d61d9d30bbf0285a6bed4a75bf4a3dceb50de9b892aa2  [local]
 builder/kkh/req-kkC2.sh         ec35917dffd03dbcf5885ca80a2306a5903d38bbfbaf40234999a81d4855dc99  [local]
+checker/kkf4/req-kkf4.sh        0bb0489557238d0f437f1959e0914abf656be3906ab086dec6e700b0364c9975  [local]
 
 == Own scripts: hash as run ==
 
@@ -112,6 +118,7 @@ builder/kkh/kkB.sh (kkB2)       ac34ad695083fa34d7fc6a4f3188592973ca5f746c1f7c07
 builder/kkh/kkC.sh (kkC2)       4ff9b25c2f6db9cf6aa24f4186d919fc001b4f1c3767842c5954b8477ff23a8c  [kkC2.log, req-kkC2.sh]
 builder/kkh/kkR.sh              66d145f60e1e91791158939e5e9bc2e9ae5b3188c1c0aa2e1a85a6dbaab9c132  [local]
 checker/kkeq/kkeq.sh            ea41df37535ea66ca3287659811d9567ca63b94088169143b7f9f743b52627ef  [local; kkeq.log does not print it]
+checker/kkf4/kkf4.sh            66cdd0d00eb77b56613ca2c609d7ba31404b5aa9afc6204c7828ad44e964da51  [kkf4.log, req-kkf4.sh]
 first attempts, overwritten, not included:
   kkA.sh as run by kkA          be059b942495084ca2f0cff2a61036cbc87a656a79fa1081beabed6e4ec1d10b  [kkA.log]
   kkB.sh as run by kkB          19c42cdbd7ff4aff13d6d116b3b59078190c2bc169b27d09bfa2a713663d4cdd  [kkB.log, req-kkB.sh]
@@ -132,3 +139,4 @@ builder/logs/kkB2.log           789a258c6a3310324213e838204c922df78fdeeb008f0cc9
 builder/logs/kkC2.log           6723e5e545bf82610b5204bb6bfea8010860669a76da5bcb6b16649f53ea9637  exit 0
 builder/logs/kkR.log            166773d6f88a9a71ec0779b48ed6a9ed6796c192256c4908f67bdb77053a655e  exit 0
 checker/logs/kkeq.log           5419cb221863c4b9e09f343a764c5de6d233736d372869618bf1bc585f47cb5d  exit 0
+checker/logs/kkf4.log           cc8ee421af175a23dc28a8528385d1099904f0cab7261b1f0e563554c2efe96a  exit 0

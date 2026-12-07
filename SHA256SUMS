@@ -1,5 +1,5 @@
-f0709510d98431a9d5bb49be1bd75930648a1c3d4b27e3a855a6b42aa60bf3f3  ./erdos535-kitaken1-e98df24/HASHES.txt
-9c48ecec32adbfe83d0643ffe70e155e240b954b3226137b255bc7e5cbcad124  ./erdos535-kitaken1-e98df24/README.md
+581c8cd492a88ba66ddb2203d26168da2d70d027fd9c1d91b12bea95cfb51a36  ./erdos535-kitaken1-e98df24/HASHES.txt
+3bf689dff794dcf916b9aa3910769453c75e1b9313275e140e5d03ff66c15f53  ./erdos535-kitaken1-e98df24/README.md
 ace612478085ee3a3609574aaebcc35ad9a92561ecc9fcd0f3016437bd0edec6  ./erdos535-kitaken1-e98df24/builder/kkh/KoppelKK535.lean
 6c13d70fc60dda618a716bec2ae7cd6e84fce6c56fa62f9ec99e07af4a539139  ./erdos535-kitaken1-e98df24/builder/kkh/Lts535K.lean
 1d09a77451ddbd55792d00be7ab68164c4e3f12716c0282dabadd1d1600eb7c3  ./erdos535-kitaken1-e98df24/builder/kkh/ModCount.lean
@@ -44,6 +44,13 @@ a00ee9eeea408522ebfb9cfecb86f5b3dc9379c548d632188f11d64a7938a362  ./erdos535-kit
 b6c2f4efba32d8b9f246c30f178ddc2d4820d633e1264afa9a58ca23e780ae62  ./erdos535-kitaken1-e98df24/checker/kkeq/diff-Pow.txt
 ea41df37535ea66ca3287659811d9567ca63b94088169143b7f9f743b52627ef  ./erdos535-kitaken1-e98df24/checker/kkeq/kkeq.sh
 4a4659055b12552d0deed1491451b2ba685fa10c553ddf7942fd75b4396972bf  ./erdos535-kitaken1-e98df24/checker/kkeq/kkeq.sha256
+489e8ce264c0d9dbf7c15c81e3cb2a7314345a92296e4ed0b2aaa9af159da9a3  ./erdos535-kitaken1-e98df24/checker/kkf4/EqKK535.lean
+aa3101b033f60f8606de2b8af569abced99f562d3583a401cc3c45148325aea4  ./erdos535-kitaken1-e98df24/checker/kkf4/LosF4.lean
+2122ef7d2665b11789a0e1af0435ab067798c0838a84e9905371ab2967ab1f7e  ./erdos535-kitaken1-e98df24/checker/kkf4/NegEqF4.lean
+b09617988f21c626f952592ff0da49b35047ec43f726e9177aa4a781a60675ac  ./erdos535-kitaken1-e98df24/checker/kkf4/diff-F4.txt
+66cdd0d00eb77b56613ca2c609d7ba31404b5aa9afc6204c7828ad44e964da51  ./erdos535-kitaken1-e98df24/checker/kkf4/kkf4.sh
+dd23c2787edac02fbd7a54f06a316192b83d93554782b133d9373fbb0021c4e0  ./erdos535-kitaken1-e98df24/checker/kkf4/kkf4.sha256
+0bb0489557238d0f437f1959e0914abf656be3906ab086dec6e700b0364c9975  ./erdos535-kitaken1-e98df24/checker/kkf4/req-kkf4.sh
 5daf793d6bbc80070df8daf9bd4716d24c29f2338e1cbdfc97447ede2f084673  ./erdos535-kitaken1-e98df24/checker/logs/kkeq-EqKK535.txt
 83246d11ebaff4889d1789528d9506d6ecd10a0b4985a6475ead3f712244b068  ./erdos535-kitaken1-e98df24/checker/logs/kkeq-LosNoCoprime.txt
 65ee0a9ce87cf9b61ce6e78472069073dcdbc761e7e736fb75eb226a26fbd187  ./erdos535-kitaken1-e98df24/checker/logs/kkeq-LosNoPos.txt
@@ -53,6 +60,11 @@ acec350b5987000c86bad3e785ad80b1f3faccf7f313c32c2bfa2cdc2841ee4d  ./erdos535-kit
 da05c1d935d02b72d29cbd76945c7e1bd5f45f70a70b0f6de7cdcf8e37313e5e  ./erdos535-kitaken1-e98df24/checker/logs/kkeq-NegEqPow.txt
 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./erdos535-kitaken1-e98df24/checker/logs/kkeq.exit
 5419cb221863c4b9e09f343a764c5de6d233736d372869618bf1bc585f47cb5d  ./erdos535-kitaken1-e98df24/checker/logs/kkeq.log
+f39114c90f48f4247eeb34453008f79b03cdf97948c76954e352b3bff615d644  ./erdos535-kitaken1-e98df24/checker/logs/kkf4-EqKK535.txt
+c9f9f051bfdbf6e05f8541cbccd6d3d672e93e3a736bb8feb0055a2c13d76a83  ./erdos535-kitaken1-e98df24/checker/logs/kkf4-LosF4.txt
+826ade4a24b96665f1cfba522630db7cfdeff001dafa81480a78b19f20dbbb38  ./erdos535-kitaken1-e98df24/checker/logs/kkf4-NegEqF4.txt
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ./erdos535-kitaken1-e98df24/checker/logs/kkf4.exit
+cc8ee421af175a23dc28a8528385d1099904f0cab7261b1f0e563554c2efe96a  ./erdos535-kitaken1-e98df24/checker/logs/kkf4.log
 39b74e3fc326b13b9fec98df7e1ea4886eec8e8e47cc3d00aa639a87e181c0a2  ./erdos535-kitaken1-e98df24/local/diff.txt
 23d7b829bf63335efd8dae6300a803c0bd2541f0b64a0e8c33c189cba4d92746  ./erdos535-kitaken1-e98df24/local/lts-uitsnede.txt
 c7d920113b863d3c4bf41dc6fb6c152a8804df877d1c4c15301d5a25a9027072  ./isp-anthropic-6bb031d/original/HASHES.txt

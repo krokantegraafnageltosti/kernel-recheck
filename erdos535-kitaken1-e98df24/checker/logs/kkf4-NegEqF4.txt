@@ -1,0 +1,28 @@
+/checkq/files/kkf4/NegEqF4.lean:55:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/checkq/files/kkf4/NegEqF4.lean:64:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/checkq/files/kkf4/NegEqF4.lean:67:0: error: Not a definitional equality: the left-hand side
+  ∃ c,
+    GT.gt.{0} c 0 ∧
+      ∀ᶠ (N : ℕ) in atTop.{0},
+        LE.le.{0} (↑(Erdos535.f 3 N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+is not definitionally equal to the right-hand side
+  Lts535K.StatementFirst
+/checkq/files/kkf4/NegEqF4.lean:68:88: error: Type mismatch
+  rfl.{?u.3}
+has type
+  Eq.{?u.3} ?m.3 ?m.3
+but is expected to have type
+  Eq.{1}
+    (∃ c,
+      GT.gt.{0} c 0 ∧
+        ∀ᶠ (N : ℕ) in atTop.{0},
+          LE.le.{0} (↑(Erdos535.f 3 N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N)))))
+    Lts535K.StatementFirst
+'eq_first' depends on axioms: [propext, sorryAx.{u}, Classical.choice.{u}, Quot.sound.{u}]

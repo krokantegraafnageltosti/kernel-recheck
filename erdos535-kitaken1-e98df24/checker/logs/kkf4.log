@@ -1,0 +1,108 @@
+Script sha256: 66cdd0d00eb77b56613ca2c609d7ba31404b5aa9afc6204c7828ad44e964da51  /checkq/files/kkf4/kkf4.sh
+/checkq/files/kkf4/kkf4.sh: OK
+=== omgeving 2026-12-07T10:30:49Z
+memory.max=42949672960
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.8T  1.5T  306G  83% /scratch
+/dev/nvme0n1p1  916G  211G  659G  25% /work
+lean-toolchain: leanprover/lean4:v4.33.1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+formal-conjectures HEAD-bestand: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+FormalConjectures/ErdosProblems/535.lean: OK
+--- invoer
+LosF4.lean: OK
+EqKK535.lean: OK
+NegEqF4.lean: OK
+=== 1 echt bestand bouwen: lake build FormalConjectures.ErdosProblems.«535»
+Build completed successfully (8987 jobs).
+
+real	0m6.374s
+user	0m5.233s
+sys	0m4.748s
+lake build exit 0
+=== LosF4
+LosF4: exit 0, 23064 ms
+/checkq/files/kkf4/LosF4.lean:54:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+=== EqKK535
+EqKK535: exit 0, 6116 ms
+/checkq/files/kkf4/EqKK535.lean:55:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/checkq/files/kkf4/EqKK535.lean:64:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+levelParams Erdos535.erdos_535: []
+levelParams Erdos535.erdos_535.variants.first_open_case: []
+levelParams Erdos535.erdos_535.variants.sunflower_strong: []
+levelParams Lts535K.Statement: []
+levelParams Lts535K.StatementFirst: []
+levelParams Lts535K.StatementStrong: []
+levelParams eq_strong: []
+levelParams eq_main: []
+levelParams eq_first: []
+@Erdos535.erdos_535.variants.sunflower_strong : ∀ {r : ℕ},
+  LE.le.{0} 3 r →
+    ∃ c_r,
+      GT.gt.{0} c_r 0 ∧
+        ∀ (k : ℕ) (A : Finset.{0} ℕ),
+          Erdos535.AllBigOmega k A →
+            Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+              LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k)
+Erdos535.erdos_535 : ∀ (r : ℕ),
+  GE.ge.{0} r 3 →
+    ∃ c,
+      GT.gt.{0} c 0 ∧
+        ∀ᶠ (N : ℕ) in atTop.{0},
+          LE.le.{0} (↑(Erdos535.f r N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+Erdos535.erdos_535.variants.first_open_case : ∃ c,
+  GT.gt.{0} c 0 ∧
+    ∀ᶠ (N : ℕ) in atTop.{0},
+      LE.le.{0} (↑(Erdos535.f 3 N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+'eq_strong' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'eq_main' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'eq_first' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+=== NegEqF4
+NegEqF4: exit 1, 4592 ms
+/checkq/files/kkf4/NegEqF4.lean:55:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/checkq/files/kkf4/NegEqF4.lean:64:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/checkq/files/kkf4/NegEqF4.lean:67:0: error: Not a definitional equality: the left-hand side
+  ∃ c,
+    GT.gt.{0} c 0 ∧
+      ∀ᶠ (N : ℕ) in atTop.{0},
+        LE.le.{0} (↑(Erdos535.f 3 N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+is not definitionally equal to the right-hand side
+  Lts535K.StatementFirst
+/checkq/files/kkf4/NegEqF4.lean:68:88: error: Type mismatch
+  rfl.{?u.3}
+has type
+  Eq.{?u.3} ?m.3 ?m.3
+but is expected to have type
+  Eq.{1}
+    (∃ c,
+      GT.gt.{0} c 0 ∧
+        ∀ᶠ (N : ℕ) in atTop.{0},
+          LE.le.{0} (↑(Erdos535.f 3 N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N)))))
+    Lts535K.StatementFirst
+'eq_first' depends on axioms: [propext, sorryAx.{u}, Classical.choice.{u}, Quot.sound.{u}]
+--- invoer na afloop
+LosF4.lean: OK
+EqKK535.lean: OK
+NegEqF4.lean: OK
+=== klaar 2026-12-07T10:31:29Z
