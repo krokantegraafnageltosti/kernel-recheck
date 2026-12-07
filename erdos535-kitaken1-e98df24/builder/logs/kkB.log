@@ -1,0 +1,9 @@
+Script sha256: 19c42cdbd7ff4aff13d6d116b3b59078190c2bc169b27d09bfa2a713663d4cdd  /buildq/files/kkh/kkB.sh
+/buildq/files/kkh/kkB.sh: OK
+
+=== [2026-12-06T22:06:10Z] 0 omgeving
+STOP: ps ontbreekt
+
+=== [2026-12-06T22:06:10Z] einde (exit 20)
+memory.max=51539607552 memory.peak=25169137664 memory.current=22151565312 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work

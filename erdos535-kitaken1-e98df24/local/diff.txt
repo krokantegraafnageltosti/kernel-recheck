@@ -1,0 +1,12 @@
+29c29
+< theorem erdos_535 : ∀ r ≥ 3, ∃ c > (0 : ℝ),
+---
+> def Statement : Prop := ∀ r ≥ 3, ∃ c > (0 : ℝ),
+32c32
+< theorem erdos_535.variants.first_open_case : ∃ c > (0 : ℝ),
+---
+> def StatementFirst : Prop := ∃ c > (0 : ℝ),
+35c35
+< theorem erdos_535.variants.sunflower_strong {r : ℕ} (hr : 3 ≤ r) :
+---
+> def StatementStrong : Prop := ∀ {r : ℕ} (hr : 3 ≤ r),

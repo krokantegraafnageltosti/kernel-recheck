@@ -1,0 +1,418 @@
+Script sha256: 5bdbedb7d01a9e38f87b77c90261db80fc7b61984d9e78777bb533a80a84cce9  /buildq/files/kkh/kkA.sh
+/buildq/files/kkh/kkA.sh: OK
+
+=== [2026-12-06T21:42:28Z] 0 omgeving
+Linux 7.3.7-zabbly+ x86_64
+cpu.max=1400000 100000
+memory.max=51539607552 memory.peak=23139737600 memory.current=22151139328 oom_kill=0
+vooraf oom 0
+vooraf oom_kill 0
+vooraf oom_group_kill 0
+  Filesystem      Size  Used Avail Use% Mounted on
+  /dev/nvme1n1    1.8T  1.5T  306G  83% /work
+  /dev/nvme0n1p1  916G  339G  531G  39% /buildq
+bron van /work: /dev/nvme1n1
+vrij op /work: 306 GiB (minimum 60)
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-06T21:42:28Z] 1 hashcontrole vooraf
+ok: c74fa120c0bd866d924d699153ba363e561a4d41c2ac162a9b5e1b4d8476a08f  /buildq/files/kkh/kkA.sha256
+6c13d70fc60dda618a716bec2ae7cd6e84fce6c56fa62f9ec99e07af4a539139  Lts535K.lean
+ace612478085ee3a3609574aaebcc35ad9a92561ecc9fcd0f3016437bd0edec6  KoppelKK535.lean
+cfe6af8048a63559ba3d8dc5a3a04a59186ca6bca2c9824482177c45768dcb9d  NegKK535.lean
+1d09a77451ddbd55792d00be7ab68164c4e3f12716c0282dabadd1d1600eb7c3  ModCount.lean
+837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  kk-pins.sha256
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden (toolchain, Mathlib d13f23b + pakketten): ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  /buildq/files/kkh/kk-pins.sha256
+KitaKen1: 7 bronnen en 7 .olean's uit de proefstap ongewijzigd
+(56 s)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (HEAD-bestand gelezen)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kk535-e98df24/hoofd-a2/ka/KernelAudit.lean
+ace612478085ee3a3609574aaebcc35ad9a92561ecc9fcd0f3016437bd0edec6  KoppelKK535.lean
+6c13d70fc60dda618a716bec2ae7cd6e84fce6c56fa62f9ec99e07af4a539139  Lts535K.lean
+1d09a77451ddbd55792d00be7ab68164c4e3f12716c0282dabadd1d1600eb7c3  ModCount.lean
+cfe6af8048a63559ba3d8dc5a3a04a59186ca6bca2c9824482177c45768dcb9d  NegKK535.lean
+
+=== [2026-12-06T21:43:24Z] 2 Lts535K compileren (LEAN_PATH alleen vertrouwde Mathlib d13f23b)
+lean-Lts535K               exit 0        3429 ms  VmHWM   7069 MB  RssAnon-max    444 MB  cgroup.current-max  21772 MB
+    errors 0, warnings 1, sorry 0
+    | /work/kk535-e98df24/hoofd-a2/src/Lts535K.lean:54:41: warning: Variable name `hr` is not explicitly referenced.
+    | Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+    |   [apply] _hr
+    | Note: This linter can be disabled with `set_option linter.unusedVariables false`
+    olean cc607dca833947a0af245e5748ed68a0d1ece85ca55b5925d2fd3c639dcd0c5f  29984 B
+
+=== [2026-12-06T21:43:28Z] 2b NegKK535 compileren (alleen Mathlib + Lts535K; verwacht: 1 sorry-waarschuwing)
+lean-NegKK535              exit 0        3546 ms  VmHWM   7076 MB  RssAnon-max    438 MB  cgroup.current-max  21766 MB
+    errors 0, warnings 1, sorry 1
+    | /work/kk535-e98df24/hoofd-a2/src/NegKK535.lean:5:8: warning: declaration uses `sorry`
+    olean 70be99bb018b64e30ed37c1628806abc73fbb513fcdb8c9d220b0c77eb677f2c  12936 B
+
+=== [2026-12-06T21:43:31Z] 3 KoppelKK535 compileren: drie koppelingen zonder omzetting, + #print axioms
+eigen snapshot /work/kk535-e98df24/hoofd-a2/logs/eigen-voor.sha256: 6 bestanden, sha256 893bb15a3339d5c955e0cfe5d12287a48e9652960131436c76be241640614264
+lean-KoppelKK535           exit 0        6082 ms  VmHWM  11365 MB  RssAnon-max    656 MB  cgroup.current-max  22075 MB
+    errors 0, warnings 0, sorry 0
+    | @KoppelKK535.strong : Lts535K.StatementStrong
+    | KoppelKK535.main : Lts535K.Statement
+    | KoppelKK535.first : Lts535K.StatementFirst
+    | 'KoppelKK535.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+    | 'KoppelKK535.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+    | 'KoppelKK535.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+    | 'Erdos535.erdos_535.variants.sunflower_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+    | 'Erdos535.erdos_535' depends on axioms: [propext, Classical.choice, Quot.sound]
+    | 'Erdos535.erdos_535.variants.first_open_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+    olean e81e7b94ef7690ab12e27bb709ce447e421640a2d0f49c3a4ce72ccc9dedc877  6312 B
+
+=== [2026-12-06T21:43:37Z] 3b hashes na KoppelKK535 (er draaide code van anderen)
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden (toolchain, Mathlib d13f23b + pakketten): ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  /buildq/files/kkh/kk-pins.sha256
+KitaKen1: 7 bronnen en 7 .olean's uit de proefstap ongewijzigd
+(56 s)
+eigen snapshot /work/kk535-e98df24/hoofd-a2/logs/eigen-na3.sha256: 7 bestanden, sha256 c422bcfd5bba37eefaf23c281d47a2660aa1da7689803b83837e215e929500e5
+eigen bestanden behalve de nieuwe KoppelKK535.olean: ongewijzigd
+#print axioms: 6 van 6 met precies [propext, Classical.choice, Quot.sound]; anders: 0
+
+=== [2026-12-06T21:44:33Z] 4 importsluiting van KoppelKK535 tellen (ModCount, zonder initializers)
+modcount                   exit 0        7638 ms  VmHWM  12751 MB  RssAnon-max   2340 MB  cgroup.current-max  23753 MB
+MODULES in de importsluiting van [KoppelKK535]: 18588
+  8530	Mathlib
+  7272	OAI
+  1218	Lean
+  649	Init
+  489	Std
+  192	Batteries
+  132	Aesop
+  37	Lemmata
+  14	Qq
+  13	Plausible
+  13	ProofWidgets
+  10	ImportGraph
+  7	Erdos535
+  5	FixedPointTheorems
+  4	LeanSearchClient
+  1	KoppelKK535
+  1	Lake
+  1	Lts535K
+constanten in de omgeving: 1027826
+
+=== [2026-12-06T21:44:41Z] 5 KernelAudit (run3, zonder initializers), serieel
+ka-strong                  exit 0      386982 ms  VmHWM  16254 MB  RssAnon-max   2583 MB  cgroup.current-max  24002 MB
+    | modules geïmporteerd: 18588
+    | formulering Lts535K.StatementStrong uit module Lts535K, universes []
+    | stelling KoppelKK535.strong uit module KoppelKK535, universes []
+    | KERNEL: KoppelKK535.strong heeft het type Lts535K.StatementStrong (geaccepteerd)
+    | formulering gebruikt 6457 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+    | stelling gebruikt 176683 constanten, waarvan 78142 uit niet-vertrouwde modules
+    | ontbrekende constanten: []
+    | AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+    | axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+    | unsafe/partial in afhankelijkheden: []
+    | UITSPLITSING van 176683 constanten naar module (eerste passende groep):
+    |   KitaKen1: 43 constanten uit 5 modules
+    |   Koppel: 1 constanten uit 1 modules
+    |   Sunflower: 380 constanten uit 31 modules
+    |   OAI-overig: 76616 constanten uit 5911 modules
+    |   Lemmata: 793 constanten uit 24 modules
+    |   FixedPointTheorems: 309 constanten uit 5 modules
+    |   niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+    |   vertrouwd (Lean, Mathlib, pakketten): 98541 constanten uit 2977 modules
+    |   som: 176683 (moet 176683 zijn)
+    | PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+    |   58492	OAI.Computability.BorderVNP
+    |   8276	OAI.Computability.VPVNP
+    |   6932	OAI.LinearAlgebra.SpectralBooks
+    |   884	OAI.Computability.QuantumFactoring
+    |   655	OAI.Geometry.HyperbolicGroups
+    |   653	OAI.Computability.RationalHitting
+    |   380	OAI.Combinatorics.Sunflower
+    |   353	OAI.LinearAlgebra.MatrixMultiplication
+    |   300	OAI.Computability.BinPacking
+    |   196	FixedPointTheorems.cubical_sperner_prep
+    |   144	Lemmata.FockCircuits.SignedKernel
+    |   80	Lemmata.FockCircuits.FiniteIdentity
+    |   69	FixedPointTheorems.cubical_sperner
+    |   65	Lemmata.FockCircuits.LaurentExterior
+    |   63	Lemmata.FockCircuits.PartialCancellation
+    |   62	Lemmata.FockCircuits.Matching
+    |   50	Lemmata.FockCircuits.KernelScaling
+    |   50	Lemmata.FockCircuits.MatchingResidue
+    |   47	OAI.Probability.Perceptron
+    |   39	Lemmata.FockCircuits.Kernel
+    |   35	FixedPointTheorems.apply_cubical_sperner
+    |   31	Lemmata.FockCircuits.NormalSymbol
+    |   26	Lemmata.FockCircuits.KernelCoevaluation
+    |   23	Lemmata.FockCircuits.PartitionAnalysis
+    |   20	Erdos535.Strong
+    |   20	Lemmata.FockCircuits.ExteriorMatching
+    |   20	Lemmata.FockCircuits.Modes
+    |   19	Lemmata.FockCircuits.KernelOperators
+    |   18	Lemmata.FockCircuits.Duality
+    |   17	Lemmata.FockCircuits.Exterior
+    |   16	Erdos535.Encoding
+    |   13	Lemmata.FockCircuits.Asymptotics
+    |   13	Lemmata.FockCircuits.Wick
+    |   11	Lemmata.FockCircuits.OperatorMatrix
+    |   11	OAI.Computability.FiniteCompiler
+    |   10	Lemmata.FockCircuits.BasisAction
+    |   8	FixedPointTheorems.convex_homeos
+    |   7	Lemmata.FockCircuits.KernelRectangle
+    |   7	OAI.Probability.SpanningForest
+    |   5	Lemmata.FockCircuits.Laplace
+    |   5	Lemmata.FockCircuits.Partition
+    |   4	OAI.Analysis.AffineBernstein
+    |   3	Erdos535.Reduction
+    |   2	Erdos535
+    |   2	Erdos535.Statement
+    |   2	Lemmata.FockCircuits.Pascal
+    |   2	OAI.Geometry.IntegralFillings
+    |   1	KoppelKK535
+    |   1	FixedPointTheorems.brouwer
+    | IN AFSLUITING: OAI.Combinatorics.Sunflower.erdosRadoSunflower (module OAI.Combinatorics.Sunflower.FixedBase)
+    | NIET IN AFSLUITING: Erdos535.erdos_535 (bestaat wel, module Erdos535)
+    | NIET IN AFSLUITING: Erdos535.erdos_535.variants.first_open_case (bestaat wel, module Erdos535)
+    | IN AFSLUITING: Erdos535.erdos_535.variants.sunflower_strong (module Erdos535)
+    | IN AFSLUITING: Erdos535.AllBigOmega (module Erdos535.Statement)
+    | IN AFSLUITING: Erdos535.NoConstantPairwiseGcdCoprimeSubsets (module Erdos535.Statement)
+    | NIET IN AFSLUITING: Erdos535.f (bestaat wel, module Erdos535.Statement)
+    | IN AFSLUITING: Lts535K.AllBigOmega (module Lts535K)
+    | IN AFSLUITING: Lts535K.NoConstantPairwiseGcdCoprimeSubsets (module Lts535K)
+    | NIET IN AFSLUITING: Lts535K.f (bestaat wel, module Lts535K)
+    | NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+    | KERNELAUDIT: OK
+ka-strong: OK
+ka-main                    exit 0      391022 ms  VmHWM  16242 MB  RssAnon-max   2571 MB  cgroup.current-max  23990 MB
+    | modules geïmporteerd: 18588
+    | formulering Lts535K.Statement uit module Lts535K, universes []
+    | stelling KoppelKK535.main uit module KoppelKK535, universes []
+    | KERNEL: KoppelKK535.main heeft het type Lts535K.Statement (geaccepteerd)
+    | formulering gebruikt 16338 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+    | stelling gebruikt 176681 constanten, waarvan 78147 uit niet-vertrouwde modules
+    | ontbrekende constanten: []
+    | AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+    | axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+    | unsafe/partial in afhankelijkheden: []
+    | UITSPLITSING van 176681 constanten naar module (eerste passende groep):
+    |   KitaKen1: 48 constanten uit 6 modules
+    |   Koppel: 1 constanten uit 1 modules
+    |   Sunflower: 380 constanten uit 31 modules
+    |   OAI-overig: 76616 constanten uit 5911 modules
+    |   Lemmata: 793 constanten uit 24 modules
+    |   FixedPointTheorems: 309 constanten uit 5 modules
+    |   niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+    |   vertrouwd (Lean, Mathlib, pakketten): 98534 constanten uit 2975 modules
+    |   som: 176681 (moet 176681 zijn)
+    | PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+    |   58492	OAI.Computability.BorderVNP
+    |   8276	OAI.Computability.VPVNP
+    |   6932	OAI.LinearAlgebra.SpectralBooks
+    |   884	OAI.Computability.QuantumFactoring
+    |   655	OAI.Geometry.HyperbolicGroups
+    |   653	OAI.Computability.RationalHitting
+    |   380	OAI.Combinatorics.Sunflower
+    |   353	OAI.LinearAlgebra.MatrixMultiplication
+    |   300	OAI.Computability.BinPacking
+    |   196	FixedPointTheorems.cubical_sperner_prep
+    |   144	Lemmata.FockCircuits.SignedKernel
+    |   80	Lemmata.FockCircuits.FiniteIdentity
+    |   69	FixedPointTheorems.cubical_sperner
+    |   65	Lemmata.FockCircuits.LaurentExterior
+    |   63	Lemmata.FockCircuits.PartialCancellation
+    |   62	Lemmata.FockCircuits.Matching
+    |   50	Lemmata.FockCircuits.KernelScaling
+    |   50	Lemmata.FockCircuits.MatchingResidue
+    |   47	OAI.Probability.Perceptron
+    |   39	Lemmata.FockCircuits.Kernel
+    |   35	FixedPointTheorems.apply_cubical_sperner
+    |   31	Lemmata.FockCircuits.NormalSymbol
+    |   26	Lemmata.FockCircuits.KernelCoevaluation
+    |   23	Erdos535.Counting
+    |   23	Lemmata.FockCircuits.PartitionAnalysis
+    |   20	Lemmata.FockCircuits.ExteriorMatching
+    |   20	Lemmata.FockCircuits.Modes
+    |   19	Lemmata.FockCircuits.KernelOperators
+    |   18	Lemmata.FockCircuits.Duality
+    |   17	Lemmata.FockCircuits.Exterior
+    |   16	Erdos535.Encoding
+    |   13	Lemmata.FockCircuits.Asymptotics
+    |   13	Lemmata.FockCircuits.Wick
+    |   11	Lemmata.FockCircuits.OperatorMatrix
+    |   11	OAI.Computability.FiniteCompiler
+    |   10	Lemmata.FockCircuits.BasisAction
+    |   8	FixedPointTheorems.convex_homeos
+    |   7	Lemmata.FockCircuits.KernelRectangle
+    |   7	OAI.Probability.SpanningForest
+    |   5	Lemmata.FockCircuits.Laplace
+    |   5	Lemmata.FockCircuits.Partition
+    |   4	OAI.Analysis.AffineBernstein
+    |   3	Erdos535.Reduction
+    |   3	Erdos535.UpperBound
+    |   2	Erdos535
+    |   2	Lemmata.FockCircuits.Pascal
+    |   2	OAI.Geometry.IntegralFillings
+    |   1	KoppelKK535
+    |   1	Erdos535.Statement
+    |   1	FixedPointTheorems.brouwer
+    | IN AFSLUITING: OAI.Combinatorics.Sunflower.erdosRadoSunflower (module OAI.Combinatorics.Sunflower.FixedBase)
+    | IN AFSLUITING: Erdos535.erdos_535 (module Erdos535)
+    | NIET IN AFSLUITING: Erdos535.erdos_535.variants.first_open_case (bestaat wel, module Erdos535)
+    | NIET IN AFSLUITING: Erdos535.erdos_535.variants.sunflower_strong (bestaat wel, module Erdos535)
+    | NIET IN AFSLUITING: Erdos535.AllBigOmega (bestaat wel, module Erdos535.Statement)
+    | NIET IN AFSLUITING: Erdos535.NoConstantPairwiseGcdCoprimeSubsets (bestaat wel, module Erdos535.Statement)
+    | IN AFSLUITING: Erdos535.f (module Erdos535.Statement)
+    | NIET IN AFSLUITING: Lts535K.AllBigOmega (bestaat wel, module Lts535K)
+    | NIET IN AFSLUITING: Lts535K.NoConstantPairwiseGcdCoprimeSubsets (bestaat wel, module Lts535K)
+    | IN AFSLUITING: Lts535K.f (module Lts535K)
+    | NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+    | KERNELAUDIT: OK
+ka-main: OK
+ka-first                   exit 0      390799 ms  VmHWM  16253 MB  RssAnon-max   2581 MB  cgroup.current-max  24000 MB
+    | modules geïmporteerd: 18588
+    | formulering Lts535K.StatementFirst uit module Lts535K, universes []
+    | stelling KoppelKK535.first uit module KoppelKK535, universes []
+    | KERNEL: KoppelKK535.first heeft het type Lts535K.StatementFirst (geaccepteerd)
+    | formulering gebruikt 16338 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+    | stelling gebruikt 176682 constanten, waarvan 78148 uit niet-vertrouwde modules
+    | ontbrekende constanten: []
+    | AXIOMA'S (eigen berekening): #[propext, Classical.choice, Quot.sound]
+    | axioma's volgens .olean-gegevens (#print axioms): #[propext, Classical.choice, Quot.sound]
+    | unsafe/partial in afhankelijkheden: []
+    | UITSPLITSING van 176682 constanten naar module (eerste passende groep):
+    |   KitaKen1: 49 constanten uit 6 modules
+    |   Koppel: 1 constanten uit 1 modules
+    |   Sunflower: 380 constanten uit 31 modules
+    |   OAI-overig: 76616 constanten uit 5911 modules
+    |   Lemmata: 793 constanten uit 24 modules
+    |   FixedPointTheorems: 309 constanten uit 5 modules
+    |   niet-vertrouwd, geen groep: 0 constanten uit 0 modules
+    |   vertrouwd (Lean, Mathlib, pakketten): 98534 constanten uit 2975 modules
+    |   som: 176682 (moet 176682 zijn)
+    | PER VOORVOEGSEL (3 delen, alleen niet-vertrouwd), aflopend:
+    |   58492	OAI.Computability.BorderVNP
+    |   8276	OAI.Computability.VPVNP
+    |   6932	OAI.LinearAlgebra.SpectralBooks
+    |   884	OAI.Computability.QuantumFactoring
+    |   655	OAI.Geometry.HyperbolicGroups
+    |   653	OAI.Computability.RationalHitting
+    |   380	OAI.Combinatorics.Sunflower
+    |   353	OAI.LinearAlgebra.MatrixMultiplication
+    |   300	OAI.Computability.BinPacking
+    |   196	FixedPointTheorems.cubical_sperner_prep
+    |   144	Lemmata.FockCircuits.SignedKernel
+    |   80	Lemmata.FockCircuits.FiniteIdentity
+    |   69	FixedPointTheorems.cubical_sperner
+    |   65	Lemmata.FockCircuits.LaurentExterior
+    |   63	Lemmata.FockCircuits.PartialCancellation
+    |   62	Lemmata.FockCircuits.Matching
+    |   50	Lemmata.FockCircuits.KernelScaling
+    |   50	Lemmata.FockCircuits.MatchingResidue
+    |   47	OAI.Probability.Perceptron
+    |   39	Lemmata.FockCircuits.Kernel
+    |   35	FixedPointTheorems.apply_cubical_sperner
+    |   31	Lemmata.FockCircuits.NormalSymbol
+    |   26	Lemmata.FockCircuits.KernelCoevaluation
+    |   23	Erdos535.Counting
+    |   23	Lemmata.FockCircuits.PartitionAnalysis
+    |   20	Lemmata.FockCircuits.ExteriorMatching
+    |   20	Lemmata.FockCircuits.Modes
+    |   19	Lemmata.FockCircuits.KernelOperators
+    |   18	Lemmata.FockCircuits.Duality
+    |   17	Lemmata.FockCircuits.Exterior
+    |   16	Erdos535.Encoding
+    |   13	Lemmata.FockCircuits.Asymptotics
+    |   13	Lemmata.FockCircuits.Wick
+    |   11	Lemmata.FockCircuits.OperatorMatrix
+    |   11	OAI.Computability.FiniteCompiler
+    |   10	Lemmata.FockCircuits.BasisAction
+    |   8	FixedPointTheorems.convex_homeos
+    |   7	Lemmata.FockCircuits.KernelRectangle
+    |   7	OAI.Probability.SpanningForest
+    |   5	Lemmata.FockCircuits.Laplace
+    |   5	Lemmata.FockCircuits.Partition
+    |   4	OAI.Analysis.AffineBernstein
+    |   3	Erdos535
+    |   3	Erdos535.Reduction
+    |   3	Erdos535.UpperBound
+    |   2	Lemmata.FockCircuits.Pascal
+    |   2	OAI.Geometry.IntegralFillings
+    |   1	KoppelKK535
+    |   1	Erdos535.Statement
+    |   1	FixedPointTheorems.brouwer
+    | IN AFSLUITING: OAI.Combinatorics.Sunflower.erdosRadoSunflower (module OAI.Combinatorics.Sunflower.FixedBase)
+    | IN AFSLUITING: Erdos535.erdos_535 (module Erdos535)
+    | IN AFSLUITING: Erdos535.erdos_535.variants.first_open_case (module Erdos535)
+    | NIET IN AFSLUITING: Erdos535.erdos_535.variants.sunflower_strong (bestaat wel, module Erdos535)
+    | NIET IN AFSLUITING: Erdos535.AllBigOmega (bestaat wel, module Erdos535.Statement)
+    | NIET IN AFSLUITING: Erdos535.NoConstantPairwiseGcdCoprimeSubsets (bestaat wel, module Erdos535.Statement)
+    | IN AFSLUITING: Erdos535.f (module Erdos535.Statement)
+    | NIET IN AFSLUITING: Lts535K.AllBigOmega (bestaat wel, module Lts535K)
+    | NIET IN AFSLUITING: Lts535K.NoConstantPairwiseGcdCoprimeSubsets (bestaat wel, module Lts535K)
+    | IN AFSLUITING: Lts535K.f (module Lts535K)
+    | NIET IN AFSLUITING: sorryAx (bestaat wel, module Init.Prelude)
+    | KERNELAUDIT: OK
+ka-first: OK
+
+=== [2026-12-06T22:04:10Z] 5b NEGATIEVE CONTROLE: NegKK535.neg (sorry) tegen Lts535K.StatementStrong; moet afgewezen worden
+ka-neg                     exit 1       12289 ms  VmHWM   8526 MB  RssAnon-max   1756 MB  cgroup.current-max  23097 MB
+    | modules geïmporteerd: 10746
+    | formulering Lts535K.StatementStrong uit module Lts535K, universes []
+    | stelling NegKK535.neg uit module NegKK535, universes []
+    | KERNEL: NegKK535.neg heeft het type Lts535K.StatementStrong (geaccepteerd)
+    | formulering gebruikt 6457 constanten; ontbrekend: []; uit niet-vertrouwde modules: []
+    | stelling gebruikt 6459 constanten, waarvan 1 uit niet-vertrouwde modules
+    | ontbrekende constanten: []
+    | AXIOMA'S (eigen berekening): #[propext, sorryAx, Classical.choice, Quot.sound]
+    | axioma's volgens .olean-gegevens (#print axioms): #[propext, sorryAx, Classical.choice, Quot.sound]
+    | unsafe/partial in afhankelijkheden: []
+    E| uncaught exception: axioma's of afhankelijkheden niet in orde
+ka-neg: AFGEWEZEN wegens sorryAx, zoals verwacht
+
+=== [2026-12-06T22:04:22Z] 6 hashcontrole na afloop
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden (toolchain, Mathlib d13f23b + pakketten): ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  /buildq/files/kkh/kk-pins.sha256
+KitaKen1: 7 bronnen en 7 .olean's uit de proefstap ongewijzigd
+(56 s)
+eigen bestanden sinds stap 3: ongewijzigd
+restprocessen lean: geen
+192K	/work/kk535-e98df24/hoofd-a2
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work
+
+=== [2026-12-06T22:05:18Z] samenvatting
+lean-Lts535K               exit 0        3429 ms  VmHWM   7069 MB  RssAnon-max    444 MB  cgroup.current-max  21772 MB
+lean-NegKK535              exit 0        3546 ms  VmHWM   7076 MB  RssAnon-max    438 MB  cgroup.current-max  21766 MB
+lean-KoppelKK535           exit 0        6082 ms  VmHWM  11365 MB  RssAnon-max    656 MB  cgroup.current-max  22075 MB
+modcount                   exit 0        7638 ms  VmHWM  12751 MB  RssAnon-max   2340 MB  cgroup.current-max  23753 MB
+ka-strong                  exit 0      386982 ms  VmHWM  16254 MB  RssAnon-max   2583 MB  cgroup.current-max  24002 MB
+ka-main                    exit 0      391022 ms  VmHWM  16242 MB  RssAnon-max   2571 MB  cgroup.current-max  23990 MB
+ka-first                   exit 0      390799 ms  VmHWM  16253 MB  RssAnon-max   2581 MB  cgroup.current-max  24000 MB
+ka-neg                     exit 1       12289 ms  VmHWM   8526 MB  RssAnon-max   1756 MB  cgroup.current-max  23097 MB
+KernelAudit: strong=0 main=0 first=0 negatief=0 (0 = zoals verwacht)
+VERZOEK A GESLAAGD
+
+=== [2026-12-06T22:05:18Z] einde (exit 0)
+memory.max=51539607552 memory.peak=25169137664 memory.current=22152847360 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work

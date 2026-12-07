@@ -1,0 +1,4 @@
+21c21
+<       ∀ a ∈ S, ∃ b, a = d * b ∧ Nat.gcd b d = 1)
+---
+>       ∀ a ∈ S, ∃ b, a = d * b)

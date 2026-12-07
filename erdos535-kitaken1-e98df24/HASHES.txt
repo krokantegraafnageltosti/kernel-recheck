@@ -1,0 +1,134 @@
+Hashes for erdos535-kitaken1-e98df24 (SHA-256 unless stated; git ids are SHA-1).
+Each value is taken from the log named in brackets; "local" means measured on the
+preparing host on the file as read, not inside the checker or builder.
+
+== Third-party inputs (not included) ==
+
+KitaKen1/erdos535-equal-pairwise-gcds   commit e98df24dbb6033eaf4ba4e90153ed12931607a04
+  tree (git)                    38872dcc57515c5856aee022cd07cafb54b73444            [kkp2.log]
+  LICENSE (Apache-2.0, git blob) 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64           [local, GitHub API]
+  LICENSE sha256                c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4  [local; same bytes as ../LICENSE]
+  the 7 Lean files that were fetched, compiled and checked:
+                                git blob                                  sha256
+  lean/Erdos535.lean            a6fdb6378b8b6b2d9d06c92db6e9f291a409e85b  b30f12a27e336739b05454c65349dbf074b4d9150531f75a6c5d88cae76525be  [kkp2.log]
+  lean/Erdos535/Statement.lean  19f6edb09eedb6d2ff83de88f80446f70d0a0f2b  996775892e61ed4231604f469abbfba5cc9794a57537e06849fd114aa7257158  [kkp2.log]
+  lean/Erdos535/Encoding.lean   571fb3f0a7ffac011488bae87407cce79f5af3c1  5fe2464e72d131197fe4c08b693eb07568ed10c91f29dc9dbebf6eb042e3ab2e  [kkp2.log]
+  lean/Erdos535/Counting.lean   55e6279ed3c4cff8fb3ccd141ee70f2bacf6e544  e10cec26942d725e2bfdc4ba6f3f17d4ac2cb54a8dca890793cd42606165a2a5  [kkp2.log]
+  lean/Erdos535/Strong.lean     e2561d7fdc78562b10d25315f4efecd78fffe0fe  56178009c96b3c721f6f20c5b35b3e8691e1d0e6cf9e667007630d0cceb37646  [kkp2.log]
+  lean/Erdos535/UpperBound.lean c4a4a58a5d8d6d7dbdf21f533139562ee758c646  6047956494353cede12613edbbeed85044a4fd59ac2b877d533b6a447ecddc3c  [kkp2.log]
+  lean/Erdos535/Reduction.lean  2094797239a1b9601dd482f21b9fe427df05f1ce  8f85f01ff2f7e7e8a73c6b10e4806ae67fc520bc031af16f39da5ad27edfdd6a  [kkp2.log]
+  list of these 7 sources and their 7 .olean files: builder/kkh/kk-pins.sha256
+                                837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  [kkA2.log]
+
+openai/math                     commit 3344da59991ed94f9ba711217b29c1d760badfa6 (unmodified; not KitaKen1's install.py)
+  check of the builder's source tree against the commit: 188,623 of 188,623 blobs equal  [kkp1.log, kkp2.log]
+  list of the 7,388 OAI .olean files (built for ../sunflower-openai-3344da5/, list not included)
+                                37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  [kkp2.log, kkA2.log, kkB2.log, kkC2.log]
+
+google-deepmind/formal-conjectures  commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+  FormalConjectures/ErdosProblems/535.lean
+                                cc80f1d6c45e59838775a20735d4d77df3bb0273a582ab26cfc2a1e6ca8d4591  [kkeq.log; same in KitaKen1's verification/reference/535.lean.txt, local]
+  excerpt used for the text diff (fc-uitsnede.txt; not included, see README "Gaps")
+                                (hash not recorded)
+
+== Toolchain and Mathlib ==
+
+Lean 4.34.1 (builder), commit 5045d0056413266e57c625dcd7c365b10e377c52
+  lean                          e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  [kkp2.log, kkA2.log, kkB2.log, kkC2.log]
+  leanchecker                   ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  [same]
+  toolchain + trusted Mathlib list run3-na.sha256 (133,643 files)
+                                8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  [same]
+Mathlib (builder)               d13f23b723b8a846827a245b89c10fc7d3f11612
+Lean 4.33.1 (checker)           commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6       [kkeq.log]
+Mathlib (checker)               0df444a360eaa60ab8c11dca51a86af692955474               [kkeq.log]
+
+== Compiled files ==
+
+KitaKen1's 7 modules, compiled in the builder (not included)
+  Erdos535.olean                013cac9d3a5c2c4ccccbf469b72c647e30f3c5f0d31e9f8590adce640d3fc973  [kkp2.log]
+  Erdos535/Statement.olean      91b2b57eee5fbfa5f2378b4e8a0e209c49f6c826de20bddeb79969085a7a3be7  [kkp2.log]
+  Erdos535/Encoding.olean       4fa5e6c14a0bb391c309fb948765b352a3d08ff3de5f6fab609f9377bb04625f  [kkp2.log]
+  Erdos535/Counting.olean       8ba3b747bca53bf71973771a2dbfb1b581c93c75ff16cebc255d00724cb02493  [kkp2.log]
+  Erdos535/Strong.olean         7a0bf46dc8bac565fd4edf212a22362aa35479a83b98b237c423bfe3f857047c  [kkp2.log]
+  Erdos535/UpperBound.olean     60e361a3d6a546cdf713edff5555f6a259a9746466b5b51d9691d3bfc81aec90  [kkp2.log]
+  Erdos535/Reduction.olean      2f846fcc57accfe15b3bdda57559b1d9a63941bbcdb6fbec44deecbc36c1dcad  [kkp2.log]
+Own modules (not included)
+  Lts535K.olean (hoofd-a2)      cc607dca833947a0af245e5748ed68a0d1ece85ca55b5925d2fd3c639dcd0c5f  [kkA2.log]
+  NegKK535.olean                70be99bb018b64e30ed37c1628806abc73fbb513fcdb8c9d220b0c77eb677f2c  [kkA2.log]
+  KoppelKK535.olean             e81e7b94ef7690ab12e27bb709ce447e421640a2d0f49c3a4ce72ccc9dedc877  [kkA2.log]
+  own snapshot before / after step 3
+                                893bb15a3339d5c955e0cfe5d12287a48e9652960131436c76be241640614264 / c422bcfd5bba37eefaf23c281d47a2660aa1da7689803b83837e215e929500e5  [kkA2.log]
+
+== Exports (lean4export 3.1.0 with Lean 4.34.1; deleted after the check, see kkR.log) ==
+
+kk535.ndjson  KoppelKK535.{strong,main,first}  3,968,926,936 B  48c34c0f6ffdc2cc7be767446c450d26dce0a3c949c49e29747f700f22543c6f  [kkC2.log, kkR.log]
+neg.ndjson    NegKK535.neg (with sorry)            24,841,524 B  b707c68644533749b89cace5a9952291f34608cd62f85397bba081d6801062f5  [kkC2.log, kkR.log]
+
+== Tools (already in this repository, not repeated) ==
+
+nanoda_bin 0.4.33               4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  [kkp2.log, kkC2.log; build: ../sunflower-openai-3344da5/nanoda/]
+lean4export                     8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  [kkp2.log, kkC2.log]
+expscan.py                      376ad34e0db81736f25a0fb6eb908625c3142a03cef0aff962e4c0f88d656bd9  [via z0.sha256; ../sunflower-openai-3344da5/nanoda/tools/]
+z0.sha256 (smoke-test list)     01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  [kkC2.log; ../sunflower-openai-3344da5/nanoda/scripts/z0/]
+KernelAudit.lean (run3)         31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  [kkp2.log, kkA2.log; ../sunflower-openai-3344da5/lean/run3/]
+
+== Own files in this folder ==
+
+Lean files and input lists (checked by the script that used them):
+builder/kkh/Lts535K.lean        6c13d70fc60dda618a716bec2ae7cd6e84fce6c56fa62f9ec99e07af4a539139  [kkA.log, kkA2.log; listed in kkA.sha256]
+builder/kkh/KoppelKK535.lean    ace612478085ee3a3609574aaebcc35ad9a92561ecc9fcd0f3016437bd0edec6  [kkA.log, kkA2.log; listed in kkA.sha256]
+builder/kkh/NegKK535.lean       cfe6af8048a63559ba3d8dc5a3a04a59186ca6bca2c9824482177c45768dcb9d  [kkA.log, kkA2.log; listed in kkA.sha256]
+builder/kkh/ModCount.lean       1d09a77451ddbd55792d00be7ab68164c4e3f12716c0282dabadd1d1600eb7c3  [kkA.log, kkA2.log; listed in kkA.sha256; new tool, counting only]
+builder/kkh/kkA.sha256          c74fa120c0bd866d924d699153ba363e561a4d41c2ac162a9b5e1b4d8476a08f  [kkA.log, kkA2.log]
+builder/kkh/kk-pins.sha256      837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  [kkA.log, kkA2.log, kkB2.log, kkC2.log]
+checker/kkeq/EqKK535.lean       489e8ce264c0d9dbf7c15c81e3cb2a7314345a92296e4ed0b2aaa9af159da9a3  [kkeq.log "OK" against kkeq.sha256]
+checker/kkeq/LosPow.lean        0dc7fba564bc3546954451752688cdf14874de45a8bc0c545cd88aeabc1a6a82  [same]
+checker/kkeq/LosNoPos.lean      1f7bd67b7955fa0ede96e11abdd14bc98ef2a6a9998883f01315d3ec5f7954c3  [same]
+checker/kkeq/LosNoCoprime.lean  f6394a9f4b704602273fb9daefb543886e635b3d43488b2307a50d0b6cd3e4a3  [same]
+checker/kkeq/NegEqPow.lean      42e236ebea07aff8baf2e7863a4335e6daf8d112ef51e26700f0eaa29db43712  [same]
+checker/kkeq/NegEqNoPos.lean    98f5ad6fa244ae95b3659b7b701ef1b8e2138c355470ddaeea9f003d37d6abf8  [same]
+checker/kkeq/NegEqNoCoprime.lean a00ee9eeea408522ebfb9cfecb86f5b3dc9379c548d632188f11d64a7938a362  [same]
+checker/kkeq/kkeq.sha256        4a4659055b12552d0deed1491451b2ba685fa10c553ddf7942fd75b4396972bf  [local; kkeq.log checks its lines, not its own hash]
+
+Diffs and excerpts (made on the preparing host, not in a container):
+checker/kkeq/diff-Pow.txt       b6c2f4efba32d8b9f246c30f178ddc2d4820d633e1264afa9a58ca23e780ae62  [local]
+checker/kkeq/diff-NoPos.txt     4975073a0b1c6c93a2848320e2aebf7d41fd0f2fd8220de9feda5e3b7cbde8bf  [local]
+checker/kkeq/diff-NoCoprime.txt 88d49cb26515af721dd7cb182f19e999cef72552c7ddabc33b4df6b72d4af7de  [local]
+local/lts-uitsnede.txt          23d7b829bf63335efd8dae6300a803c0bd2541f0b64a0e8c33c189cba4d92746  [local]
+local/diff.txt                  39b74e3fc326b13b9fec98df7e1ea4886eec8e8e47cc3d00aa639a87e181c0a2  [local]
+
+Request wrappers (the queue runs these; each checks the script hash before running it):
+builder/kkh/req-kkA2.sh         ddfeb666fd073f28b701ee0e22a3829d1de08297040a256860de910e41351448  [local]
+builder/kkh/req-kkB.sh          25dccd5bf963142dd84b073bd49279b984f67cedffa61a82d3f454ba175ce481  [local]
+builder/kkh/req-kkB2.sh         e968432bf51bf526864d61d9d30bbf0285a6bed4a75bf4a3dceb50de9b892aa2  [local]
+builder/kkh/req-kkC2.sh         ec35917dffd03dbcf5885ca80a2306a5903d38bbfbaf40234999a81d4855dc99  [local]
+
+== Own scripts: hash as run ==
+
+builder/kkp/kkp1.sh             89cde9ad2d4fe7ba74b206677f031a73964d78f0d63d3ed9dc4e1374df206eb9  [local; the log does not print it]
+builder/kkp/kkp2.sh             06a9c82288b36979b39c29d0a77d56513e462dd4f52b9222ee848858a272eae9  [local; the log does not print it]
+builder/kkh/kkA.sh (kkA2)       see below (changed for publication)
+builder/kkh/kkB.sh (kkB2)       ac34ad695083fa34d7fc6a4f3188592973ca5f746c1f7c07f532fc6a5428140c  [kkB2.log, req-kkB2.sh]
+builder/kkh/kkC.sh (kkC2)       4ff9b25c2f6db9cf6aa24f4186d919fc001b4f1c3767842c5954b8477ff23a8c  [kkC2.log, req-kkC2.sh]
+builder/kkh/kkR.sh              66d145f60e1e91791158939e5e9bc2e9ae5b3188c1c0aa2e1a85a6dbaab9c132  [local]
+checker/kkeq/kkeq.sh            ea41df37535ea66ca3287659811d9567ca63b94088169143b7f9f743b52627ef  [local; kkeq.log does not print it]
+first attempts, overwritten, not included:
+  kkA.sh as run by kkA          be059b942495084ca2f0cff2a61036cbc87a656a79fa1081beabed6e4ec1d10b  [kkA.log]
+  kkB.sh as run by kkB          19c42cdbd7ff4aff13d6d116b3b59078190c2bc169b27d09bfa2a713663d4cdd  [kkB.log, req-kkB.sh]
+
+== Own scripts changed for publication (see README.md, "Gaps") ==
+
+                                 hash as run (in the log and the request wrapper)                 hash in this folder
+builder/kkh/kkA.sh               5bdbedb7d01a9e38f87b77c90261db80fc7b61984d9e78777bb533a80a84cce9  0171b68e5d107c42a1167320e48f4bb794610079c16f420f2cef0fcf5538c8b7
+
+== Logs ==
+
+builder/logs/kkp1.log           09705172d41a3c757e5c54abeb3690fdc4997386b252faede3484fda3b6e411c  exit 0
+builder/logs/kkp2.log           64ce138f6388036d8a028113b4916c21ba5295a9ed1a4a20e3a1c1fdb183218d  exit 0
+builder/logs/kkA.log            a370959d78a01eca609ea150cc05e276e83632623d67ea3aad320102d81c3edf  exit 41
+builder/logs/kkA2.log           b1f655875285e8eebd834acc0882c3f84978504550e2d1ab8e15bd68cbb80900  exit 0
+builder/logs/kkB.log            1244d87f2e1ddab9ecaee66da48cc94ec7354ced1dba780321d4d977e60930dd  exit 20
+builder/logs/kkB2.log           789a258c6a3310324213e838204c922df78fdeeb008f0cc9b37c5612f8f80cfb  exit 0
+builder/logs/kkC2.log           6723e5e545bf82610b5204bb6bfea8010860669a76da5bcb6b16649f53ea9637  exit 0
+builder/logs/kkR.log            166773d6f88a9a71ec0779b48ed6a9ed6796c192256c4908f67bdb77053a655e  exit 0
+checker/logs/kkeq.log           5419cb221863c4b9e09f343a764c5de6d233736d372869618bf1bc585f47cb5d  exit 0

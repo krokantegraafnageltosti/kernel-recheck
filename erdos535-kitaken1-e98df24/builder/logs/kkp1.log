@@ -1,0 +1,15 @@
+start 2026-12-06T21:26:32Z
+HEAD: 3344da59991ed94f9ba711217b29c1d760badfa6
+blobs in boom: 188623
+bestanden in werkmap onder lean/OAI: 188623
+--- ONTBREEKT (in boom, niet in werkmap) 0
+--- EXTRA (in werkmap, niet in boom) 0
+--- vergelijking per paar
+niet-ASCII namen in boom: 1
+   b'lean/OAI/Analysis/MatrixSigning/Arithmetic/Kappa\xe2\x82\x81.lean'
+--- sparse-checkout patronen
+lean/ComparatorChallenges
+lean/OAI
+lean/patches
+--- git status (kort, alleen lean/OAI)
+einde 2026-12-06T21:26:34Z

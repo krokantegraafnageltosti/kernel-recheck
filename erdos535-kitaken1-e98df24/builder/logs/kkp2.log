@@ -1,0 +1,148 @@
+
+=== [2026-12-06T21:28:00Z] 0 omgeving
+Linux 7.3.7-zabbly+ x86_64
+cpu.max=1400000 100000 memory.max=51539607552 memory.current=22135066624
+vooraf oom 0
+vooraf oom_kill 0
+vooraf oom_group_kill 0
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work
+vrij op /work: 306 GiB
+proxyvariabelen (alleen voor het ophalen doorgegeven): 5
+
+=== [2026-12-06T21:28:00Z] 1 Kappa₁ in src/math (afronding stap 1)
+naam bytes: 6c65616e2f4f41492f416e616c797369732f4d61747269785369676e696e672f41726974686d657469632f4b61707061e282812e6c65616e
+ls-tree (core.quotePath=true, standaard): "lean/OAI/Analysis/MatrixSigning/Arithmetic/Kappa\342\202\201.lean"
+ls-tree -z (ruw): 100644 blob 3fbec1983e698450e91c15b17e33548ff9b11579	lean/OAI/Analysis/MatrixSigning/Arithmetic/Kappa₁.lean
+hash-object werkbestand: 3fbec1983e698450e91c15b17e33548ff9b11579  (4051 bytes)
+
+=== [2026-12-06T21:28:00Z] 2 hashes hergebruik VOORAF
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden (toolchain, Mathlib d13f23b + pakketten): ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+(61 s)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612
+
+=== [2026-12-06T21:29:01Z] 3 ophalen https://github.com/KitaKen1/erdos535-equal-pairwise-gcds @ e98df24dbb6033eaf4ba4e90153ed12931607a04 (blobloos, ondiep, sparse)
+Cloning into 'repo'...
+HEAD main: e98df24dbb6033eaf4ba4e90153ed12931607a04
+boom: 38872dcc57515c5856aee022cd07cafb54b73444
+  in boom: lean/Erdos535.lean
+  in boom: lean/Erdos535/Counting.lean
+  in boom: lean/Erdos535/Encoding.lean
+  in boom: lean/Erdos535/Reduction.lean
+  in boom: lean/Erdos535/Statement.lean
+  in boom: lean/Erdos535/Strong.lean
+  in boom: lean/Erdos535/UpperBound.lean
+ophalen: 1 s
+uitgecheckte bestanden: 7
+lean/Erdos535.lean
+lean/Erdos535/Counting.lean
+lean/Erdos535/Encoding.lean
+lean/Erdos535/Reduction.lean
+lean/Erdos535/Statement.lean
+lean/Erdos535/Strong.lean
+lean/Erdos535/UpperBound.lean
+lean/Erdos535/Strong.lean  verwacht e2561d7fdc78562b10d25315f4efecd78fffe0fe  boom e2561d7fdc78562b10d25315f4efecd78fffe0fe  bestand e2561d7fdc78562b10d25315f4efecd78fffe0fe  6131 B  sha256 56178009c96b3c721f6f20c5b35b3e8691e1d0e6cf9e667007630d0cceb37646
+lean/Erdos535/UpperBound.lean  verwacht c4a4a58a5d8d6d7dbdf21f533139562ee758c646  boom c4a4a58a5d8d6d7dbdf21f533139562ee758c646  bestand c4a4a58a5d8d6d7dbdf21f533139562ee758c646  5501 B  sha256 6047956494353cede12613edbbeed85044a4fd59ac2b877d533b6a447ecddc3c
+lean/Erdos535/Encoding.lean  verwacht 571fb3f0a7ffac011488bae87407cce79f5af3c1  boom 571fb3f0a7ffac011488bae87407cce79f5af3c1  bestand 571fb3f0a7ffac011488bae87407cce79f5af3c1  3787 B  sha256 5fe2464e72d131197fe4c08b693eb07568ed10c91f29dc9dbebf6eb042e3ab2e
+lean/Erdos535/Reduction.lean  verwacht 2094797239a1b9601dd482f21b9fe427df05f1ce  boom 2094797239a1b9601dd482f21b9fe427df05f1ce  bestand 2094797239a1b9601dd482f21b9fe427df05f1ce  1895 B  sha256 8f85f01ff2f7e7e8a73c6b10e4806ae67fc520bc031af16f39da5ad27edfdd6a
+lean/Erdos535/Statement.lean  verwacht 19f6edb09eedb6d2ff83de88f80446f70d0a0f2b  boom 19f6edb09eedb6d2ff83de88f80446f70d0a0f2b  bestand 19f6edb09eedb6d2ff83de88f80446f70d0a0f2b  1330 B  sha256 996775892e61ed4231604f469abbfba5cc9794a57537e06849fd114aa7257158
+lean/Erdos535.lean  verwacht a6fdb6378b8b6b2d9d06c92db6e9f291a409e85b  boom a6fdb6378b8b6b2d9d06c92db6e9f291a409e85b  bestand a6fdb6378b8b6b2d9d06c92db6e9f291a409e85b  1856 B  sha256 b30f12a27e336739b05454c65349dbf074b4d9150531f75a6c5d88cae76525be
+lean/Erdos535/Counting.lean  verwacht 55e6279ed3c4cff8fb3ccd141ee70f2bacf6e544  boom 55e6279ed3c4cff8fb3ccd141ee70f2bacf6e544  bestand 55e6279ed3c4cff8fb3ccd141ee70f2bacf6e544  7386 B  sha256 e10cec26942d725e2bfdc4ba6f3f17d4ac2cb54a8dca890793cd42606165a2a5
+alle 7 blob-id's gelijk
+b30f12a27e336739b05454c65349dbf074b4d9150531f75a6c5d88cae76525be  ./Erdos535.lean
+e10cec26942d725e2bfdc4ba6f3f17d4ac2cb54a8dca890793cd42606165a2a5  ./Erdos535/Counting.lean
+5fe2464e72d131197fe4c08b693eb07568ed10c91f29dc9dbebf6eb042e3ab2e  ./Erdos535/Encoding.lean
+8f85f01ff2f7e7e8a73c6b10e4806ae67fc520bc031af16f39da5ad27edfdd6a  ./Erdos535/Reduction.lean
+996775892e61ed4231604f469abbfba5cc9794a57537e06849fd114aa7257158  ./Erdos535/Statement.lean
+56178009c96b3c721f6f20c5b35b3e8691e1d0e6cf9e667007630d0cceb37646  ./Erdos535/Strong.lean
+6047956494353cede12613edbbeed85044a4fd59ac2b877d533b6a447ecddc3c  ./Erdos535/UpperBound.lean
+scan (lezing): 0 treffers
+
+=== [2026-12-06T21:29:02Z] 4 compileren per module (lean -R src -o out), env -i, timeout 30m, LEAN_NUM_THREADS=8
+Erdos535/Statement: exit 0, 1.5 s, VmHWM 2632148 kB, max RSS-som 2633660 kB, errors 0, warnings 0, sorry 0
+    olean 91b2b57eee5fbfa5f2378b4e8a0e209c49f6c826de20bddeb79969085a7a3be7  19512 B
+Erdos535/Encoding: exit 0, 1.5 s, VmHWM 2703892 kB, max RSS-som 2705284 kB, errors 0, warnings 0, sorry 0
+    olean 4fa5e6c14a0bb391c309fb948765b352a3d08ff3de5f6fab609f9377bb04625f  195232 B
+Erdos535/Counting: exit 0, 1.5 s, VmHWM 2701312 kB, max RSS-som 2702704 kB, errors 0, warnings 0, sorry 0
+    olean 8ba3b747bca53bf71973771a2dbfb1b581c93c75ff16cebc255d00724cb02493  294160 B
+Erdos535/Strong: exit 0, 1.5 s, VmHWM 2707540 kB, max RSS-som 2708956 kB, errors 0, warnings 0, sorry 0
+    olean 7a0bf46dc8bac565fd4edf212a22362aa35479a83b98b237c423bfe3f857047c  326832 B
+Erdos535/UpperBound: exit 0, 3.7 s, VmHWM 2716624 kB, max RSS-som 2718136 kB, errors 0, warnings 0, sorry 0
+    olean 60e361a3d6a546cdf713edff5555f6a259a9746466b5b51d9691d3bfc81aec90  368904 B
+Erdos535/Reduction: exit 0, 1.5 s, VmHWM 2670864 kB, max RSS-som 2672332 kB, errors 0, warnings 0, sorry 0
+    olean 2f846fcc57accfe15b3bdda57559b1d9a63941bbcdb6fbec44deecbc36c1dcad  41544 B
+Erdos535: exit 0, 6.7 s, VmHWM 11921180 kB, max RSS-som 11922580 kB, errors 0, warnings 0, sorry 0
+    olean 013cac9d3a5c2c4ccccbf469b72c647e30f3c5f0d31e9f8590adce640d3fc973  20384 B
+module	exit	wand_s	VmHWM_kB	max_RssSom_kB	cg_current_max	errors	warnings	sorry
+Erdos535/Statement	0	1.5	2632148	2633660	22376898560	0	0	0
+Erdos535/Encoding	0	1.5	2703892	2705284	22429937664	0	0	0
+Erdos535/Counting	0	1.5	2701312	2702704	22429827072	0	0	0
+Erdos535/Strong	0	1.5	2707540	2708956	22436515840	0	0	0
+Erdos535/UpperBound	0	3.7	2716624	2718136	22439137280	0	0	0
+Erdos535/Reduction	0	1.5	2670864	2672332	22408458240	0	0	0
+Erdos535	0	6.7	11921180	11922580	23139119104	0	0	0
+
+=== [2026-12-06T21:29:20Z] 5 #print axioms (eigen module KkAxioms, LEAN_PATH met OAI)
+KkAxioms.lean sha256 f057cfd6899379928a3fb6ad5a656996fcdca3148a85dea44943ef4cf1612899
+KkAxioms: exit 0 (6 s)
+Erdos535.erdos_535 : ∀ (r : ℕ),
+  GE.ge.{0} r 3 →
+    ∃ c,
+      GT.gt.{0} c 0 ∧
+        ∀ᶠ (N : ℕ) in Filter.atTop.{0},
+          LE.le.{0} (↑(Erdos535.f r N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+Erdos535.erdos_535.variants.first_open_case : ∃ c,
+  GT.gt.{0} c 0 ∧
+    ∀ᶠ (N : ℕ) in Filter.atTop.{0},
+      LE.le.{0} (↑(Erdos535.f 3 N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+@Erdos535.erdos_535.variants.sunflower_strong : ∀ {r : ℕ},
+  LE.le.{0} 3 r →
+    ∃ c_r,
+      GT.gt.{0} c_r 0 ∧
+        ∀ (k : ℕ) (A : Finset.{0} ℕ),
+          Erdos535.AllBigOmega k A →
+            Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+              LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k)
+'Erdos535.erdos_535' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos535.erdos_535.variants.first_open_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos535.erdos_535.variants.sunflower_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+stellingen met precies [propext, Classical.choice, Quot.sound]: 3 van 3; anders: 0
+
+=== [2026-12-06T21:29:26Z] 6 hashes NA
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden (toolchain, Mathlib d13f23b + pakketten): ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+invoer src: ongewijzigd
+013cac9d3a5c2c4ccccbf469b72c647e30f3c5f0d31e9f8590adce640d3fc973  ./Erdos535.olean
+8ba3b747bca53bf71973771a2dbfb1b581c93c75ff16cebc255d00724cb02493  ./Erdos535/Counting.olean
+4fa5e6c14a0bb391c309fb948765b352a3d08ff3de5f6fab609f9377bb04625f  ./Erdos535/Encoding.olean
+2f846fcc57accfe15b3bdda57559b1d9a63941bbcdb6fbec44deecbc36c1dcad  ./Erdos535/Reduction.olean
+91b2b57eee5fbfa5f2378b4e8a0e209c49f6c826de20bddeb79969085a7a3be7  ./Erdos535/Statement.olean
+7a0bf46dc8bac565fd4edf212a22362aa35479a83b98b237c423bfe3f857047c  ./Erdos535/Strong.olean
+60e361a3d6a546cdf713edff5555f6a259a9746466b5b51d9691d3bfc81aec90  ./Erdos535/UpperBound.olean
+restprocessen lean: geen
+1.6M	/work/kk535-e98df24
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work
+
+=== [2026-12-06T21:30:25Z] samenvatting: compileren rc=0 axioma's rc=0
+PROEFSTAP GESLAAGD
+
+=== [2026-12-06T21:30:25Z] einde (exit 0)
+memory.peak=23139737600 memory.max=51539607552
+oom 0
+oom_kill 0
+oom_group_kill 0

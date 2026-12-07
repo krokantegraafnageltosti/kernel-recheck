@@ -1,0 +1,255 @@
+Script sha256: 4ff9b25c2f6db9cf6aa24f4186d919fc001b4f1c3767842c5954b8477ff23a8c  /buildq/files/kkh/kkC.sh
+/buildq/files/kkh/kkC.sh: OK
+
+=== [2026-12-07T02:46:30Z] 0a wachten op verzoek B (kkB2)
+kkB.exit gevonden na 0 s: exit 0
+
+=== [2026-12-07T02:47:00Z] 0b omgeving
+Linux 7.3.7-zabbly+ x86_64
+cpu.max=1400000 100000
+memory.max=51539607552 memory.peak=39984189440 memory.current=19647651840 oom_kill=0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work
+/dev/nvme0n1p1  916G  682G  188G  79% /buildq
+bron van /work: /dev/nvme1n1
+vrij op /work: 306 GiB (minimum 60)
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-07T02:47:00Z] 1 hashes vooraf
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  /buildq/files/kkh/kk-pins.sha256
+KitaKen1: 7 bronnen en 7 .olean's ongewijzigd
+ok: c422bcfd5bba37eefaf23c281d47a2660aa1da7689803b83837e215e929500e5  /work/kk535-e98df24/hoofd-a2/logs/eigen-na3.sha256
+eigen bestanden uit A: ongewijzigd
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /buildq/out/kchk/nanoda_bin-7aa17cf
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+(56 s)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+--help: nanoda_bin 0.4.33
+ok: 01ac35164e22f32e39236d0b773b92708ceb887aadfea653de8fa1d41bdd71ee  /buildq/files/z0/z0.sha256
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kk535-e98df24/hoofd-c/nanoda_bin
+
+=== [2026-12-07T02:47:56Z] 2 rooktest (indeling als Z0/n535)
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         3 ms  VmHWM      0 MB  ok
+    reden: succesregel, N=1
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+    reden: typechecker: src/tc.rs:1006:71:
+    --- stdout (0 regels, 0 B)
+    --- stderr (4 regels, 173 B)
+    | 
+    | thread 'thread_0' (486800) panicked at src/tc.rs:1006:71:
+    | assertion failed: self.def_eq(u, v)
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B)
+    --- stderr (3 regels, 92 B)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+    reden: nanoda weigert (exit 2): Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+    --- stdout (0 regels, 0 B)
+    --- stderr (1 regels, 99 B)
+    | Declined: Name back-reference mismatch, expected In(1), found In(2). Back-refs must be continuous.
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+    reden: exit 101 zonder herkende typecheckermelding (thread 'main' (486868) panicked at src/parser.rs:869:17:)
+    --- stdout (0 regels, 0 B)
+    --- stderr (4 regels, 202 B)
+    | 
+    | thread 'main' (486868) panicked at src/parser.rs:869:17:
+    | assertion failed: self.declars.insert(name, definition).is_none()
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+/buildq/files/kkh/kkC.sh: line 79: 486891 Killed                  "$@" > "$out" 2> "$err"
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD         1106 ms  VmHWM      2 MB  ok
+    reden: tijdslimiet bereikt
+    --- stdout (0 regels, 0 B)
+    --- stderr (0 regels, 0 B)
+/buildq/files/kkh/kkC.sh: line 79: 487031 Killed                  "$@" > "$out" 2> "$err"
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+    reden: signaal 9
+    --- stdout (0 regels, 0 B)
+    --- stderr (0 regels, 0 B)
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                 3 ms  VmHWM      0 MB  info
+    reden: succesregel, N=1
+    --- stdout (3 regels, 67 B)
+    | axiom «Quot.sound» : Prop
+    | 
+    | Checked 1 declarations with no errors
+    --- stderr (0 regels, 0 B)
+    expscan op spoof94: exit 3, zoals verwacht
+
+=== [2026-12-07T02:47:57Z] 2b negatieve controles
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+    reden: typechecker: src/tc.rs:535:21:
+    --- stdout (0 regels, 0 B)
+    --- stderr (4 regels, 152 B)
+    | 
+    | thread 'thread_0' (487083) panicked at src/tc.rs:535:21:
+    | infer_proj prop
+    | note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+export-neg               exit 0        3982 ms  VmHWM   6792 MB  RssAnon-max    487 MB  cgroup.current-max  19463 MB
+neg.ndjson: 24841524 B, sha256 b707c68644533749b89cace5a9952291f34608cd62f85397bba081d6801062f5
+    NANODA_VERWACHT 6679
+    axioma ('Classical', 'choice'): toegestaan
+    axioma ('Quot', 'sound'): toegestaan
+    axioma ('propext',): toegestaan
+    axioma ('sorryAx',): NIET TOEGESTAAN
+    UITSLAG: niet-toegestane axioma's ["('sorryAx',)"]
+    expscan op neg: exit 3 (vreemd axioma), zoals verwacht
+neg-kk535-sorry        exit 1   AFGEWEZEN    verwacht AFGEWEZEN          210 ms  VmHWM     15 MB  ok
+    reden: niet-toegestaan axioma: Error: export file declares unpermitted axiom "sorryAx"
+    --- stdout (0 regels, 0 B)
+    --- stderr (3 regels, 92 B)
+    | Error: export file declares unpermitted axiom "sorryAx"
+    | 
+    | run with `-h` or `--help` for help
+    neg: afgewezen wegens sorryAx
+
+=== [2026-12-07T02:48:02Z] 3 export van de gerichte afsluiting: KoppelKK535.strong, .main, .first
+memory.max=51539607552 memory.peak=39984189440 memory.current=19686944768 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work
+export-kk                exit 0      742317 ms  VmHWM  19096 MB  RssAnon-max   5623 MB  cgroup.current-max  28728 MB
+memory.max=51539607552 memory.peak=39984189440 memory.current=23765999616 oom_kill=0
+grootte 3968926936 B; regels 72721787
+sha256 48c34c0f6ffdc2cc7be767446c450d26dce0a3c949c49e29747f700f22543c6f (12 s)
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"5045d0056413266e57c625dcd7c365b10e377c52","version":"4.34.1"}}}
+
+=== [2026-12-07T03:00:37Z] 4 expscan vóór nanoda
+expscan-kk               exit 0       28116 ms  VmHWM    351 MB  RssAnon-max    345 MB  cgroup.current-max  23011 MB
+bestand: /work/kk535-e98df24/hoofd-c/exp/kk535.ndjson
+regels: 72721787; namen: 1155880; const-expressies: 387679
+meta: {"exporter": {"name": "lean4export", "version": "3.1.0"}, "format": {"version": "3.1.0"}, "lean": {"githash": "5045d0056413266e57c625dcd7c365b10e377c52", "version": "4.34.1"}}
+records: axiom=3, def=38339, thm=130771, opaque=56, quot=4, inductive=2717
+inductive-records bevatten: types=2717, ctors=3970, recs=2719
+NANODA_VERWACHT 178579
+unieke declaratienamen: 178579; dubbel: 0 []
+axioma ('Classical', 'choice'): toegestaan
+axioma ('Quot', 'sound'): toegestaan
+axioma ('propext',): toegestaan
+declaraties met een punt binnen een naamcomponent (#94-constructie): 0, waarvan axioma's: 0
+vereist KoppelKK535.strong: thm
+vereist KoppelKK535.main: thm
+vereist KoppelKK535.first: thm
+vereist Lts535K.StatementStrong: def
+vereist Lts535K.Statement: def
+vereist Lts535K.StatementFirst: def
+vereist Lts535K.AllBigOmega: def
+vereist Lts535K.NoConstantPairwiseGcdCoprimeSubsets: def
+vereist Lts535K.f: def
+vereist Erdos535.erdos_535.variants.sunflower_strong: thm
+vereist Erdos535.erdos_535: thm
+vereist Erdos535.erdos_535.variants.first_open_case: thm
+vereist OAI.Combinatorics.Sunflower.erdosRadoSunflower: thm
+link KoppelKK535.strong : Lts535K.StatementStrong := Erdos535.erdos_535.variants.sunflower_strong  -> ok (verwacht Lts535K.StatementStrong := Erdos535.erdos_535.variants.sunflower_strong)
+link KoppelKK535.main : Lts535K.Statement := Erdos535.erdos_535  -> ok (verwacht Lts535K.Statement := Erdos535.erdos_535)
+link KoppelKK535.first : Lts535K.StatementFirst := Erdos535.erdos_535.variants.first_open_case  -> ok (verwacht Lts535K.StatementFirst := Erdos535.erdos_535.variants.first_open_case)
+namespace KoppelKK535: 3 declaraties (verwacht 3): ['KoppelKK535.first', 'KoppelKK535.main', 'KoppelKK535.strong']
+UITSLAG: in orde
+verwachte telling voor nanoda: 178579
+
+=== [2026-12-07T03:01:05Z] 5 hashcontrole vlak vóór nanoda
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kk535-e98df24/hoofd-c/nanoda_bin
+ok: 48c34c0f6ffdc2cc7be767446c450d26dce0a3c949c49e29747f700f22543c6f  /work/kk535-e98df24/hoofd-c/exp/kk535.ndjson
+
+=== [2026-12-07T03:01:17Z] 5b nanoda op de gerichte export, 8 threads, limiet 7200 s
+{ "export_file_path": "/work/kk535-e98df24/hoofd-c/exp/kk535.ndjson", "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "unpermitted_axiom_hard_error": true, "nat_extension": true, "string_extension": true,
+  "num_threads": 8, "stack_size_bytes": 1073741824, "print_success_message": true,
+  "pp_to_stdout": true, "print_axioms": true }
+memory.max=51539607552 memory.peak=39984189440 memory.current=23765475328 oom_kill=0
+nanoda pid 564834, start 2026-12-07T03:01:17Z
+[voortgang +    10s] gelezen 939167345/3968926936 B (23%) | threads 1 | workers(id:toestand/cpu-s) geen | RssAnon 974 MB VmHWM 1045 MB | cgroup 23642 MB oom_kill 0
+[voortgang +    20s] gelezen 1784704625/3968926936 B (44%) | threads 1 | workers(id:toestand/cpu-s) geen | RssAnon 1858 MB VmHWM 2057 MB | cgroup 24528 MB oom_kill 0
+[voortgang +    30s] gelezen 2736164465/3968926936 B (68%) | threads 1 | workers(id:toestand/cpu-s) geen | RssAnon 2541 MB VmHWM 2543 MB | cgroup 25212 MB oom_kill 0
+[voortgang +    40s] gelezen 3451498097/3968926936 B (86%) | threads 1 | workers(id:toestand/cpu-s) geen | RssAnon 3618 MB VmHWM 4067 MB | cgroup 26292 MB oom_kill 0
+[voortgang +    50s] gelezen 3968938825/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/4 1:R/4 2:R/4 3:R/4 4:R/4 5:R/4 6:R/4 7:R/4 | RssAnon 4138 MB VmHWM 4140 MB | cgroup 26812 MB oom_kill 0
+[voortgang +   110s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/64 1:R/64 2:R/64 3:R/64 4:R/64 5:R/64 6:R/64 7:R/64 | RssAnon 5392 MB VmHWM 9235 MB | cgroup 28073 MB oom_kill 0
+[voortgang +   170s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/124 1:R/124 2:R/124 3:R/124 4:R/124 5:R/124 6:R/124 7:R/124 | RssAnon 4596 MB VmHWM 9235 MB | cgroup 27274 MB oom_kill 0
+[voortgang +   230s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/184 1:R/184 2:R/184 3:R/184 4:R/184 5:R/184 6:R/184 7:R/184 | RssAnon 5610 MB VmHWM 9235 MB | cgroup 28289 MB oom_kill 0
+[voortgang +   290s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/245 1:R/245 2:R/245 3:R/245 4:R/244 5:R/245 6:R/244 7:R/245 | RssAnon 5792 MB VmHWM 9235 MB | cgroup 28482 MB oom_kill 0
+[voortgang +   351s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/305 1:R/305 2:R/305 3:R/305 4:R/305 5:R/305 6:R/305 7:R/305 | RssAnon 5596 MB VmHWM 9235 MB | cgroup 28278 MB oom_kill 0
+[voortgang +   411s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/365 1:R/365 2:R/365 3:R/365 4:R/365 5:R/365 6:R/365 7:R/365 | RssAnon 5466 MB VmHWM 9235 MB | cgroup 28144 MB oom_kill 0
+[voortgang +   471s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/425 1:R/425 2:R/425 3:R/425 4:R/425 5:R/425 6:R/425 7:R/425 | RssAnon 5169 MB VmHWM 9235 MB | cgroup 27847 MB oom_kill 0
+[voortgang +   531s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/485 1:R/485 2:R/485 3:R/485 4:R/485 5:R/485 6:R/485 7:R/485 | RssAnon 6054 MB VmHWM 9235 MB | cgroup 28734 MB oom_kill 0
+[voortgang +   591s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/545 1:R/545 2:R/545 3:R/545 4:R/545 5:R/545 6:R/545 7:R/545 | RssAnon 6169 MB VmHWM 9235 MB | cgroup 28866 MB oom_kill 0
+[voortgang +   651s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/605 1:R/605 2:R/605 3:R/605 4:R/605 5:R/605 6:R/605 7:R/605 | RssAnon 6348 MB VmHWM 9235 MB | cgroup 29030 MB oom_kill 0
+[voortgang +   711s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/665 1:R/665 2:R/665 3:R/665 4:R/665 5:R/665 6:R/665 7:R/665 | RssAnon 5694 MB VmHWM 9235 MB | cgroup 28372 MB oom_kill 0
+[voortgang +   772s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/726 1:R/726 2:R/726 3:R/726 4:R/726 5:R/726 6:R/726 7:R/726 | RssAnon 5474 MB VmHWM 9235 MB | cgroup 28153 MB oom_kill 0
+[voortgang +   832s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/786 1:R/786 2:R/786 3:R/786 4:R/786 5:R/786 6:R/786 7:R/786 | RssAnon 6170 MB VmHWM 9235 MB | cgroup 28847 MB oom_kill 0
+[voortgang +   892s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/846 1:R/846 2:R/846 3:R/846 4:R/846 5:R/846 6:R/846 7:R/846 | RssAnon 5389 MB VmHWM 9235 MB | cgroup 28068 MB oom_kill 0
+[voortgang +   952s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/906 1:R/906 2:R/906 3:R/906 4:R/906 5:R/906 6:R/906 7:R/906 | RssAnon 6735 MB VmHWM 9235 MB | cgroup 29416 MB oom_kill 0
+[voortgang +  1012s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/966 1:R/966 2:R/966 3:R/966 4:R/966 5:R/966 6:R/966 7:R/966 | RssAnon 8017 MB VmHWM 9235 MB | cgroup 30701 MB oom_kill 0
+[voortgang +  1072s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/1026 1:R/1026 2:R/1026 3:R/1026 4:R/1026 5:R/1026 6:R/1026 7:R/1026 | RssAnon 7582 MB VmHWM 9235 MB | cgroup 30266 MB oom_kill 0
+[voortgang +  1133s] gelezen 3968938826/3968926936 B (100%) | threads 9 | workers(id:toestand/cpu-s) 0:R/1087 1:R/1087 2:R/1087 3:R/1087 4:R/1086 5:R/1087 6:R/1087 7:R/1087 | RssAnon 9262 MB VmHWM 9264 MB | cgroup 31946 MB oom_kill 0
+[voortgang +  1193s] gelezen 3968938826/3968926936 B (100%) | threads 2 | workers(id:toestand/cpu-s) 2:R/1147 | RssAnon 6554 MB VmHWM 9364 MB | cgroup 29232 MB oom_kill 0
+[voortgang +  1253s] gelezen 3968938826/3968926936 B (100%) | threads 2 | workers(id:toestand/cpu-s) 2:R/1207 | RssAnon 6905 MB VmHWM 9364 MB | cgroup 29586 MB oom_kill 0
+[voortgang +  1313s] gelezen 3968938826/3968926936 B (100%) | threads 2 | workers(id:toestand/cpu-s) 2:R/1267 | RssAnon 7177 MB VmHWM 9364 MB | cgroup 29857 MB oom_kill 0
+[voortgang +  1373s] gelezen 3968938826/3968926936 B (100%) | threads 2 | workers(id:toestand/cpu-s) 2:R/1327 | RssAnon 8034 MB VmHWM 9364 MB | cgroup 30716 MB oom_kill 0
+
+=== [2026-12-07T03:24:14Z] 5c nanoda klaar
+nanoda exit 0, wandklok 1377468 ms (23.0 min)
+nanoda: VmHWM-piek 9364 MB, RssAnon-piek 9351 MB
+cgroup: memory.current-max tijdens nanoda 32034 MB; memory.peak vóór 39984189440, na 39984189440
+oom_kill vóór 0, na 0
+
+=== [2026-12-07T03:24:14Z] UITSLAG nanoda: GEACCEPTEERD
+reden: succesregel, N=178579
+    --- stdout (7 regels, 270 B)
+    | axiom propext {a b : Prop} : Iff a b → Eq a b
+    | 
+    | axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+    | 
+    | axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+    | 
+    | Checked 178579 declarations with no errors
+    --- stderr (0 regels, 0 B)
+sha256 stdout 4ead440f9ecb5d0099f6cbf1d1158fb3f65d24c3ad3de9cd69fff6fa8bbba00f, stderr e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+=== [2026-12-07T03:24:14Z] 6 hashes na afloop
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  /buildq/files/kkh/kk-pins.sha256
+KitaKen1: 7 bronnen en 7 .olean's ongewijzigd
+ok: c422bcfd5bba37eefaf23c281d47a2660aa1da7689803b83837e215e929500e5  /work/kk535-e98df24/hoofd-a2/logs/eigen-na3.sha256
+eigen bestanden uit A: ongewijzigd
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /buildq/out/kchk/nanoda_bin-7aa17cf
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+(56 s)
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kk535-e98df24/hoofd-c/nanoda_bin
+ok: 48c34c0f6ffdc2cc7be767446c450d26dce0a3c949c49e29747f700f22543c6f  /work/kk535-e98df24/hoofd-c/exp/kk535.ndjson
+restprocessen: geen
+
+=== [2026-12-07T03:25:22Z] samenvatting
+smoke-accept           exit 0   GEACCEPTEERD verwacht GEACCEPTEERD         3 ms  VmHWM      0 MB  ok
+smoke-reject-type      exit 101 AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+smoke-unpermitted      exit 1   AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+smoke-decline          exit 2   GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+smoke-dup-panic        exit 101 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+smoke-timeout          exit 124 GEWEIGERD    verwacht GEWEIGERD         1106 ms  VmHWM      2 MB  ok
+smoke-signal           exit 137 GEWEIGERD    verwacht GEWEIGERD            3 ms  VmHWM      0 MB  ok
+info-spoof94           exit 0   GEACCEPTEERD verwacht INFO                 3 ms  VmHWM      0 MB  info
+neg-projfromprop       exit 101 AFGEWEZEN    verwacht AFGEWEZEN            3 ms  VmHWM      0 MB  ok
+neg-kk535-sorry        exit 1   AFGEWEZEN    verwacht AFGEWEZEN          210 ms  VmHWM     15 MB  ok
+export-kk                exit 0      742317 ms  VmHWM  19096 MB  RssAnon-max   5623 MB  cgroup.current-max  28728 MB
+expscan-kk               exit 0       28116 ms  VmHWM    351 MB  RssAnon-max    345 MB  cgroup.current-max  23011 MB
+export: 3968926936 B, sha256 48c34c0f6ffdc2cc7be767446c450d26dce0a3c949c49e29747f700f22543c6f, 178579 declaraties; nanoda: GEACCEPTEERD
+VERZOEK C KLAAR: GEACCEPTEERD
+
+=== [2026-12-07T03:25:22Z] einde (exit 0)
+memory.max=51539607552 memory.peak=39984189440 memory.current=23766511616 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  302G  83% /work
+3.8G	/work/kk535-e98df24/hoofd-c

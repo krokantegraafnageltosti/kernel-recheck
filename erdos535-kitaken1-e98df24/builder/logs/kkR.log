@@ -1,0 +1,28 @@
+=== [2026-12-07T07:12:18Z] inhoud hoofd-c vooraf (bestanden > 1 MB)
+1378448	/work/kk535-e98df24/hoofd-c/nanoda_bin
+24841524	/work/kk535-e98df24/hoofd-c/exp/neg.ndjson
+3968926936	/work/kk535-e98df24/hoofd-c/exp/kk535.ndjson
+aantal bestanden: 64
+=== df vooraf
+Filesystem         1B-blocks          Used    Available Use% Mounted on
+/dev/nvme1n1   1967847137280 1544087650304 323722764288  83% /work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.8T  1.5T  302G  83% /work
+=== hashcontrole
+ok: 48c34c0f6ffdc2cc7be767446c450d26dce0a3c949c49e29747f700f22543c6f  /work/kk535-e98df24/hoofd-c/exp/kk535.ndjson (3968926936 B)
+ok: b707c68644533749b89cace5a9952291f34608cd62f85397bba081d6801062f5  /work/kk535-e98df24/hoofd-c/exp/neg.ndjson (24841524 B)
+=== verwijderen
+removed '/work/kk535-e98df24/hoofd-c/exp/kk535.ndjson'
+removed '/work/kk535-e98df24/hoofd-c/exp/neg.ndjson'
+=== df na afloop
+Filesystem         1B-blocks          Used    Available Use% Mounted on
+/dev/nvme1n1   1967847137280 1540093874176 327716540416  83% /work
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work
+=== inhoud exp/ en aantal bestanden na afloop
+total 8
+drwxr-xr-x 2 node node 4096 Dec  7 07:12 .
+drwxr-xr-x 8 node node 4096 Dec  7 02:47 ..
+aantal bestanden: 62
+1.6M	/work/kk535-e98df24/hoofd-c
+VERZOEK R KLAAR: OPGERUIMD

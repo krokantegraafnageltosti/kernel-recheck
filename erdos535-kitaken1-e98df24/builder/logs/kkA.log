@@ -1,0 +1,63 @@
+Script sha256: be059b942495084ca2f0cff2a61036cbc87a656a79fa1081beabed6e4ec1d10b  /buildq/files/kkh/kkA.sh
+/buildq/files/kkh/kkA.sh: OK
+
+=== [2026-12-06T21:40:55Z] 0 omgeving
+Linux 7.3.7-zabbly+ x86_64
+cpu.max=1400000 100000
+memory.max=51539607552 memory.peak=23139737600 memory.current=22150770688 oom_kill=0
+vooraf oom 0
+vooraf oom_kill 0
+vooraf oom_group_kill 0
+  Filesystem      Size  Used Avail Use% Mounted on
+  /dev/nvme1n1    1.8T  1.5T  306G  83% /work
+  /dev/nvme0n1p1  916G  338G  532G  39% /buildq
+bron van /work: /dev/nvme1n1
+vrij op /work: 306 GiB (minimum 60)
+proxyvariabelen in de bouwer (niet doorgegeven): 5
+
+=== [2026-12-06T21:40:55Z] 1 hashcontrole vooraf
+ok: c74fa120c0bd866d924d699153ba363e561a4d41c2ac162a9b5e1b4d8476a08f  /buildq/files/kkh/kkA.sha256
+6c13d70fc60dda618a716bec2ae7cd6e84fce6c56fa62f9ec99e07af4a539139  Lts535K.lean
+ace612478085ee3a3609574aaebcc35ad9a92561ecc9fcd0f3016437bd0edec6  KoppelKK535.lean
+cfe6af8048a63559ba3d8dc5a3a04a59186ca6bca2c9824482177c45768dcb9d  NegKK535.lean
+1d09a77451ddbd55792d00be7ab68164c4e3f12716c0282dabadd1d1600eb7c3  ModCount.lean
+837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  kk-pins.sha256
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden (toolchain, Mathlib d13f23b + pakketten): ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  /buildq/files/kkh/kk-pins.sha256
+KitaKen1: 7 bronnen en 7 .olean's uit de proefstap ongewijzigd
+(56 s)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (HEAD-bestand gelezen)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kk535-e98df24/hoofd/ka/KernelAudit.lean
+ace612478085ee3a3609574aaebcc35ad9a92561ecc9fcd0f3016437bd0edec6  KoppelKK535.lean
+6c13d70fc60dda618a716bec2ae7cd6e84fce6c56fa62f9ec99e07af4a539139  Lts535K.lean
+1d09a77451ddbd55792d00be7ab68164c4e3f12716c0282dabadd1d1600eb7c3  ModCount.lean
+cfe6af8048a63559ba3d8dc5a3a04a59186ca6bca2c9824482177c45768dcb9d  NegKK535.lean
+
+=== [2026-12-06T21:41:51Z] 2 Lts535K compileren (LEAN_PATH alleen vertrouwde Mathlib d13f23b)
+lean-Lts535K               exit 0        3408 ms  VmHWM   7067 MB  RssAnon-max    442 MB  cgroup.current-max  21771 MB
+    errors 0, warnings 2, sorry 0
+    | /work/kk535-e98df24/hoofd/src/Lts535K.lean:54:41: warning: Variable name `hr` is not explicitly referenced.
+    | Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+    |   [apply] _hr
+    | Note: This linter can be disabled with `set_option linter.unusedVariables false`
+    olean 64a460e7dc64beea2314e72f8af8b0bea70653ceade06686893d68314c22ca39  29984 B
+
+=== [2026-12-06T21:41:54Z] 2b NegKK535 compileren (alleen Mathlib + Lts535K; verwacht: 1 sorry-waarschuwing)
+lean-NegKK535              exit 0        3534 ms  VmHWM   7075 MB  RssAnon-max    438 MB  cgroup.current-max  21766 MB
+    errors 0, warnings 1, sorry 0
+    | /work/kk535-e98df24/hoofd/src/NegKK535.lean:5:8: warning: declaration uses `sorry`
+    olean 70be99bb018b64e30ed37c1628806abc73fbb513fcdb8c9d220b0c77eb677f2c  12936 B
+STOP: NegKK535 niet zoals verwacht
+
+=== [2026-12-06T21:41:58Z] einde (exit 41)
+memory.max=51539607552 memory.peak=23139737600 memory.current=22154682368 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work

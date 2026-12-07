@@ -1,0 +1,39 @@
+/checkq/files/kkeq/EqKK535.lean:55:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/checkq/files/kkeq/EqKK535.lean:64:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+levelParams Erdos535.erdos_535: []
+levelParams Erdos535.erdos_535.variants.first_open_case: []
+levelParams Erdos535.erdos_535.variants.sunflower_strong: []
+levelParams Lts535K.Statement: []
+levelParams Lts535K.StatementFirst: []
+levelParams Lts535K.StatementStrong: []
+levelParams eq_strong: []
+levelParams eq_main: []
+levelParams eq_first: []
+@Erdos535.erdos_535.variants.sunflower_strong : ∀ {r : ℕ},
+  LE.le.{0} 3 r →
+    ∃ c_r,
+      GT.gt.{0} c_r 0 ∧
+        ∀ (k : ℕ) (A : Finset.{0} ℕ),
+          Erdos535.AllBigOmega k A →
+            Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+              LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k)
+Erdos535.erdos_535 : ∀ (r : ℕ),
+  GE.ge.{0} r 3 →
+    ∃ c,
+      GT.gt.{0} c 0 ∧
+        ∀ᶠ (N : ℕ) in atTop.{0},
+          LE.le.{0} (↑(Erdos535.f r N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+Erdos535.erdos_535.variants.first_open_case : ∃ c,
+  GT.gt.{0} c 0 ∧
+    ∀ᶠ (N : ℕ) in atTop.{0},
+      LE.le.{0} (↑(Erdos535.f 3 N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+'eq_strong' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'eq_main' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'eq_first' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

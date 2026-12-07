@@ -1,0 +1,215 @@
+=== omgeving 2026-12-06T22:05:26Z
+memory.max=42949672960
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.8T  1.5T  306G  83% /scratch
+/dev/nvme0n1p1  916G  359G  511G  42% /work
+lean-toolchain: leanprover/lean4:v4.33.1
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+formal-conjectures HEAD-bestand: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+manifest mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+manifest plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+manifest LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+manifest importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+manifest proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+manifest aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+manifest Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+manifest batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+manifest Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+mathlib .git/HEAD: 0df444a360eaa60ab8c11dca51a86af692955474
+FormalConjectures/ErdosProblems/535.lean: OK
+--- invoer
+EqKK535.lean: OK
+LosPow.lean: OK
+LosNoPos.lean: OK
+LosNoCoprime.lean: OK
+NegEqPow.lean: OK
+NegEqNoPos.lean: OK
+NegEqNoCoprime.lean: OK
+=== 1 echt bestand bouwen: lake build FormalConjectures.ErdosProblems.«535»
+Build completed successfully (8987 jobs).
+
+real	0m2.909s
+user	0m4.965s
+sys	0m4.215s
+lake build exit 0
+=== LosPow
+LosPow: exit 0, 4545 ms
+/checkq/files/kkeq/LosPow.lean:54:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+=== LosNoPos
+LosNoPos: exit 0, 3978 ms
+/checkq/files/kkeq/LosNoPos.lean:54:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+=== LosNoCoprime
+LosNoCoprime: exit 0, 3973 ms
+/checkq/files/kkeq/LosNoCoprime.lean:54:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+=== EqKK535
+EqKK535: exit 0, 5737 ms
+/checkq/files/kkeq/EqKK535.lean:55:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/checkq/files/kkeq/EqKK535.lean:64:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+levelParams Erdos535.erdos_535: []
+levelParams Erdos535.erdos_535.variants.first_open_case: []
+levelParams Erdos535.erdos_535.variants.sunflower_strong: []
+levelParams Lts535K.Statement: []
+levelParams Lts535K.StatementFirst: []
+levelParams Lts535K.StatementStrong: []
+levelParams eq_strong: []
+levelParams eq_main: []
+levelParams eq_first: []
+@Erdos535.erdos_535.variants.sunflower_strong : ∀ {r : ℕ},
+  LE.le.{0} 3 r →
+    ∃ c_r,
+      GT.gt.{0} c_r 0 ∧
+        ∀ (k : ℕ) (A : Finset.{0} ℕ),
+          Erdos535.AllBigOmega k A →
+            Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+              LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k)
+Erdos535.erdos_535 : ∀ (r : ℕ),
+  GE.ge.{0} r 3 →
+    ∃ c,
+      GT.gt.{0} c 0 ∧
+        ∀ᶠ (N : ℕ) in atTop.{0},
+          LE.le.{0} (↑(Erdos535.f r N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+Erdos535.erdos_535.variants.first_open_case : ∃ c,
+  GT.gt.{0} c 0 ∧
+    ∀ᶠ (N : ℕ) in atTop.{0},
+      LE.le.{0} (↑(Erdos535.f 3 N)) (HPow.hPow.{0, 0, 0} (↑N) (HDiv.hDiv.{0, 0, 0} c (Real.log (Real.log ↑N))))
+'eq_strong' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'eq_main' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'eq_first' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+=== NegEqPow
+NegEqPow: exit 1, 4298 ms
+/checkq/files/kkeq/NegEqPow.lean:55:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/checkq/files/kkeq/NegEqPow.lean:64:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/checkq/files/kkeq/NegEqPow.lean:67:0: error: Not a definitional equality: the left-hand side
+  ∀ {r : ℕ},
+    LE.le.{0} 3 r →
+      ∃ c_r,
+        GT.gt.{0} c_r 0 ∧
+          ∀ (k : ℕ) (A : Finset.{0} ℕ),
+            Erdos535.AllBigOmega k A →
+              Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+                LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k)
+is not definitionally equal to the right-hand side
+  Lts535K.StatementStrong
+/checkq/files/kkeq/NegEqPow.lean:68:90: error: Type mismatch
+  rfl.{?u.3}
+has type
+  Eq.{?u.3} ?m.3 ?m.3
+but is expected to have type
+  Eq.{1}
+    (∀ {r : ℕ},
+      LE.le.{0} 3 r →
+        ∃ c_r,
+          GT.gt.{0} c_r 0 ∧
+            ∀ (k : ℕ) (A : Finset.{0} ℕ),
+              Erdos535.AllBigOmega k A →
+                Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+                  LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k))
+    Lts535K.StatementStrong
+'eq_strong' depends on axioms: [propext, sorryAx.{u}, Classical.choice.{u}, Quot.sound.{u}]
+=== NegEqNoPos
+NegEqNoPos: exit 1, 4301 ms
+/checkq/files/kkeq/NegEqNoPos.lean:55:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/checkq/files/kkeq/NegEqNoPos.lean:64:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/checkq/files/kkeq/NegEqNoPos.lean:67:0: error: Not a definitional equality: the left-hand side
+  ∀ {r : ℕ},
+    LE.le.{0} 3 r →
+      ∃ c_r,
+        GT.gt.{0} c_r 0 ∧
+          ∀ (k : ℕ) (A : Finset.{0} ℕ),
+            Erdos535.AllBigOmega k A →
+              Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+                LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k)
+is not definitionally equal to the right-hand side
+  Lts535K.StatementStrong
+/checkq/files/kkeq/NegEqNoPos.lean:68:90: error: Type mismatch
+  rfl.{?u.3}
+has type
+  Eq.{?u.3} ?m.3 ?m.3
+but is expected to have type
+  Eq.{1}
+    (∀ {r : ℕ},
+      LE.le.{0} 3 r →
+        ∃ c_r,
+          GT.gt.{0} c_r 0 ∧
+            ∀ (k : ℕ) (A : Finset.{0} ℕ),
+              Erdos535.AllBigOmega k A →
+                Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+                  LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k))
+    Lts535K.StatementStrong
+'eq_strong' depends on axioms: [propext, sorryAx.{u}, Classical.choice.{u}, Quot.sound.{u}]
+=== NegEqNoCoprime
+NegEqNoCoprime: exit 1, 4262 ms
+/checkq/files/kkeq/NegEqNoCoprime.lean:55:41: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/checkq/files/kkeq/NegEqNoCoprime.lean:64:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/checkq/files/kkeq/NegEqNoCoprime.lean:67:0: error: Not a definitional equality: the left-hand side
+  ∀ {r : ℕ},
+    LE.le.{0} 3 r →
+      ∃ c_r,
+        GT.gt.{0} c_r 0 ∧
+          ∀ (k : ℕ) (A : Finset.{0} ℕ),
+            Erdos535.AllBigOmega k A →
+              Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+                LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k)
+is not definitionally equal to the right-hand side
+  Lts535K.StatementStrong
+/checkq/files/kkeq/NegEqNoCoprime.lean:68:90: error: Type mismatch
+  rfl.{?u.3}
+has type
+  Eq.{?u.3} ?m.3 ?m.3
+but is expected to have type
+  Eq.{1}
+    (∀ {r : ℕ},
+      LE.le.{0} 3 r →
+        ∃ c_r,
+          GT.gt.{0} c_r 0 ∧
+            ∀ (k : ℕ) (A : Finset.{0} ℕ),
+              Erdos535.AllBigOmega k A →
+                Erdos535.NoConstantPairwiseGcdCoprimeSubsets r A →
+                  LE.le.{0} (↑(Finset.card.{0} A)) (HPow.hPow.{0, 0, 0} c_r k))
+    Lts535K.StatementStrong
+'eq_strong' depends on axioms: [propext, sorryAx.{u}, Classical.choice.{u}, Quot.sound.{u}]
+=== klaar 2026-12-06T22:06:00Z

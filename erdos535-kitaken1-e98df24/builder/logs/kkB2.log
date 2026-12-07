@@ -1,0 +1,93 @@
+Script sha256: ac34ad695083fa34d7fc6a4f3188592973ca5f746c1f7c07f532fc6a5428140c  /buildq/files/kkh/kkB.sh
+/buildq/files/kkh/kkB.sh: OK
+
+=== [2026-12-06T22:06:48Z] 0 omgeving
+Linux 7.3.7-zabbly+ x86_64
+cpu.max=1400000 100000
+memory.max=51539607552 memory.peak=25169137664 memory.current=22152007680 oom_kill=0
+  Filesystem      Size  Used Avail Use% Mounted on
+  /dev/nvme1n1    1.8T  1.5T  306G  83% /work
+  /dev/nvme0n1p1  916G  360G  510G  42% /buildq
+vrij op /work: 306 GiB (minimum 60)
+
+=== [2026-12-06T22:06:48Z] 1 hashcontrole vooraf
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  /buildq/files/kkh/kk-pins.sha256
+KitaKen1: 7 bronnen en 7 .olean's ongewijzigd
+ok: c422bcfd5bba37eefaf23c281d47a2660aa1da7689803b83837e215e929500e5  /work/kk535-e98df24/hoofd-a2/logs/eigen-na3.sha256
+eigen bestanden uit A (Lts535K, KoppelKK535, NegKK535, .olean's): ongewijzigd
+(57 s)
+LEAN_PATH: vertrouwde Mathlib + pakketten, /work/kk535-e98df24/hoofd-a2/trusted-out, /work/kk535-e98df24/out, /work/kc-sunflower-3344da5/untrusted/lib, /work/kk535-e98df24/hoofd-a2/out
+
+=== [2026-12-06T22:07:45Z] 2 leanchecker --fresh KoppelKK535 (grens 420 min)
+memory.max=51539607552 memory.peak=25169137664 memory.current=22151274496 oom_kill=0
+leanchecker pid 321236, start 2026-12-06T22:07:45Z
+[voortgang +  600s] RssAnon 475 MB VmHWM 18033 MB | cgroup 21900 MB oom_kill 0
+[voortgang + 1200s] RssAnon 1285 MB VmHWM 18033 MB | cgroup 22793 MB oom_kill 0
+[voortgang + 1800s] RssAnon 1980 MB VmHWM 18033 MB | cgroup 23434 MB oom_kill 0
+[voortgang + 2400s] RssAnon 672 MB VmHWM 18033 MB | cgroup 22111 MB oom_kill 0
+[voortgang + 3000s] RssAnon 2058 MB VmHWM 18033 MB | cgroup 23491 MB oom_kill 0
+[voortgang + 3600s] RssAnon 1906 MB VmHWM 18033 MB | cgroup 23363 MB oom_kill 0
+[voortgang + 4200s] RssAnon 975 MB VmHWM 18582 MB | cgroup 22436 MB oom_kill 0
+[voortgang + 4800s] RssAnon 1903 MB VmHWM 18582 MB | cgroup 23333 MB oom_kill 0
+[voortgang + 5400s] RssAnon 1356 MB VmHWM 18883 MB | cgroup 22798 MB oom_kill 0
+[voortgang + 6001s] RssAnon 840 MB VmHWM 18883 MB | cgroup 22284 MB oom_kill 0
+[voortgang + 6601s] RssAnon 2706 MB VmHWM 18883 MB | cgroup 24173 MB oom_kill 0
+[voortgang + 7201s] RssAnon 2936 MB VmHWM 18883 MB | cgroup 24426 MB oom_kill 0
+[voortgang + 7801s] RssAnon 4114 MB VmHWM 18883 MB | cgroup 25576 MB oom_kill 0
+[voortgang + 8401s] RssAnon 2935 MB VmHWM 19042 MB | cgroup 24377 MB oom_kill 0
+[voortgang + 9001s] RssAnon 3995 MB VmHWM 23546 MB | cgroup 25455 MB oom_kill 0
+[voortgang + 9601s] RssAnon 4694 MB VmHWM 23546 MB | cgroup 26153 MB oom_kill 0
+[voortgang +10201s] RssAnon 844 MB VmHWM 23546 MB | cgroup 22268 MB oom_kill 0
+[voortgang +10802s] RssAnon 1101 MB VmHWM 23546 MB | cgroup 22570 MB oom_kill 0
+[voortgang +11402s] RssAnon 1635 MB VmHWM 23546 MB | cgroup 23085 MB oom_kill 0
+[voortgang +12002s] RssAnon 9721 MB VmHWM 23546 MB | cgroup 31238 MB oom_kill 0
+[voortgang +12602s] RssAnon 1889 MB VmHWM 27034 MB | cgroup 23358 MB oom_kill 0
+[voortgang +13202s] RssAnon 3648 MB VmHWM 27034 MB | cgroup 25159 MB oom_kill 0
+[voortgang +13802s] RssAnon 4322 MB VmHWM 34313 MB | cgroup 21495 MB oom_kill 0
+[voortgang +14402s] RssAnon 3090 MB VmHWM 34313 MB | cgroup 20268 MB oom_kill 0
+[voortgang +15002s] RssAnon 2000 MB VmHWM 34313 MB | cgroup 19304 MB oom_kill 0
+[voortgang +15603s] RssAnon 755 MB VmHWM 34313 MB | cgroup 18133 MB oom_kill 0
+[voortgang +16203s] RssAnon 733 MB VmHWM 34313 MB | cgroup 18143 MB oom_kill 0
+
+=== [2026-12-07T02:45:31Z] 3 leanchecker klaar
+leanchecker exit 0, wandklok 16666098 ms (277.8 min)
+leanchecker: VmHWM-piek 34313 MB, RssAnon-piek 20622 MB
+cgroup: memory.current-max 38131 MB; memory.peak vóór 25169137664, na 39984189440
+oom_kill vóór 0, na 0
+--- stdout (0 regels)
+--- stderr (0 regels)
+
+=== [2026-12-07T02:45:31Z] UITSLAG leanchecker --fresh KoppelKK535: GEACCEPTEERD
+reden: exit 0, geen uitvoer
+
+=== [2026-12-07T02:45:31Z] 4 hashcontrole na afloop
+ok: e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/lean
+ok: ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe  /work/kc-sunflower-3344da5/toolchain/lean-4.34.1-linux/bin/leanchecker
+ok: 37da30eec0d9bea85c6968b34a403504be25e66ee3ce39a3bfc681e96ff92f4d  /work/kc-sunflower-3344da5/untrusted-oleans.sha256
+OAI-.olean's: ongewijzigd (7388 bestanden)
+ok: 8e14f6abf4ee0d97f1cb2d41563595299f9ed369e840f313b31097ea16adc8a7  /work/kc-sunflower-3344da5/run3-na.sha256
+vertrouwde bestanden: ongewijzigd sinds run 3 (133643 bestanden)
+ok: 31727c7595618398668e4f611a7f9a06c8363f02a9a41b84af4ec5104909ff49  /work/kc-sunflower-3344da5/run3/KernelAudit.lean
+ok: 8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /work/kc-sunflower-3344da5/z0/l4e/.lake/build/bin/lean4export
+ok: 4a1f4c007f3e2725df178da655f272a1d89c0aff9db7fa4ad5d8585912204e3f  /work/kc-sunflower-3344da5/z0/bin/nanoda_bin
+ok: 837a05640cc0d60a5a3539877ce9d3d3ca28fa0ab791734f9088a80a0167d55c  /buildq/files/kkh/kk-pins.sha256
+KitaKen1: 7 bronnen en 7 .olean's ongewijzigd
+ok: c422bcfd5bba37eefaf23c281d47a2660aa1da7689803b83837e215e929500e5  /work/kk535-e98df24/hoofd-a2/logs/eigen-na3.sha256
+eigen bestanden uit A (Lts535K, KoppelKK535, NegKK535, .olean's): ongewijzigd
+(57 s)
+restprocessen lean: geen
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work
+VERZOEK B KLAAR: GEACCEPTEERD
+
+=== [2026-12-07T02:46:28Z] einde (exit 0)
+memory.max=51539607552 memory.peak=39984189440 memory.current=19648835584 oom_kill=0
+/dev/nvme1n1    1.8T  1.5T  306G  83% /work

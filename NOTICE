@@ -39,8 +39,11 @@ listed in README.md, section "Third-party material".
   2.0 (see LICENSE)."
 
 - google-deepmind/formal-conjectures, commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-  (FormalConjectures/ErdosProblems/535.lean). Copyright 2026 The Formal
-  Conjectures Authors.
+  (FormalConjectures/ErdosProblems/535.lean, in sunflower-openai-3344da5/erdos535/;
+  its open lines, the definition block NoConstantPairwiseGcdCoprimeSubsets,
+  AllBigOmega and f, and three theorem types also in erdos535-kitaken1-e98df24/,
+  files Lts535K.lean, EqKK535.lean, Los*.lean, NegEq*.lean and local/).
+  Copyright 2026 The Formal Conjectures Authors.
   (FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean, in
   isp-anthropic-6bb031d/port-187775/lean/LtsIsp.lean, NegDim.lean and
   NegFix.lean). Copyright 2025 The Formal Conjectures Authors.
@@ -50,6 +53,15 @@ listed in README.md, section "Third-party material".
   README.md). Copyright 2026 The Formal Conjectures Authors. That file
   states that its formalisations are based on those written by Junyan Xu in
   Mathlib.
+
+- KitaKen1/erdos535-equal-pairwise-gcds, commit e98df24dbb6033eaf4ba4e90153ed12931607a04,
+  licensed under the Apache License, Version 2.0 (its LICENSE carries no copyright
+  line; its README names Kenta Kitamura). No text of it is reproduced: the own files
+  in erdos535-kitaken1-e98df24/ refer only to the names of its declarations
+  (Erdos535.erdos_535, Erdos535.erdos_535.variants.first_open_case,
+  Erdos535.erdos_535.variants.sunflower_strong), and HASHES.txt there lists the
+  git blob ids and hashes of its files. The logs quote module names, theorem types
+  as printed by Lean, and compiler output.
 
 - lefttosolve2/open-math-agents (Left to Solve, https://lefttosolve.com)
   (statements/wp-sunflower-conjecture.lean @ 0733c3527f3d65c19269f443a0987b6972482c3b;
